@@ -1,9 +1,0 @@
-
-Error in model:  AixLib.Fluid.Movers.PumpsPolynomialBased.Examples.PumpHeadControlled 
-Check of <a href="Modelica://AixLib.Fluid.Movers.PumpsPolynomialBased.Examples.PumpHeadControlled">AixLib.Fluid.Movers.PumpsPolynomialBased.Examples.PumpHeadControlled</a>:
-Error: Component type specifier Modelica.SIunits.MassFlowRate not found
-  File: /builds/EBC/EBC_all/github_ci/AixLib/AixLib/Fluid/Movers/PumpsPolynomialBased/Examples/PumpHeadControlled.mo, line 27
- Component context: m_flow_nominal
-  Component declared as Modelica.SIunits.MassFlowRate m_flow_nominal in <a href="Modelica://AixLib.Fluid.Movers.PumpsPolynomialBased.Examples.PumpHeadControlled">AixLib.Fluid.Movers.PumpsPolynomialBased.Examples.PumpHeadControlled</a>
-Error: ERRORS have been issued.
-

@@ -1,0 +1,11 @@
+{
+  "stages": {
+    "html_check": {
+      "result": "success",
+      "commit": "aa4985d51e306cbd3b98adfeb8cfb5cd6990911c",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46460107807",
+      "date": "2026-11-30 16:34 UTC",
+      "files": []
+    }
+  }
+}
