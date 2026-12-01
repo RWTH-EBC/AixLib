@@ -6,6 +6,10 @@
 # Not included yet (were part of the GitLab CI): OpenModelica check / simulate and the
 # OpenModelica badge, the IBPSA merge (branch IBPSA_Merge, ci_trigger_ibpsa).
 #
+# Duration: the Dymola jobs run one after another as long as there is only one runner
+# with the label dymola, so a full pipeline takes several hours. Use the commit keywords
+# (e.g. ci_changed_only or a single stage) for quick feedback on a branch.
+#
 # Requirements:
 #   - A self-hosted Linux runner with Docker and the labels [self-hosted, linux, dymola]
 #     that can reach the RWTH Dymola license server (license2.rz.rwth-aachen.de:50064).
