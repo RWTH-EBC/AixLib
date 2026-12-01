@@ -1,10 +1,54 @@
 {
   "stages": {
+    "reference_check": {
+      "result": "success",
+      "commit": "04cc7d37c0d6f4b148b7d909da14d1e0b66d1a57",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46604147819",
+      "date": "2026-12-01 10:12 UTC",
+      "files": []
+    },
     "html_check": {
       "result": "success",
-      "commit": "aa4985d51e306cbd3b98adfeb8cfb5cd6990911c",
-      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46460107807",
-      "date": "2026-11-30 16:34 UTC",
+      "commit": "04cc7d37c0d6f4b148b7d909da14d1e0b66d1a57",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46604147819",
+      "date": "2026-12-01 10:12 UTC",
+      "files": []
+    },
+    "style_check": {
+      "result": "success",
+      "commit": "04cc7d37c0d6f4b148b7d909da14d1e0b66d1a57",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46604147819",
+      "date": "2026-12-01 10:12 UTC",
+      "files": []
+    },
+    "naming_guideline": {
+      "result": "success",
+      "commit": "04cc7d37c0d6f4b148b7d909da14d1e0b66d1a57",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46604147819",
+      "date": "2026-12-01 10:12 UTC",
+      "files": [
+        "naming_violations.txt"
+      ]
+    },
+    "model_check": {
+      "result": "success",
+      "commit": "04cc7d37c0d6f4b148b7d909da14d1e0b66d1a57",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46604147819",
+      "date": "2026-12-01 10:12 UTC",
+      "files": []
+    },
+    "simulate": {
+      "result": "success",
+      "commit": "04cc7d37c0d6f4b148b7d909da14d1e0b66d1a57",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46604147819",
+      "date": "2026-12-01 10:12 UTC",
+      "files": []
+    },
+    "regression": {
+      "result": "success",
+      "commit": "04cc7d37c0d6f4b148b7d909da14d1e0b66d1a57",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46604147819",
+      "date": "2026-12-01 10:12 UTC",
       "files": []
     }
   }
