@@ -3,8 +3,9 @@
 # (.gitlab-ci.yml -> EBC/EBC_all/gitlab_ci/templates, branch AixLibCI2024).
 # Adapted from the Dymola CI of BESMod (RWTH-EBC/BESMod, .github/workflows/modelica-ci.yml).
 #
-# Not included yet (were part of the GitLab CI): OpenModelica check / simulate and the
-# OpenModelica badge, the IBPSA merge (branch IBPSA_Merge, ci_trigger_ibpsa).
+# Not included (were part of the GitLab CI): OpenModelica check / simulate (allow_failure
+# and failing on GitLab), the IBPSA merge (branch IBPSA_Merge, ci_trigger_ibpsa).
+# The OpenModelica badge of the README is created in the publish job (default branch).
 #
 # Duration: the Dymola jobs run one after another as long as there is only one runner
 # with the label dymola, so a full pipeline takes several hours. Use the commit keywords
@@ -648,6 +649,15 @@ jobs:
             [ -d "$dir" ] && cp -r "$dir." ci/result/
           done
           true
+      - name: Create the OpenModelica badge
+        # README badge: share of AixLib models that simulate in the nightly library tests of
+        # OpenModelica (libraries.openmodelica.org), as on GitLab. Needs no OpenModelica here.
+        # If it fails, the last badge on GitHub Pages is kept (KEEP_PAGES_FILES below).
+        if: github.ref_name == github.event.repository.default_branch
+        continue-on-error: true
+        run: |
+          pip install anybadge
+          python -m ModelicaPyCI.deploy.create_om_badge --om-badge-name om_readiness_badge.svg --library "$LIBRARY"
       - name: Summarise reference changes and regression errors
         if: github.ref_name != github.event.repository.default_branch
         run: |
@@ -663,8 +673,8 @@ jobs:
         # e.g. a run with ci_html keeps the style check results of the last full run
         env:
           NEEDS: ${{ toJSON(needs) }}
-          # Files on GitHub Pages that this workflow does not create, but that must stay
-          # (README badge, created by the OpenModelica badge job of the GitLab CI)
+          # Files on GitHub Pages that must stay if this run did not create them
+          # (README badge, created on the default branch only)
           KEEP_PAGES_FILES: om_readiness_badge.svg
         run: |
           PAGES_DIR="$RUNNER_TEMP/gh-pages"
