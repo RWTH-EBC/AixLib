@@ -1,0 +1,16 @@
+Results of the CI stages, newest run: e048f81c (2026-12-02 17:20 UTC)
+https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+
+Stage             Result    Commit    Date                  Run
+reference_check   success   e048f81c  2026-12-02 17:20 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+html_check        success   e048f81c  2026-12-02 17:20 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+style_check       success   e048f81c  2026-12-02 17:20 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+naming_guideline  success   e048f81c  2026-12-02 17:20 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+model_check       success   e048f81c  2026-12-02 17:20 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+simulate          success   e048f81c  2026-12-02 17:20 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+regression        success   e048f81c  2026-12-02 17:20 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+whitelists        not run yet
+om_check          failure   e048f81c  2026-12-02 17:20 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+om_simulate       failure   e048f81c  2026-12-02 17:20 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/46911931326
+
+Stages that did not run in the newest run show the results of the run given in the table.
