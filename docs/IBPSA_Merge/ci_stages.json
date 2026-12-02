@@ -1,0 +1,44 @@
+{
+  "stages": {
+    "reference_check": {
+      "result": "success",
+      "commit": "364d61f5380cb83d84a6b15a2b23d288e76dc177",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46834613357",
+      "date": "2026-12-02 08:34 UTC",
+      "files": []
+    },
+    "html_check": {
+      "result": "success",
+      "commit": "364d61f5380cb83d84a6b15a2b23d288e76dc177",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46834613357",
+      "date": "2026-12-02 08:34 UTC",
+      "files": []
+    },
+    "style_check": {
+      "result": "success",
+      "commit": "364d61f5380cb83d84a6b15a2b23d288e76dc177",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46834613357",
+      "date": "2026-12-02 08:34 UTC",
+      "files": []
+    },
+    "naming_guideline": {
+      "result": "success",
+      "commit": "364d61f5380cb83d84a6b15a2b23d288e76dc177",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46834613357",
+      "date": "2026-12-02 08:34 UTC",
+      "files": [
+        "naming_violations.txt"
+      ]
+    },
+    "model_check": {
+      "result": "failure",
+      "commit": "364d61f5380cb83d84a6b15a2b23d288e76dc177",
+      "run": "https://github.com/RWTH-EBC/AixLib/actions/runs/46834613357",
+      "date": "2026-12-02 08:34 UTC",
+      "files": [
+        "Dymola_check/AixLib.Fluid/AixLib.Fluid-check_log.txt",
+        "Dymola_check/AixLib.Fluid/AixLib.Fluid-error_log.txt"
+      ]
+    }
+  }
+}

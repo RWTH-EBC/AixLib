@@ -1,0 +1,30 @@
+
+Error in model:  AixLib.Fluid.BoilerCHP.CHP 
+Check of <a href="Modelica://AixLib.Fluid.BoilerCHP.CHP">AixLib.Fluid.BoilerCHP.CHP</a>
+Component type specifier BaseProperties is a partial type
+  It must be redeclared before being used.
+  File: /__w/AixLib/AixLib/AixLib/Fluid/Interfaces/ConservationEquation.mo, line <a href="Modelica://AixLib.Fluid.Interfaces.ConservationEquation#text:80">81</a>
+ Component context: vol.dynBal.medium
+  Component declared as BaseProperties medium in <a href="Modelica://Modelica.Media.Interfaces.PartialMedium">Modelica.Media.Interfaces.PartialMedium</a>
+Check is assuming: m_flow_nominal = 0
+Warning: Failed to expand the variable param.vol
+Failure to expand could be due to unknown sizes, which is not an error 
+if the sizes are given when using the component.
+Check of class aborted.
+Warning: WARNINGS have been issued.
+
+
+Error in model:  AixLib.Fluid.BoilerCHP.CHPNoControl 
+Check of <a href="Modelica://AixLib.Fluid.BoilerCHP.CHPNoControl">AixLib.Fluid.BoilerCHP.CHPNoControl</a>
+Component type specifier BaseProperties is a partial type
+  It must be redeclared before being used.
+  File: /__w/AixLib/AixLib/AixLib/Fluid/Interfaces/ConservationEquation.mo, line <a href="Modelica://AixLib.Fluid.Interfaces.ConservationEquation#text:80">81</a>
+ Component context: vol.dynBal.medium
+  Component declared as BaseProperties medium in <a href="Modelica://Modelica.Media.Interfaces.PartialMedium">Modelica.Media.Interfaces.PartialMedium</a>
+Check is assuming: m_flow_nominal = 0
+Warning: Failed to expand the variable param.vol
+Failure to expand could be due to unknown sizes, which is not an error 
+if the sizes are given when using the component.
+Check of class aborted.
+Warning: WARNINGS have been issued.
+
