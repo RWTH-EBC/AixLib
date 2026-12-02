@@ -27,7 +27,7 @@ defaultComponentName="mov",
 Documentation(info="<html>
 <p>
 This model is the preconfigured version for
-<a href=\"Modelica://AixLib.Fluid.Movers.SpeedControlled_y\">
+<a href=\"modelica://AixLib.Fluid.Movers.SpeedControlled_y\">
 AixLib.Fluid.Movers.SpeedControlled_y</a>.
 </html>", revisions="<html>
 <ul>

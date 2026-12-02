@@ -32,7 +32,7 @@ __Dymola_Commands(file="modelica://AixLib/Resources/Scripts/Dymola/Fluid/Movers/
 <p>
 This model validates the preconfigured mover models.
 It is based on
-<a href=\"Modelica://AixLib.Fluid.Movers.Validation.ControlledFlowMachineDynamic\">
+<a href=\"modelica://AixLib.Fluid.Movers.Validation.ControlledFlowMachineDynamic\">
 AixLib.Fluid.Movers.Validation.ControlledFlowMachineDynamic</a>.
 </p>
 </html>", revisions="<html>
