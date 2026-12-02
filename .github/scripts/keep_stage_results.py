@@ -27,6 +27,8 @@ ARTIFACT_STAGES = {
     "simulate-": "simulate",
     "regression-": "regression",
     "whitelist-result": "whitelists",
+    "om-check-": "om_check",
+    "om-simulate-": "om_simulate",
 }
 STAGES = list(dict.fromkeys(ARTIFACT_STAGES.values()))
 MANIFEST = "ci_stages.json"
@@ -60,7 +62,8 @@ def load_manifest(old_dir):
 
 def stage_result(stage, needs):
     job = needs.get(stage, {})
-    # style_check runs with continue-on-error, its job result is always success
+    # style_check runs with continue-on-error, its job result is always success; the
+    # outcome of the OpenModelica jobs is set by the publish job of modelica-ci.yml
     return job.get("outputs", {}).get("outcome") or job.get("result", "skipped")
 
 

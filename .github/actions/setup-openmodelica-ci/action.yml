@@ -1,0 +1,69 @@
+name: Setup OpenModelica CI environment
+description: >
+  Prepares a GitHub-hosted Ubuntu runner for the OpenModelica jobs of ModelicaPyCI:
+  installs OpenModelica (apt packages of openmodelica.org), the Modelica libraries of the
+  uses annotation of AixLib/package.mo and the Python CI tooling. Needs no Dymola and no
+  license. Replaces the image EBC/EBC_intern/openmodelica-docker of the GitLab CI.
+
+inputs:
+  om-version:
+    description: OpenModelica version, e.g. "stable", "release" or "1.26".
+    required: false
+    default: stable
+  libraries:
+    description: >
+      Modelica libraries to install with the OpenModelica package manager, one
+      "<name> <version>" per line (as in the uses annotation of AixLib/package.mo).
+      The newest compatible version is installed.
+    required: false
+    default: |
+      Modelica 4.0.0
+      Modelica_DeviceDrivers 2.1.1
+      SDF 0.4.4
+
+runs:
+  using: composite
+  steps:
+    - name: Install OpenModelica
+      uses: OpenModelica/setup-openmodelica@v1.2.0
+      with:
+        version: ${{ inputs.om-version }}
+        packages: |
+          omc
+
+    - name: Install Modelica libraries
+      shell: bash
+      env:
+        LIBRARIES: ${{ inputs.libraries }}
+      run: |
+        SCRIPT="$RUNNER_TEMP/install_libraries.mos"
+        echo 'updatePackageIndex(); getErrorString();' > "$SCRIPT"
+        while read -r name version; do
+          [ -z "$name" ] && continue
+          cat >> "$SCRIPT" <<EOF
+        if not installPackage($name, "$version") then
+          print("Failed to install $name $version: " + getErrorString() + "\n");
+          exit(1);
+        else
+          print("Installed $name $version\n");
+        end if;
+        EOF
+        done <<< "$LIBRARIES"
+        omc "$SCRIPT"
+        omc --version
+
+    - uses: actions/setup-python@v7
+      with:
+        python-version: "3.11"   # ModelicaPyCI uses distutils (removed in 3.12)
+
+    - name: Install Python CI tooling
+      shell: bash
+      run: |
+        echo "PYTHONIOENCODING=utf-8" >> "$GITHUB_ENV"
+        echo "CI_PYTHON_CONFIG_FILE=ci/config/modelica_py_ci_config.toml" >> "$GITHUB_ENV"
+        python -m pip install --upgrade pip
+        pip install natsort toml pandas mako requests
+        pip install git+https://github.com/FWuellhorst/BuildingsPy.git@issue253_coverage
+        pip install git+https://github.com/RWTH-EBC/ModelicaPyCI.git
+        # OMPython 4 changed the session classes; om_check of ModelicaPyCI is tested with 3.x
+        pip install "OMPython<4"
