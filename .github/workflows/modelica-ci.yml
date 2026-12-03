@@ -3,8 +3,12 @@
 # (.gitlab-ci.yml -> EBC/EBC_all/gitlab_ci/templates, branch AixLibCI2024).
 # Adapted from the Dymola CI of BESMod (RWTH-EBC/BESMod, .github/workflows/modelica-ci.yml).
 #
-# Not included (were part of the GitLab CI): OpenModelica check / simulate (allow_failure
-# and failing on GitLab), the IBPSA merge (branch IBPSA_Merge, ci_trigger_ibpsa).
+# OpenModelica: check and simulate run on GitHub-hosted runners (no license needed), in
+# parallel to the Dymola jobs. They only inform, as allow_failure on GitLab: errors are
+# shown in the job, the results and the pull request summary, but do not fail the run.
+# Like the Dymola jobs they test the whole library, or only the changed models with
+# ci_changed_only. Jobs that take longer than the time limit are reported as failed.
+# The IBPSA merge is a separate workflow (ibpsa-merge.yml).
 # The OpenModelica badge of the README is created in the publish job (default branch).
 #
 # Duration: the Dymola jobs run one after another as long as there is only one runner
@@ -22,6 +26,8 @@
 #     Other registries (e.g. registry.git.nrw): set DYMOLA_IMAGE to the image there and
 #       vars.DYMOLA_REGISTRY_USER / secrets.DYMOLA_REGISTRY_TOKEN to a token with
 #       read_registry. Moving the image needs no change of this file.
+#   - OpenModelica jobs: nothing to set up (OpenModelica and the libraries of the uses
+#     annotation are installed in every run, see .github/actions/setup-openmodelica-ci).
 #   - Settings -> Actions -> General -> Workflow permissions:
 #     "Allow GitHub Actions to create and approve pull requests" (HTML correction PRs).
 #   - GitHub Pages served from the branch gh-pages, folder /docs. Results of a branch are
@@ -32,7 +38,7 @@
 #   no keyword of this list     -> full pipeline (always on the default branch)
 #   ci_changed_only             -> full pipeline, only models changed in this branch
 #   ci_reference_check / ci_html / ci_style_check / ci_check_naming / ci_check /
-#   ci_simulate / ci_regression_test
+#   ci_simulate / ci_regression_test / ci_om_check / ci_om_simulate
 #                               -> only the respective stage
 #   ci_create_model_whitelist / ci_create_example_whitelist
 #                               -> create and push the check / simulate whitelist
@@ -143,6 +149,8 @@ jobs:
       regression_test: ${{ steps.parse.outputs.regression_test }}
       create_model_whitelist: ${{ steps.parse.outputs.create_model_whitelist }}
       create_example_whitelist: ${{ steps.parse.outputs.create_example_whitelist }}
+      om_check: ${{ steps.parse.outputs.om_check }}
+      om_simulate: ${{ steps.parse.outputs.om_simulate }}
     steps:
       - name: Read the keywords of the commit message
         id: parse
@@ -154,7 +162,8 @@ jobs:
           has() { grep -qx "$1" <<< "$words"; }
           stage_keyword=false
           for keyword in ci_changed_only ci_reference_check ci_html ci_style_check ci_check_naming \
-              ci_check ci_simulate ci_regression_test ci_create_model_whitelist ci_create_example_whitelist; do
+              ci_check ci_simulate ci_regression_test ci_create_model_whitelist ci_create_example_whitelist \
+              ci_om_check ci_om_simulate; do
             has "$keyword" && stage_keyword=true
           done
           all=false
@@ -173,6 +182,8 @@ jobs:
             echo "regression_test=$(stage ci_regression_test)"
             echo "create_model_whitelist=$(only ci_create_model_whitelist)"
             echo "create_example_whitelist=$(only ci_create_example_whitelist)"
+            echo "om_check=$(stage ci_om_check)"
+            echo "om_simulate=$(stage ci_om_simulate)"
           } | tee -a "$GITHUB_OUTPUT"
           echo "Keywords found: $(tr '\n' ' ' <<< "$words")"
 
@@ -536,6 +547,118 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
+  om_check:
+    name: OpenModelica check ${{ matrix.name }}
+    # Informative only (allow_failure on GitLab), see the header of this file.
+    needs: keywords
+    if: needs.keywords.outputs.om_check == 'true'
+    runs-on: ubuntu-24.04   # OpenModelica has no apt packages for newer Ubuntu releases yet
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Fluid,        packages: "Fluid" }
+          - { name: Systems,      packages: "Systems" }
+          - { name: ThermalZones, packages: "ThermalZones" }
+          - { name: Other1,       packages: "Electrical Controls Airflow" }
+          - { name: Other2,       packages: "Utilities Types Media DataBase BoundaryConditions" }
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup-openmodelica-ci
+      - name: Check models with OpenModelica
+        id: om
+        continue-on-error: true
+        timeout-minutes: 280   # step limit: the result is still recorded and uploaded
+        run: |
+          SCOPE_FLAGS=""
+          if [ -n "$CHANGED_FLAG" ]; then
+            SCOPE_FLAGS="--changed-flag"
+            # newer ModelicaPyCI compares with the default branch instead of the last two commits
+            if python -m ModelicaPyCI.unittest.om_check --help | grep -q -- "--main-branch"; then
+              SCOPE_FLAGS="$SCOPE_FLAGS --main-branch $MAIN_BRANCH"
+            fi
+          fi
+          python -m ModelicaPyCI.unittest.om_check --om-options OM_CHECK --filter-whitelist-flag $SCOPE_FLAGS \
+            --packages ${{ matrix.packages }} --library "$LIBRARY"
+      - name: Record the result
+        # Read by the publish job (results on GitHub Pages and pull request summary)
+        if: always()
+        env:
+          OUTCOME: ${{ steps.om.outcome }}
+        run: |
+          mkdir -p ci/result/OM_check/status
+          echo "$OUTCOME" > "ci/result/OM_check/status/check-${{ matrix.name }}.txt"
+          if [ "$OUTCOME" == "failure" ]; then
+            echo "::warning::OpenModelica check failed for ${{ matrix.packages }} (does not fail the run). See ci/result/OM_check/check in the artifact or on GitHub Pages."
+          fi
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: om-check-${{ matrix.name }}-result
+          path: ci/result/
+          retention-days: 7
+          if-no-files-found: ignore
+
+  om_simulate:
+    name: OpenModelica simulate ${{ matrix.name }}
+    # Informative only (allow_failure on GitLab), see the header of this file.
+    needs: keywords
+    if: needs.keywords.outputs.om_simulate == 'true'
+    runs-on: ubuntu-24.04   # OpenModelica has no apt packages for newer Ubuntu releases yet
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Fluid,        packages: "Fluid" }
+          - { name: Systems,      packages: "Systems" }
+          - { name: ThermalZones, packages: "ThermalZones" }
+          - { name: Other1,       packages: "Electrical Controls Airflow" }
+          - { name: Other2,       packages: "Utilities Types Media DataBase BoundaryConditions" }
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup-openmodelica-ci
+      - name: Simulate examples with OpenModelica
+        id: om
+        continue-on-error: true
+        timeout-minutes: 330   # step limit: the result is still recorded and uploaded
+        run: |
+          SCOPE_FLAGS=""
+          if [ -n "$CHANGED_FLAG" ]; then
+            SCOPE_FLAGS="--changed-flag"
+            # newer ModelicaPyCI compares with the default branch instead of the last two commits
+            if python -m ModelicaPyCI.unittest.om_check --help | grep -q -- "--main-branch"; then
+              SCOPE_FLAGS="$SCOPE_FLAGS --main-branch $MAIN_BRANCH"
+            fi
+          fi
+          python -m ModelicaPyCI.unittest.om_check --om-options OM_SIM --filter-whitelist-flag $SCOPE_FLAGS \
+            --packages ${{ matrix.packages }} --library "$LIBRARY"
+      - name: Record the result
+        # Read by the publish job (results on GitHub Pages and pull request summary)
+        if: always()
+        env:
+          OUTCOME: ${{ steps.om.outcome }}
+        run: |
+          # Simulation results (.mat) are too large for the artifact and GitHub Pages
+          find ci/result/OM_check -name "*.mat" -delete 2>/dev/null || true
+          mkdir -p ci/result/OM_check/status
+          echo "$OUTCOME" > "ci/result/OM_check/status/simulate-${{ matrix.name }}.txt"
+          if [ "$OUTCOME" == "failure" ]; then
+            echo "::warning::OpenModelica simulation failed for ${{ matrix.packages }} (does not fail the run). See ci/result/OM_check/simulate in the artifact or on GitHub Pages."
+          fi
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: om-simulate-${{ matrix.name }}-result
+          path: ci/result/
+          retention-days: 7
+          if-no-files-found: ignore
+
   whitelists:
     name: Create whitelists
     needs: keywords
@@ -591,7 +714,7 @@ jobs:
 
   publish:
     name: Publish results
-    needs: [reference_check, html_check, style_check, naming_guideline, model_check, simulate, regression, whitelists]
+    needs: [reference_check, html_check, style_check, naming_guideline, model_check, simulate, regression, whitelists, om_check, om_simulate]
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -649,6 +772,18 @@ jobs:
             [ -d "$dir" ] && cp -r "$dir." ci/result/
           done
           true
+      - name: Results of the OpenModelica jobs
+        # The OpenModelica jobs never fail (informative), their outcome is in status files
+        id: om
+        run: |
+          outcome() {
+            local files=("$STAGE_RESULTS"/om-"$1"-*/OM_check/status/"$1"-*.txt)
+            [ -e "${files[0]}" ] || return 0
+            if grep -qx failure "${files[@]}"; then echo failure; else echo success; fi
+          }
+          STAGE_RESULTS="$RUNNER_TEMP/stage-results"
+          echo "check=$(outcome check)" | tee -a "$GITHUB_OUTPUT"
+          echo "simulate=$(outcome simulate)" | tee -a "$GITHUB_OUTPUT"
       - name: Create the OpenModelica badge
         # README badge: share of AixLib models that simulate in the nightly library tests of
         # OpenModelica (libraries.openmodelica.org), as on GitLab. Needs no OpenModelica here.
@@ -673,10 +808,17 @@ jobs:
         # e.g. a run with ci_html keeps the style check results of the last full run
         env:
           NEEDS: ${{ toJSON(needs) }}
+          OM_CHECK: ${{ steps.om.outputs.check }}
+          OM_SIMULATE: ${{ steps.om.outputs.simulate }}
           # Files on GitHub Pages that must stay if this run did not create them
           # (README badge, created on the default branch only)
           KEEP_PAGES_FILES: om_readiness_badge.svg
         run: |
+          # Outcome of the OpenModelica jobs (their job result is always success)
+          NEEDS="$(jq --arg check "$OM_CHECK" --arg simulate "$OM_SIMULATE" '
+            (if $check != "" then .om_check.outputs.outcome = $check else . end)
+            | (if $simulate != "" then .om_simulate.outputs.outcome = $simulate else . end)' <<< "$NEEDS")"
+          export NEEDS
           PAGES_DIR="$RUNNER_TEMP/gh-pages"
           REPO_URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           if git ls-remote --exit-code --heads "$REPO_URL" gh-pages >/dev/null; then
@@ -776,6 +918,8 @@ jobs:
           R_SIMULATE: ${{ needs.simulate.result }}
           R_REGRESSION: ${{ needs.regression.result }}
           R_STYLE: ${{ needs.style_check.outputs.outcome || needs.style_check.result }}
+          R_OM_CHECK: ${{ steps.om.outputs.check || needs.om_check.result }}
+          R_OM_SIMULATE: ${{ steps.om.outputs.simulate || needs.om_simulate.result }}
         run: |
           PR="$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$GITHUB_REF_NAME" --state open --json number --jq '.[0].number // empty')"
           if [ -z "$PR" ]; then
@@ -790,6 +934,9 @@ jobs:
           }
           RESULTS="Reference results $(symbol "$R_REFERENCES") · HTML $(symbol "$R_HTML") · Check $(symbol "$R_CHECK")"
           RESULTS="$RESULTS · Simulate $(symbol "$R_SIMULATE") · Regression $(symbol "$R_REGRESSION") · Style $(symbol "$R_STYLE")"
+          # OpenModelica only informs: failures are shown as warning
+          om_symbol() { if [ "$1" == "failure" ]; then echo "⚠️"; else symbol "$1"; fi; }
+          RESULTS="$RESULTS · OpenModelica check $(om_symbol "$R_OM_CHECK") · OpenModelica simulate $(om_symbol "$R_OM_SIMULATE")"
           SUMMARY="$RUNNER_TEMP/ci_summary.md"
           BODY="$RUNNER_TEMP/ci_comment.md"
           {
@@ -797,7 +944,7 @@ jobs:
             echo "## Modelica CI results for \`${GITHUB_SHA::8}\`"
             echo "$RESULTS"
             echo ""
-            echo "<sub>✅ passed · ❌ failed · ⏭️ not run in this run · ⚪ cancelled</sub>"
+            echo "<sub>✅ passed · ❌ failed · ⚠️ failed, does not block (OpenModelica) · ⏭️ not run in this run · ⚪ cancelled</sub>"
             echo ""
             if [ "$REFERENCES_PUSHED" == "true" ]; then
               echo "New reference results were created and pushed to the branch, the CI restarts on that commit."
@@ -839,7 +986,7 @@ jobs:
 
   dispatch_status:
     name: Report restarted run (result)
-    needs: [dispatch_status_start, keywords, reference_check, html_check, style_check, naming_guideline, model_check, simulate, regression, whitelists, publish]
+    needs: [dispatch_status_start, keywords, reference_check, html_check, style_check, naming_guideline, model_check, simulate, regression, whitelists, om_check, om_simulate, publish]
     # always(): also report cancelled runs, otherwise the status would stay pending
     if: ${{ always() && github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
