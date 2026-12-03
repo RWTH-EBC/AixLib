@@ -32,7 +32,7 @@ annotation(experiment(StopTime=1, Tolerance=1e-6),
   Documentation(info="<html>
 <p>
 This model validates the basic use of
-<a href=\"Modelica://AixLib.Fluid.CHPs.OrganicRankine.BaseClasses.InterpolateStates\">
+<a href=\"modelica://AixLib.Fluid.CHPs.OrganicRankine.BaseClasses.InterpolateStates\">
 AixLib.Fluid.CHPs.OrganicRankine.BaseClasses.InterpolateStates</a>.
 </p>
 </html>",revisions="<html>

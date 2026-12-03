@@ -138,7 +138,7 @@ model SimpleHouse
   Modelica.Blocks.Sources.Constant con_dp(k=dpAir_nominal) "Pressure head"
     annotation (Placement(transformation(extent={{-50,90},{-30,110}})));
 
-  Modelica.Blocks.Math.Gain gaiWin(k=AWin*gWin)
+  Modelica.Blocks.Math.Gain gaiWin(k(unit="m2")=AWin*gWin)
     "Gain for window solar transmittance and area as HGloHor is in W/m2"
     annotation (Placement(transformation(extent={{20,-50},{40,-30}})));
   Modelica.Blocks.Math.BooleanToInteger booToInt "Boolean to integer"
@@ -274,8 +274,6 @@ equation
         Text(
           extent={{-63,182},{-197,198}},
           textColor={0,0,127},
-          fillColor={255,213,170},
-          fillPattern=FillPattern.Solid,
           textString="Cooling and ventilation"),
         Rectangle(
           extent={{0,60},{200,-60}},
@@ -285,24 +283,22 @@ equation
         Text(
           extent={{64.5,40.5},{-4.5,59.5}},
           textColor={0,0,127},
-          fillColor={255,213,170},
-          fillPattern=FillPattern.Solid,
           textString="Building"),
         Text(
           extent={{-137,-99},{-203,-81}},
           textColor={0,0,127},
-          fillColor={255,213,170},
-          fillPattern=FillPattern.Solid,
           textString="Heating"),
         Text(
           extent={{-141,41},{-199,59}},
           textColor={0,0,127},
-          fillColor={255,213,170},
-          fillPattern=FillPattern.Solid,
           textString="Weather")}),
     experiment(Tolerance=1e-06, StopTime=3.1536e+07),
     Documentation(revisions="<html>
 <ul>
+<li>
+September 27, 2026, by Michael Wetter:<br/>
+Added unit specification to avoid warning in Dymola 2025x.
+</li>
 <li>
 August 5, 2024, by Hongxiang Fu:<br/>
 Added two-port temperature sensors to replace <code>sta_*.T</code>
@@ -311,7 +307,7 @@ in reference results. This is for
 </li>
 <li>
 September 15, 2023, by Jelger Jansen:<br/>
-Move the example model to <a href=\"modelica://AixLib.Examples\">AixLib.Examples</a>, 
+Move the example model to <a href=\"modelica://AixLib.Examples\">AixLib.Examples</a>,
 update the information section, and revise lay-out.<br/>
 This is for
 <a href=\"https://github.com/ibpsa/modelica-ibpsa/issues/1791\">IBPSA, #1791</a>.

@@ -385,6 +385,12 @@ protected
   end Extractor;
 
 initial algorithm
+  assert(size(per.pressure.V_flow, 1) == size(per.pressure.dp, 1),
+    "*** Error in " + getInstanceName() +
+    ": The size of per.pressure.V_flow (" + String(size(per.pressure.V_flow, 1)) +
+    ") and per.pressure.dp (" + String(size(per.pressure.dp, 1)) +
+    ") must be equal.",
+    level=AssertionLevel.error);
   // The control signal is dp or m_flow but the user did not provide a fan or pump curve.
   // Hence, the speed is computed using default values, which likely are wrong.
   // Therefore, scaling the power using the speed is inaccurate.
@@ -585,8 +591,6 @@ equation
           visible=use_riseTime,
           extent={{-20,92},{22,46}},
           textColor={0,0,0},
-          fillColor={135,135,135},
-          fillPattern=FillPattern.Solid,
           textString="M",
           textStyle={TextStyle.Bold})}),
     Documentation(info="<html>
@@ -613,24 +617,24 @@ and more robust simulation, in particular if the mass flow is equal to zero.
 </p>
 <p>
 In the previous implementation, this model extends from
-<a href=\"Modelica://AixLib.Fluid.Interfaces.PartialTwoPortInterface\">
+<a href=\"modelica://AixLib.Fluid.Interfaces.PartialTwoPortInterface\">
 AixLib.Fluid.Interfaces.PartialTwoPortInterface</a>.
 Now it copies much of the code instead.
 This is to resolve a potential circular parameter binding that occurs when
-<a href=\"Modelica://AixLib.Fluid.Movers.Preconfigured.SpeedControlled_y\">
+<a href=\"modelica://AixLib.Fluid.Movers.Preconfigured.SpeedControlled_y\">
 AixLib.Fluid.Movers.Preconfigured.SpeedControlled_y</a>
 extends from
-<a href=\"Modelica://AixLib.Fluid.Movers.SpeedControlled_y\">
+<a href=\"modelica://AixLib.Fluid.Movers.SpeedControlled_y\">
 AixLib.Fluid.Movers.SpeedControlled_y</a>.
 The former uses the nominal flow rate provided by user to construct
 the pressure curve, whilst the latter uses the user-provided pressure curve
 to determine the nominal flow rate. The new implementation removes the
 original declaration of nominal flow rate from
-<a href=\"Modelica://AixLib.Fluid.Interfaces.PartialTwoPortInterface\">
+<a href=\"modelica://AixLib.Fluid.Interfaces.PartialTwoPortInterface\">
 AixLib.Fluid.Interfaces.PartialTwoPortInterface</a>
 and hides it (<code>protected _m_flow_nominal</code>) from the user.
 This way, A higher-level model (e.g.
-<a href=\"Modelica://AixLib.Fluid.Movers.FlowControlled_dp\">
+<a href=\"modelica://AixLib.Fluid.Movers.FlowControlled_dp\">
 AixLib.Fluid.Movers.FlowControlled_dp</a>),
 can still provide a default but not the other way around.
 See discussions in
@@ -639,6 +643,13 @@ See discussions in
 </html>",
 revisions="<html>
 <ul>
+<li>
+July 17, 2026, by Antoine Gautier:<br/>
+Added an assertion that <code>per.pressure.V_flow</code> and
+<code>per.pressure.dp</code> have equal size.
+This is for
+<a href=\"https://github.com/lbl-srg/modelica-buildings/pull/4653\">Buildings, #4653</a>.
+</li>
 <li>
 August 26, 2024, by Michael Wetter:<br/>
 Implemented linear dynamics for change in motor speed.<br/>
@@ -660,7 +671,7 @@ because it is no longer needed. This is for
 <li>
 March 1, 2023, by Hongxiang Fu:<br/>
 Instead of extending
-<a href=\"Modelica://AixLib.Fluid.Interfaces.PartialTwoPortInterface\">
+<a href=\"modelica://AixLib.Fluid.Interfaces.PartialTwoPortInterface\">
 AixLib.Fluid.Interfaces.PartialTwoPortInterface</a>,
 this model now has its code copied, then rewrote <code>m_flow_nominal</code>
 as <code>protected _m_flow_nominal</code>.<br/>
