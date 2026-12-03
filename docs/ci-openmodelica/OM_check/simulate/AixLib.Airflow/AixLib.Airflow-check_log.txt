@@ -1,5 +1,36 @@
 
 
+Error in model:  AixLib.Airflow.AirHandlingUnit.Examples.AHU 
+Failed to build model: AixLib.Airflow.AirHandlingUnit.Examples.AHU
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
+Failed to build model: AixLib.Airflow.AirHandlingUnit.Examples.AHU
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
+
+
+Error in model:  AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.Validation.SensibleCooler 
+Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.Validation.SensibleCooler
+Error: Too few equations, under-determined system. The model has 274 equation(s) and 276 variable(s).
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/Components/BaseClasses/PartialCooler.mo:51:3-52:29:writable] Warning: Variable senCooRea1.X_intern does not have any remaining equation to be solved in.
+  The original equations were:
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/Components/BaseClasses/PartialCooler.mo:51:3-52:29:writable] Warning: Variable senCooRea.X_intern does not have any remaining equation to be solved in.
+  The original equations were:
+Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.Validation.SensibleCooler
+Error: Too few equations, under-determined system. The model has 274 equation(s) and 276 variable(s).
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/Components/BaseClasses/PartialCooler.mo:51:3-52:29:writable] Warning: Variable senCooRea1.X_intern does not have any remaining equation to be solved in.
+  The original equations were:
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/Components/BaseClasses/PartialCooler.mo:51:3-52:29:writable] Warning: Variable senCooRea.X_intern does not have any remaining equation to be solved in.
+  The original equations were:
+
+
+Error in model:  AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Verification.ComparisonToAHU 
+Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Verification.ComparisonToAHU
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/ModularAHU.mo:34:3-36:67:writable] Warning: Parameter modularAHU.dpHum_nominal has no value, and is fixed during initialization (fixed=true), using available start value (start=20) as default value.
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
+Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Verification.ComparisonToAHU
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/ModularAHU.mo:34:3-36:67:writable] Warning: Parameter modularAHU.dpHum_nominal has no value, and is fixed during initialization (fixed=true), using available start value (start=20) as default value.
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
+
+
 Error in model:  AixLib.Airflow.FacadeVentilationUnit.Examples.FacadeVentilationUnit 
 Simulation execution failed for model: AixLib.Airflow.FacadeVentilationUnit.Examples.FacadeVentilationUnit
 LOG_ASSERT        | error   | [/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/FlowControlled_m_flow.mo:87:3-92:58:writable]
@@ -25,34 +56,3 @@ LOG_ASSERT        | info    | simulation terminated by an assertion at initializ
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 Warning: The initial conditions are not fully specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Verification.ComparisonToAHU 
-Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Verification.ComparisonToAHU
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/ModularAHU.mo:34:3-36:67:writable] Warning: Parameter modularAHU.dpHum_nominal has no value, and is fixed during initialization (fixed=true), using available start value (start=20) as default value.
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
-Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Verification.ComparisonToAHU
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/ModularAHU.mo:34:3-36:67:writable] Warning: Parameter modularAHU.dpHum_nominal has no value, and is fixed during initialization (fixed=true), using available start value (start=20) as default value.
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
-
-
-Error in model:  AixLib.Airflow.AirHandlingUnit.Examples.AHU 
-Failed to build model: AixLib.Airflow.AirHandlingUnit.Examples.AHU
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
-Failed to build model: AixLib.Airflow.AirHandlingUnit.Examples.AHU
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
-
-
-Error in model:  AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.Validation.SensibleCooler 
-Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.Validation.SensibleCooler
-Error: Too few equations, under-determined system. The model has 274 equation(s) and 276 variable(s).
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/Components/BaseClasses/PartialCooler.mo:51:3-52:29:writable] Warning: Variable senCooRea1.X_intern does not have any remaining equation to be solved in.
-  The original equations were:
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/Components/BaseClasses/PartialCooler.mo:51:3-52:29:writable] Warning: Variable senCooRea.X_intern does not have any remaining equation to be solved in.
-  The original equations were:
-Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.Validation.SensibleCooler
-Error: Too few equations, under-determined system. The model has 274 equation(s) and 276 variable(s).
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/Components/BaseClasses/PartialCooler.mo:51:3-52:29:writable] Warning: Variable senCooRea1.X_intern does not have any remaining equation to be solved in.
-  The original equations were:
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/ModularAirHandlingUnit/Components/BaseClasses/PartialCooler.mo:51:3-52:29:writable] Warning: Variable senCooRea.X_intern does not have any remaining equation to be solved in.
-  The original equations were:
