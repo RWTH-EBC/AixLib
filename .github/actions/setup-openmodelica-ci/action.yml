@@ -15,11 +15,14 @@ inputs:
       Modelica libraries to install with the OpenModelica package manager, one
       "<name> <version> [exact]" per line (as in the uses annotation of AixLib/package.mo).
       Without "exact", the newest compatible version is installed (e.g. Modelica 4.1.0
-      for 4.0.0). The Modelica Standard Library is fixed to 4.0.0 as in Dymola.
+      for 4.0.0). The Modelica Standard Library is fixed to 4.0.0 as in Dymola, so the
+      other libraries must not pull a newer one: Modelica_DeviceDrivers 2.2.0 uses
+      Modelica 4.1.0, therefore 2.1.1 exactly. SDF 0.4.4 is not in the package index,
+      the compatible 0.4.5 uses Modelica 4.0.0.
     required: false
     default: |
       Modelica 4.0.0+maint.om exact
-      Modelica_DeviceDrivers 2.1.1
+      Modelica_DeviceDrivers 2.1.1 exact
       SDF 0.4.4
 
 runs:
