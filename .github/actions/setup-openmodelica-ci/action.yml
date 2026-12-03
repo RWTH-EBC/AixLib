@@ -13,11 +13,12 @@ inputs:
   libraries:
     description: >
       Modelica libraries to install with the OpenModelica package manager, one
-      "<name> <version>" per line (as in the uses annotation of AixLib/package.mo).
-      The newest compatible version is installed.
+      "<name> <version> [exact]" per line (as in the uses annotation of AixLib/package.mo).
+      Without "exact", the newest compatible version is installed (e.g. Modelica 4.1.0
+      for 4.0.0). The Modelica Standard Library is fixed to 4.0.0 as in Dymola.
     required: false
     default: |
-      Modelica 4.0.0
+      Modelica 4.0.0+maint.om exact
       Modelica_DeviceDrivers 2.1.1
       SDF 0.4.4
 
@@ -38,10 +39,12 @@ runs:
       run: |
         SCRIPT="$RUNNER_TEMP/install_libraries.mos"
         echo 'updatePackageIndex(); getErrorString();' > "$SCRIPT"
-        while read -r name version; do
+        while read -r name version exact; do
           [ -z "$name" ] && continue
+          match=false
+          [ "$exact" == "exact" ] && match=true
           cat >> "$SCRIPT" <<EOF
-        if not installPackage($name, "$version") then
+        if not installPackage($name, "$version", exactMatch=$match) then
           print("Failed to install $name $version: " + getErrorString() + "\n");
           exit(1);
         else
@@ -51,6 +54,8 @@ runs:
         done <<< "$LIBRARIES"
         omc "$SCRIPT"
         omc --version
+        echo "Installed libraries:"
+        ls "$HOME/.openmodelica/libraries"
 
     - uses: actions/setup-python@v7
       with:
