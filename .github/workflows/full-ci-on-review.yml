@@ -1,0 +1,50 @@
+# Starts the full Modelica CI (whole library, Dymola and OpenModelica) on the latest
+# commit of a pull request when a review is requested or a draft is marked ready for
+# review. Pushes test only the affected models (see modelica-ci.yml); the full CI sets the
+# commit status "Modelica CI / full", which the branch protection requires for merging.
+#
+# Runs only for branches of this repository: the full CI uses the self-hosted Dymola
+# runner, which must never run code of fork pull requests.
+
+name: Full Modelica CI for review
+
+on:
+  pull_request:
+    types: [review_requested, ready_for_review]
+
+permissions:
+  actions: write    # start modelica-ci.yml
+  statuses: read
+
+jobs:
+  start:
+    name: Start full CI
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      # several reviewers requested at once start the full CI only once
+      group: full-ci-on-review-${{ github.event.pull_request.number }}
+      cancel-in-progress: false
+    steps:
+      - name: Start the full CI unless it already passed or runs on this commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          CONTEXT="Modelica CI / full"
+          status="$(gh api "repos/$GITHUB_REPOSITORY/commits/$HEAD_SHA/status" \
+            --jq ".statuses[] | select(.context == \"$CONTEXT\") | .state + \" \" + .description")"
+          case "$status" in
+            success*)
+              echo "::notice::The full CI already passed on ${HEAD_SHA::8}."
+              exit 0 ;;
+            "pending Full CI running"*)
+              echo "::notice::The full CI is already running on ${HEAD_SHA::8}."
+              exit 0 ;;
+          esac
+          gh workflow run modelica-ci.yml --repo "$GITHUB_REPOSITORY" --ref "$HEAD_REF" -f ci_keywords=ci_full
+          echo "::notice::Full CI started on $HEAD_REF (${HEAD_SHA::8})."
