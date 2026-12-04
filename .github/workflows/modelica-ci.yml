@@ -972,10 +972,21 @@ jobs:
               echo "Kept $file"
             fi
           done
-      - name: Create index of the results
+      - name: Create the overview page of the results
+        # index.html: result of every stage and the files to look at (.github/scripts/results_index.py)
+        env:
+          SCOPE: ${{ needs.keywords.outputs.scope }}
+          AFFECTED_FLAG: ${{ needs.affected_models.outputs.changed_flag }}
+          AFFECTED_CHECK: ${{ needs.affected_models.outputs.check }}
+          AFFECTED_SIMULATE: ${{ needs.affected_models.outputs.simulate }}
         run: |
           if [ -d ci/result ] && [ -n "$(ls -A ci/result)" ]; then
-            python -m ModelicaPyCI.deploy.create_central_index_html
+            if [ -z "$AFFECTED_FLAG" ]; then
+              SCOPE=full   # the affected models could not be determined: whole library
+            fi
+            python .github/scripts/results_index.py --result-dir ci/result --branch "$GITHUB_REF_NAME" \
+              --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --scope "$SCOPE" \
+              --affected-check "$AFFECTED_CHECK" --affected-simulate "$AFFECTED_SIMULATE"
           else
             echo "No results in this run."
           fi
