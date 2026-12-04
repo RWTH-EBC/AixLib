@@ -1,0 +1,149 @@
+﻿[
+  {
+    "comparison": {
+      "file_name": "AixLib.Fluid.BoilerCHP.Examples.CHPSystemNoControl.mat",
+      "funnel_dirs": [
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.CHPSystemNoControl.mat_TSet.y",
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.CHPSystemNoControl.mat_combinedHeatPower.electricalPower",
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.CHPSystemNoControl.mat_combinedHeatPower.thermalPower",
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.CHPSystemNoControl.mat_combinedHeatPower.fuelInput"
+      ],
+      "success_rate": 1.0,
+      "t_err_max": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "test_passed": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "var_groups": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "variables": [
+        "TSet.y",
+        "combinedHeatPower.electricalPower",
+        "combinedHeatPower.thermalPower",
+        "combinedHeatPower.fuelInput"
+      ],
+      "warnings": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "model": "AixLib.Fluid.BoilerCHP.Examples.CHPSystemNoControl",
+    "simulation": {
+      "elapsed_time": 0.00462,
+      "final_time": 300,
+      "jacobians": 54,
+      "start_time": 0,
+      "state_events": 0,
+      "success": true
+    }
+  },
+  {
+    "comparison": {
+      "file_name": "AixLib.Fluid.BoilerCHP.Examples.CHPSystem.mat",
+      "funnel_dirs": [
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.CHPSystem.mat_TSet.y",
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.CHPSystem.mat_combinedHeatPower.senTSup.T"
+      ],
+      "success_rate": 0.5,
+      "t_err_max": [
+        0.0,
+        60.0
+      ],
+      "test_passed": [
+        1,
+        0
+      ],
+      "var_groups": [
+        0,
+        0
+      ],
+      "variables": [
+        "TSet.y",
+        "combinedHeatPower.senTSup.T"
+      ],
+      "warnings": [
+        null,
+        "Absolute error = 3.905e+01 at t = 60.0 for combinedHeatPower.senTSup.T"
+      ]
+    },
+    "model": "AixLib.Fluid.BoilerCHP.Examples.CHPSystem",
+    "simulation": {
+      "elapsed_time": 0.0224,
+      "final_time": 1200,
+      "jacobians": 376,
+      "start_time": 0,
+      "state_events": 5,
+      "success": true
+    }
+  },
+  {
+    "comparison": {
+      "file_name": "AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric.mat",
+      "funnel_dirs": [
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric.mat_boiBus.TSupMea",
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric.mat_boiBus.TRetMea",
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric.mat_boiBus.eta",
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric.mat_boiBus.Q_flow",
+        "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric.mat_boiBus.fuelPower"
+      ],
+      "success_rate": 0.0,
+      "t_err_max": [
+        600.0,
+        564.0,
+        564.0,
+        624.0,
+        624.0
+      ],
+      "test_passed": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "var_groups": [
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "variables": [
+        "boiBus.TSupMea",
+        "boiBus.TRetMea",
+        "boiBus.eta",
+        "boiBus.Q_flow",
+        "boiBus.fuelPower"
+      ],
+      "warnings": [
+        "Absolute error = 9.819e-01 at t = 600.0 for boiBus.TSupMea",
+        "Absolute error = 2.661e+01 at t = 564.0 for boiBus.TRetMea",
+        "Absolute error = 7.096e-02 at t = 564.0 for boiBus.eta",
+        "Absolute error = 6.700e+03 at t = 624.0 for boiBus.Q_flow",
+        "Absolute error = 8.752e+03 at t = 624.0 for boiBus.fuelPower"
+      ]
+    },
+    "model": "AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric",
+    "simulation": {
+      "elapsed_time": 0.00678,
+      "final_time": 1200,
+      "jacobians": 134,
+      "start_time": 0,
+      "state_events": 0,
+      "success": true
+    }
+  }
+]
