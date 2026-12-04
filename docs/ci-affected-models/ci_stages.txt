@@ -1,16 +1,16 @@
-Results of the CI stages, newest run: 9ffc830f (2026-12-04 10:54 UTC)
-https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
+Results of the CI stages, newest run: cd2ba6ac (2026-12-04 13:49 UTC)
+https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
 
 Stage             Result    Commit    Date                  Run
-reference_check   success   9ffc830f  2026-12-04 10:54 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
-html_check        success   9ffc830f  2026-12-04 10:54 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
-style_check       success   9ffc830f  2026-12-04 10:54 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
-naming_guideline  success   9ffc830f  2026-12-04 10:54 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
-model_check       success   9ffc830f  2026-12-04 10:54 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
-simulate          success   9ffc830f  2026-12-04 10:54 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
-regression        success   9ffc830f  2026-12-04 10:54 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
+reference_check   success   cd2ba6ac  2026-12-04 13:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
+html_check        success   cd2ba6ac  2026-12-04 13:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
+style_check       success   cd2ba6ac  2026-12-04 13:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
+naming_guideline  success   cd2ba6ac  2026-12-04 13:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
+model_check       success   cd2ba6ac  2026-12-04 13:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
+simulate          success   cd2ba6ac  2026-12-04 13:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
+regression        success   cd2ba6ac  2026-12-04 13:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
 whitelists        not run yet
-om_check          failure   9ffc830f  2026-12-04 10:54 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
-om_simulate       skipped   9ffc830f  2026-12-04 10:54 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47312316443
+om_check          failure   cd2ba6ac  2026-12-04 13:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
+om_simulate       skipped   cd2ba6ac  2026-12-04 13:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359
 
 Stages that did not run in the newest run show the results of the run given in the table.

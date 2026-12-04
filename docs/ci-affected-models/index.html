@@ -1,50 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CI results ci-affected-models</title>
+<style>
+:root { --bg:#fff; --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --card:#f6f8fa;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --fail:#cf222e; --fail-bg:#ffebe9; --warn:#9a6700; --warn-bg:#fff8c5;
+  --skip:#59636e; --skip-bg:#eff2f5; --link:#0969da; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --line:#3d444d;
+  --card:#151b23; --ok:#3fb950; --ok-bg:#12261e; --fail:#f85149; --fail-bg:#2d1214; --warn:#d29922;
+  --warn-bg:#272115; --skip:#9198a1; --skip-bg:#1f242c; --link:#4493f8; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { max-width:960px; margin:0 auto; padding:24px 16px 48px; }
+a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
+h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:16px; margin:0; }
+.meta, .desc, .origin, .scope, .none { color:var(--muted); margin:4px 0; }
+.scope { color:var(--fg); }
+section { border:1px solid var(--line); border-radius:8px; padding:12px 16px; margin:12px 0; background:var(--card); }
+section.stage.fail { border-left:4px solid var(--fail); } section.stage.warn { border-left:4px solid var(--warn); }
+section.stage.ok { border-left:4px solid var(--ok); } section.stage.skip { border-left:4px solid var(--line); }
+.attention.fail { background:var(--fail-bg); border-color:var(--fail); }
+.attention.warn { background:var(--warn-bg); border-color:var(--warn); }
+.attention.ok { background:var(--ok-bg); border-color:var(--ok); }
+.attention ul { margin:6px 0 0; padding-left:20px; }
+.badge { display:inline-block; font-size:12px; font-weight:600; padding:1px 8px; border-radius:10px; margin-right:6px; vertical-align:1px; }
+.badge.ok { color:var(--ok); background:var(--ok-bg); } .badge.fail { color:var(--fail); background:var(--fail-bg); }
+.badge.warn { color:var(--warn); background:var(--warn-bg); } .badge.skip { color:var(--skip); background:var(--skip-bg); }
+table { border-collapse:collapse; width:100%; margin:8px 0 4px; font-size:14px; }
+th, td { text-align:left; padding:4px 8px; border-bottom:1px solid var(--line); }
+th { color:var(--muted); font-weight:600; } td.num { white-space:nowrap; }
+td.fail { color:var(--fail); font-weight:600; } td.ok { color:var(--muted); }
+.files { margin:8px 0 0; overflow-wrap:anywhere; } .label { color:var(--muted); margin-right:6px; }
+details.all { margin-top:16px; } details.all ul { columns:2; font-size:13px; overflow-wrap:anywhere; }
+@media (max-width:600px) { details.all ul { columns:1; } }
+</style>
+</head>
+<body>
+<main>
+<h1>CI results of ci-affected-models</h1>
+<p class="meta">Newest run: commit cd2ba6ac · 2026-12-04 13:49 UTC · <a href="https://github.com/RWTH-EBC/AixLib/actions/runs/47342646359">workflow run</a></p>
+<p class="scope">Only the affected models were tested: 0 to check, 0 examples to simulate.</p>
+<section class="attention ok"><h2>All required stages passed</h2></section><section class="attention warn"><h2>Informative stages with findings (do not block)</h2><ul><li><strong>Check (OpenModelica)</strong><ul><li><a href="OM_check/check/AixLib.Airflow/AixLib.Airflow-error_log.txt">AixLib.Airflow: 4 models with errors</a></li><li><a href="OM_check/check/AixLib.Controls/AixLib.Controls-error_log.txt">AixLib.Controls: 2 models with errors</a></li><li><a href="OM_check/check/AixLib.DataBase/AixLib.DataBase-error_log.txt">AixLib.DataBase: 2 models with errors</a></li><li><a href="OM_check/check/AixLib.Fluid/AixLib.Fluid-error_log.txt">AixLib.Fluid: 64 models with errors</a></li><li><a href="OM_check/check/AixLib.Media/AixLib.Media-error_log.txt">AixLib.Media: 4 models with errors</a></li><li><a href="OM_check/check/AixLib.Systems/AixLib.Systems-error_log.txt">AixLib.Systems: 14 models with errors</a></li><li><a href="OM_check/check/AixLib.ThermalZones/AixLib.ThermalZones-error_log.txt">AixLib.ThermalZones: 28 models with errors</a></li><li><a href="OM_check/check/AixLib.Utilities/AixLib.Utilities-error_log.txt">AixLib.Utilities: 4 models with errors</a></li></ul></li></ul></section>
+<section class="stage ok" id="reference_check"><h2><span class="badge ok">passed</span> Reference results</h2><p class="desc">Creates missing reference results of the regression tests</p><p class="none">No result files.</p></section><section class="stage ok" id="html_check"><h2><span class="badge ok">passed</span> HTML documentation</h2><p class="desc">HTML syntax of the model documentation</p><p class="none">No result files.</p></section><section class="stage ok" id="model_check"><h2><span class="badge ok">passed</span> Check (Dymola)</h2><p class="desc">Checks the models</p><p class="none">No result files.</p></section><section class="stage ok" id="simulate"><h2><span class="badge ok">passed</span> Simulate (Dymola)</h2><p class="desc">Simulates the examples</p><p class="none">No result files.</p></section><section class="stage ok" id="regression"><h2><span class="badge ok">passed</span> Regression test (Dymola)</h2><p class="desc">Compares the results of the examples with the reference results</p><p class="none">No result files.</p></section><section class="stage ok" id="style_check"><h2><span class="badge ok">passed</span> Style check (Dymola)</h2><p class="desc">Style of the changed models</p><p class="none">No result files.</p></section><section class="stage ok" id="naming_guideline"><h2><span class="badge ok">passed</span> Naming guideline</h2><p class="desc">Names in the changed files</p><p class="files"><span class="label">Files</span> <a href="naming_violations.txt">naming_violations.txt</a></p></section><section class="stage warn" id="om_check"><h2><span class="badge warn">failed, does not block</span> Check (OpenModelica)</h2><p class="desc">Checks the models with OpenModelica</p><table class="logs"><thead><tr><th>Package</th><th>With errors</th><th>Logs</th></tr></thead><tbody><tr><td>AixLib.Airflow</td><td class="fail num">4 models</td><td><a href="OM_check/check/AixLib.Airflow/AixLib.Airflow-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.Airflow/AixLib.Airflow-check_log.txt">full log</a></td></tr><tr><td>AixLib.BoundaryConditions</td><td class="ok num">0 models</td><td><a href="OM_check/check/AixLib.BoundaryConditions/AixLib.BoundaryConditions-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.BoundaryConditions/AixLib.BoundaryConditions-check_log.txt">full log</a></td></tr><tr><td>AixLib.Controls</td><td class="fail num">2 models</td><td><a href="OM_check/check/AixLib.Controls/AixLib.Controls-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.Controls/AixLib.Controls-check_log.txt">full log</a></td></tr><tr><td>AixLib.DataBase</td><td class="fail num">2 models</td><td><a href="OM_check/check/AixLib.DataBase/AixLib.DataBase-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.DataBase/AixLib.DataBase-check_log.txt">full log</a></td></tr><tr><td>AixLib.Electrical</td><td class="ok num">0 models</td><td><a href="OM_check/check/AixLib.Electrical/AixLib.Electrical-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.Electrical/AixLib.Electrical-check_log.txt">full log</a></td></tr><tr><td>AixLib.Fluid</td><td class="fail num">64 models</td><td><a href="OM_check/check/AixLib.Fluid/AixLib.Fluid-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.Fluid/AixLib.Fluid-check_log.txt">full log</a></td></tr><tr><td>AixLib.Media</td><td class="fail num">4 models</td><td><a href="OM_check/check/AixLib.Media/AixLib.Media-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.Media/AixLib.Media-check_log.txt">full log</a></td></tr><tr><td>AixLib.Systems</td><td class="fail num">14 models</td><td><a href="OM_check/check/AixLib.Systems/AixLib.Systems-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.Systems/AixLib.Systems-check_log.txt">full log</a></td></tr><tr><td>AixLib.ThermalZones</td><td class="fail num">28 models</td><td><a href="OM_check/check/AixLib.ThermalZones/AixLib.ThermalZones-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.ThermalZones/AixLib.ThermalZones-check_log.txt">full log</a></td></tr><tr><td>AixLib.Types</td><td class="ok num">0 models</td><td><a href="OM_check/check/AixLib.Types/AixLib.Types-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.Types/AixLib.Types-check_log.txt">full log</a></td></tr><tr><td>AixLib.Utilities</td><td class="fail num">4 models</td><td><a href="OM_check/check/AixLib.Utilities/AixLib.Utilities-error_log.txt">errors</a> · <a href="OM_check/check/AixLib.Utilities/AixLib.Utilities-check_log.txt">full log</a></td></tr></tbody></table></section><section class="stage skip" id="om_simulate"><h2><span class="badge skip">not run</span> Simulate (OpenModelica)</h2><p class="desc">Simulates the examples with OpenModelica</p><p class="none">No result files.</p></section><section class="stage skip" id="whitelists"><h2><span class="badge skip">not run</span> Whitelists</h2><p class="desc">Creates the whitelists of models that fail in Dymola</p><p class="none">Not run yet.</p></section>
 
-      <!doctype html>
-        <html>
-          <head>
-            <link rel="stylesheet" href="style.css">
-            <meta charset="UTF-8">
-            <title>Files generated by CI</title>
-          </head>
-          <body>
-            <header>
-    	      <br><li><a href="naming_violations.txt" target="content">naming_violations.txt</a></li></br>
-    	      <br><li><a href="ci_stages.json" target="content">ci_stages.json</a></li></br>
-    	      <br><li><a href="ci_stages.txt" target="content">ci_stages.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/check-Other2.txt" target="content">OM_check/status/check-Other2.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/simulate-Fluid.txt" target="content">OM_check/status/simulate-Fluid.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/check-Systems.txt" target="content">OM_check/status/check-Systems.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/check-ThermalZones.txt" target="content">OM_check/status/check-ThermalZones.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/simulate-Other1.txt" target="content">OM_check/status/simulate-Other1.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/check-Other1.txt" target="content">OM_check/status/check-Other1.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/simulate-ThermalZones.txt" target="content">OM_check/status/simulate-ThermalZones.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/simulate-Other2.txt" target="content">OM_check/status/simulate-Other2.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/simulate-Systems.txt" target="content">OM_check/status/simulate-Systems.txt</a></li></br>
-    	      <br><li><a href="OM_check/status/check-Fluid.txt" target="content">OM_check/status/check-Fluid.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Media/AixLib.Media-check_log.txt" target="content">OM_check/check/AixLib.Media/AixLib.Media-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Media/AixLib.Media-error_log.txt" target="content">OM_check/check/AixLib.Media/AixLib.Media-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Controls/AixLib.Controls-check_log.txt" target="content">OM_check/check/AixLib.Controls/AixLib.Controls-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Controls/AixLib.Controls-error_log.txt" target="content">OM_check/check/AixLib.Controls/AixLib.Controls-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Electrical/AixLib.Electrical-error_log.txt" target="content">OM_check/check/AixLib.Electrical/AixLib.Electrical-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Electrical/AixLib.Electrical-check_log.txt" target="content">OM_check/check/AixLib.Electrical/AixLib.Electrical-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Fluid/AixLib.Fluid-check_log.txt" target="content">OM_check/check/AixLib.Fluid/AixLib.Fluid-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Fluid/AixLib.Fluid-error_log.txt" target="content">OM_check/check/AixLib.Fluid/AixLib.Fluid-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Airflow/AixLib.Airflow-error_log.txt" target="content">OM_check/check/AixLib.Airflow/AixLib.Airflow-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Airflow/AixLib.Airflow-check_log.txt" target="content">OM_check/check/AixLib.Airflow/AixLib.Airflow-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Utilities/AixLib.Utilities-error_log.txt" target="content">OM_check/check/AixLib.Utilities/AixLib.Utilities-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Utilities/AixLib.Utilities-check_log.txt" target="content">OM_check/check/AixLib.Utilities/AixLib.Utilities-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.ThermalZones/AixLib.ThermalZones-error_log.txt" target="content">OM_check/check/AixLib.ThermalZones/AixLib.ThermalZones-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.ThermalZones/AixLib.ThermalZones-check_log.txt" target="content">OM_check/check/AixLib.ThermalZones/AixLib.ThermalZones-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.BoundaryConditions/AixLib.BoundaryConditions-check_log.txt" target="content">OM_check/check/AixLib.BoundaryConditions/AixLib.BoundaryConditions-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.BoundaryConditions/AixLib.BoundaryConditions-error_log.txt" target="content">OM_check/check/AixLib.BoundaryConditions/AixLib.BoundaryConditions-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Types/AixLib.Types-error_log.txt" target="content">OM_check/check/AixLib.Types/AixLib.Types-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Types/AixLib.Types-check_log.txt" target="content">OM_check/check/AixLib.Types/AixLib.Types-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Systems/AixLib.Systems-check_log.txt" target="content">OM_check/check/AixLib.Systems/AixLib.Systems-check_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.Systems/AixLib.Systems-error_log.txt" target="content">OM_check/check/AixLib.Systems/AixLib.Systems-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.DataBase/AixLib.DataBase-error_log.txt" target="content">OM_check/check/AixLib.DataBase/AixLib.DataBase-error_log.txt</a></li></br>
-    	      <br><li><a href="OM_check/check/AixLib.DataBase/AixLib.DataBase-check_log.txt" target="content">OM_check/check/AixLib.DataBase/AixLib.DataBase-check_log.txt</a></li></br>
-            </header>
-
-          </body>
-        </html>
-    
+</main>
+</body>
+</html>
