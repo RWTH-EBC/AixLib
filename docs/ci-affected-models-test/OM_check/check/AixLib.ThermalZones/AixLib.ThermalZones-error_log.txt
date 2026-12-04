@@ -1,86 +1,6 @@
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.Multizone.Multizone 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/PartialMultizone.mo:64:3-70:56:writable] Error: The conditional expression ASurTot could not be evaluated.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/PartialMultizone.mo:64:3-70:56:writable] Error: The conditional expression ASurTot could not be evaluated.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Attic_Ro2Lf5 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'roof1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'roof1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.ASHRAE140.EastWestFacingWindows 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.RoomEmpiricalValidation.RoomWarehouse 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow1IwL2IwS1Lf1At1Ro1 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.House.OFD_MiddleInnerLoadWall.BuildingEnvelope.UpperFloorBuildingEnvelope 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/Walls/OutsideWall.mo:55:3-56:65:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Solarradiation.y = varRad.incAng[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.incAng[1]" has unit "1"
-- sub-expression "Solarradiation.y" has unit "W/m2"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'Bedroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/Walls/OutsideWall.mo:55:3-56:65:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Solarradiation.y = varRad.incAng[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.incAng[1]" has unit "1"
-- sub-expression "Solarradiation.y" has unit "W/m2"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'Bedroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped 
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.BaseClasses.PartialRoomFourWalls 
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "Room.WindSpeedPort" has unit "m/s"
@@ -89,7 +9,12 @@ Warning: The units of following sub-expressions need to be equal:
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "combinedWeather.from_degC.u" has unit "K"
 - sub-expression "combinedWeather.deMultiplex.y3[4]" has unit "m/s"
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but AirHandlingUnit.T_oda is continuous.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "Room.WindSpeedPort" has unit "m/s"
@@ -98,240 +23,31 @@ Warning: The units of following sub-expressions need to be equal:
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "combinedWeather.from_degC.u" has unit "K"
 - sub-expression "combinedWeather.deMultiplex.y3[4]" has unit "m/s"
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but AirHandlingUnit.T_oda is continuous.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow2IwL2IwS1Lf1At1Ro1 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
 
 
 Error in model:  AixLib.ThermalZones.ReducedOrder.ThermalZone.BaseClasses.PartialThermalZone 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HGrd[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[1]" has unit "W/m2"
-- sub-expression "constSun[1].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HDif[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[1]" has unit "W/m2"
-- sub-expression "constSun[1].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HDir[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[1]" has unit "W/m2"
-- sub-expression "constSun[1].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.H[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[1]" has unit "W/m2"
-- sub-expression "constSun[1].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HGrd[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[2]" has unit "W/m2"
-- sub-expression "constSun[2].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HDif[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[2]" has unit "W/m2"
-- sub-expression "constSun[2].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HDir[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[2]" has unit "W/m2"
-- sub-expression "constSun[2].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.H[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[2]" has unit "W/m2"
-- sub-expression "constSun[2].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HGrd[3]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[3]" has unit "W/m2"
-- sub-expression "constSun[3].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HDif[3]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[3]" has unit "W/m2"
-- sub-expression "constSun[3].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HDir[3]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[3]" has unit "W/m2"
-- sub-expression "constSun[3].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.H[3]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[3]" has unit "W/m2"
-- sub-expression "constSun[3].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HGrd[4]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[4]" has unit "W/m2"
-- sub-expression "constSun[4].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HDif[4]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[4]" has unit "W/m2"
-- sub-expression "constSun[4].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HDir[4]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[4]" has unit "W/m2"
-- sub-expression "constSun[4].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.H[4]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[4]" has unit "W/m2"
-- sub-expression "constSun[4].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HGrd[5]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[5]" has unit "W/m2"
-- sub-expression "constSun[5].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HDif[5]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[5]" has unit "W/m2"
-- sub-expression "constSun[5].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HDir[5]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[5]" has unit "W/m2"
-- sub-expression "constSun[5].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.H[5]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[5]" has unit "W/m2"
-- sub-expression "constSun[5].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HGrd[6]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[6]" has unit "W/m2"
-- sub-expression "constSun[6].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HDif[6]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[6]" has unit "W/m2"
-- sub-expression "constSun[6].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HDir[6]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[6]" has unit "W/m2"
-- sub-expression "constSun[6].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.H[6]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[6]" has unit "W/m2"
-- sub-expression "constSun[6].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/ThermalZone/BaseClasses/PartialThermalZone.mo:133:3-135:111:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/ThermalZone/BaseClasses/PartialThermalZone.mo:38:3-44:57:writable] Error: The conditional expression zoneParam.AExt could not be evaluated.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HGrd[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[1]" has unit "W/m2"
-- sub-expression "constSun[1].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HDif[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[1]" has unit "W/m2"
-- sub-expression "constSun[1].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HDir[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[1]" has unit "W/m2"
-- sub-expression "constSun[1].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.H[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[1]" has unit "W/m2"
-- sub-expression "constSun[1].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HGrd[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[2]" has unit "W/m2"
-- sub-expression "constSun[2].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HDif[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[2]" has unit "W/m2"
-- sub-expression "constSun[2].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HDir[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[2]" has unit "W/m2"
-- sub-expression "constSun[2].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.H[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[2]" has unit "W/m2"
-- sub-expression "constSun[2].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HGrd[3]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[3]" has unit "W/m2"
-- sub-expression "constSun[3].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HDif[3]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[3]" has unit "W/m2"
-- sub-expression "constSun[3].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HDir[3]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[3]" has unit "W/m2"
-- sub-expression "constSun[3].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.H[3]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[3]" has unit "W/m2"
-- sub-expression "constSun[3].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HGrd[4]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[4]" has unit "W/m2"
-- sub-expression "constSun[4].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HDif[4]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[4]" has unit "W/m2"
-- sub-expression "constSun[4].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HDir[4]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[4]" has unit "W/m2"
-- sub-expression "constSun[4].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.H[4]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[4]" has unit "W/m2"
-- sub-expression "constSun[4].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HGrd[5]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[5]" has unit "W/m2"
-- sub-expression "constSun[5].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HDif[5]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[5]" has unit "W/m2"
-- sub-expression "constSun[5].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HDir[5]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[5]" has unit "W/m2"
-- sub-expression "constSun[5].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.H[5]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[5]" has unit "W/m2"
-- sub-expression "constSun[5].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HGrd[6]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[6]" has unit "W/m2"
-- sub-expression "constSun[6].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HDif[6]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[6]" has unit "W/m2"
-- sub-expression "constSun[6].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HDir[6]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[6]" has unit "W/m2"
-- sub-expression "constSun[6].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.H[6]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[6]" has unit "W/m2"
-- sub-expression "constSun[6].y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/ThermalZone/BaseClasses/PartialThermalZone.mo:133:3-135:111:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/ThermalZone/BaseClasses/PartialThermalZone.mo:38:3-44:57:writable] Error: The conditional expression zoneParam.AExt could not be evaluated.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.MultizonePostProcessing 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HGrd[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[1]" has unit "W/m2"
-- sub-expression "SolarRadiation.y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HDif[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[1]" has unit "W/m2"
-- sub-expression "SolarRadiation.y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HDir[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[1]" has unit "W/m2"
-- sub-expression "SolarRadiation.y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.H[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[1]" has unit "W/m2"
-- sub-expression "SolarRadiation.y" has unit "1"
 [/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: weather.deMultiplex.y3[4] = weather.from_degC.u
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "weather.from_degC.u" has unit "K"
 - sub-expression "weather.deMultiplex.y3[4]" has unit "m/s"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:41:3-41:44:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[2] = varAirExchange.port_b.Q_flow
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varAirExchange.port_b.Q_flow" has unit "W"
+- sub-expression "realOut[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:42:3-42:55:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[3] = infiltrationRate_DIN12831.port_b.Q_flow
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "infiltrationRate_DIN12831.port_b.Q_flow" has unit "W"
+- sub-expression "realOut[3]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:43:3-43:53:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[4] = dynamicVentilation.port_inside.Q_flow
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "dynamicVentilation.port_inside.Q_flow" has unit "W"
+- sub-expression "realOut[4]" has unit "K"
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "Room.WindSpeedPort" has unit "m/s"
@@ -340,47 +56,28 @@ Warning: The units of following sub-expressions need to be equal:
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "Room.WindSpeedPort" has unit "m/s"
 - sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Windows/BaseClasses/HVisible.mo:142:5-143:58:writable] Warning: The following equation is INCONSISTENT due to specified unit information: window.window.HVisible.H_EvaHor[2] = (window.window.HVisible.HDirNor*window.window.HVisible.Cor_KMDir*Modelica.Math.sin(window.window.HVisible.alt) + window.window.HVisible.HDifHorCle*window.window.HVisible.Cor_KMDifCle + window.window.HVisible.HDifHorCov*1.0)*window.window.HVisible.tau_visDifx[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "(window.window.HVisible.HDirNor*window.window.HVisible.Cor_KMDir*Modelica.Math.sin(window.window.HVisible.alt) + window.window.HVisible.HDifHorCle*window.window.HVisible.Cor_KMDifCle + window.window.HVisible.HDifHorCov*1.0)*window.window.HVisible.tau_visDifx[2]" has unit "W/m2"
-- sub-expression "window.window.HVisible.H_EvaHor[2]" has unit "W"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/ASHREA140/CompareDynamicAndStaticSolarFrac_Case270.mo:64:3-65:84:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather_dyn.y[2] = Room_dyn.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room_dyn.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather_dyn.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/MultizonePostProcessing.mo:41:3-46:59:writable] Error: The conditional expression calc_rel_humidity could not be evaluated.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HGrd[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HGrd[1]" has unit "W/m2"
-- sub-expression "SolarRadiation.y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HDif[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDif[1]" has unit "W/m2"
-- sub-expression "SolarRadiation.y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HDir[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.HDir[1]" has unit "W/m2"
-- sub-expression "SolarRadiation.y" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.H[1]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varRad.H[1]" has unit "W/m2"
-- sub-expression "SolarRadiation.y" has unit "1"
 [/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: weather.deMultiplex.y3[4] = weather.from_degC.u
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "weather.from_degC.u" has unit "K"
 - sub-expression "weather.deMultiplex.y3[4]" has unit "m/s"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/ThermalZone/BaseClasses/PartialThermalZone.mo:133:3-135:111:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/ThermalZone/BaseClasses/PartialThermalZone.mo:38:3-44:57:writable] Error: The conditional expression zoneParam.AExt could not be evaluated.
+[/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: weather.deMultiplex.y3[4] = weather.from_degC.u
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "weather.from_degC.u" has unit "K"
+- sub-expression "weather.deMultiplex.y3[4]" has unit "m/s"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:41:3-41:44:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[2] = varAirExchange.port_b.Q_flow
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varAirExchange.port_b.Q_flow" has unit "W"
+- sub-expression "realOut[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:42:3-42:55:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[3] = infiltrationRate_DIN12831.port_b.Q_flow
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "infiltrationRate_DIN12831.port_b.Q_flow" has unit "W"
+- sub-expression "realOut[3]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:43:3-43:53:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[4] = dynamicVentilation.port_inside.Q_flow
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "dynamicVentilation.port_inside.Q_flow" has unit "W"
+- sub-expression "realOut[4]" has unit "K"
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "Room.WindSpeedPort" has unit "m/s"
@@ -389,31 +86,15 @@ Warning: The units of following sub-expressions need to be equal:
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "Room.WindSpeedPort" has unit "m/s"
 - sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Windows/BaseClasses/HVisible.mo:142:5-143:58:writable] Warning: The following equation is INCONSISTENT due to specified unit information: window.window.HVisible.H_EvaHor[2] = (window.window.HVisible.HDirNor*window.window.HVisible.Cor_KMDir*Modelica.Math.sin(window.window.HVisible.alt) + window.window.HVisible.HDifHorCle*window.window.HVisible.Cor_KMDifCle + window.window.HVisible.HDifHorCov*1.0)*window.window.HVisible.tau_visDifx[2]
+[/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: weather.deMultiplex.y3[4] = weather.from_degC.u
 Warning: The units of following sub-expressions need to be equal:
-- sub-expression "(window.window.HVisible.HDirNor*window.window.HVisible.Cor_KMDir*Modelica.Math.sin(window.window.HVisible.alt) + window.window.HVisible.HDifHorCle*window.window.HVisible.Cor_KMDifCle + window.window.HVisible.HDifHorCov*1.0)*window.window.HVisible.tau_visDifx[2]" has unit "W/m2"
-- sub-expression "window.window.HVisible.H_EvaHor[2]" has unit "W"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/ASHREA140/CompareDynamicAndStaticSolarFrac_Case270.mo:64:3-65:84:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather_dyn.y[2] = Room_dyn.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room_dyn.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather_dyn.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/MultizonePostProcessing.mo:41:3-46:59:writable] Error: The conditional expression calc_rel_humidity could not be evaluated.
+- sub-expression "weather.from_degC.u" has unit "K"
+- sub-expression "weather.deMultiplex.y3[4]" has unit "m/s"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/ThermalZone/BaseClasses/PartialThermalZone.mo:133:3-135:111:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/ThermalZone/BaseClasses/PartialThermalZone.mo:38:3-44:57:writable] Error: The conditional expression zoneParam.AExt could not be evaluated.
 
 
 Error in model:  AixLib.ThermalZones.ReducedOrder.Examples.MultizoneEquipped 
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but multizone.AirHandlingUnit.T_oda is continuous.
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but multizone.AirHandlingUnit.T_oda is continuous.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Examples.MultizoneMoistAirCO2Equipped 
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "Room.WindSpeedPort" has unit "m/s"
@@ -424,26 +105,47 @@ Warning: The units of following sub-expressions need to be equal:
 - sub-expression "Room.WindSpeedPort" has unit "m/s"
 - sub-expression "Source_Weather.y[2]" has unit "K"
 [/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but multizone.AirHandlingUnit.T_oda is continuous.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.House.OFD_MiddleInnerLoadWall.BuildingEnvelope.GroundFloorBuildingEnvelope 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'Livingroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'Livingroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
 
 
 Error in model:  AixLib.ThermalZones.ReducedOrder.Examples.MultizoneMoistAirCO2EquippedSwimmingFacility 
 [/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but multizone.AirHandlingUnit.T_oda is continuous.
 [/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but multizone.AirHandlingUnit.T_oda is continuous.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.MoistSplitter 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/MoistSplitter.mo:18:3-19:62:writable] Error: Internal error NFScalarize.scalarizeEquation could not expand rhs portIn*splitFactor
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/MoistSplitter.mo:18:3-19:62:writable] Error: Internal error NFScalarize.scalarizeEquation could not expand rhs portIn*splitFactor
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow2IwL2IwS1Lf1At1Ro1 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
 
 
 Error in model:  AixLib.ThermalZones.ReducedOrder.ThermalZone.ThermalZone 
@@ -453,9 +155,49 @@ Error in model:  AixLib.ThermalZones.ReducedOrder.ThermalZone.ThermalZone
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/ThermalZone/BaseClasses/PartialThermalZone.mo:38:3-44:57:writable] Error: The conditional expression zoneParam.AExt could not be evaluated.
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.RC.BaseClasses.ExteriorWallContainer 
-[/var/lib/jenkins/ws/LINUX_BUILDS/tmp.build/openmodelica-1.28.0~dev-2226-g4870f77/OMCompiler/Compiler/NFFrontEnd/NFRangeIterator.mo:250:11-251:61:writable] Error: Internal error NFRangeIterator.hasNext got invalid range 1:n
-[/var/lib/jenkins/ws/LINUX_BUILDS/tmp.build/openmodelica-1.28.0~dev-2226-g4870f77/OMCompiler/Compiler/NFFrontEnd/NFRangeIterator.mo:250:11-251:61:writable] Error: Internal error NFRangeIterator.hasNext got invalid range 1:n
+Error in model:  AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.MultizonePostProcessing 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HGrd[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[1]" has unit "W/m2"
+- sub-expression "SolarRadiation.y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HDif[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[1]" has unit "W/m2"
+- sub-expression "SolarRadiation.y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HDir[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[1]" has unit "W/m2"
+- sub-expression "SolarRadiation.y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.H[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[1]" has unit "W/m2"
+- sub-expression "SolarRadiation.y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/MultizonePostProcessing.mo:41:3-46:59:writable] Error: The conditional expression calc_rel_humidity could not be evaluated.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HGrd[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[1]" has unit "W/m2"
+- sub-expression "SolarRadiation.y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HDif[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[1]" has unit "W/m2"
+- sub-expression "SolarRadiation.y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.HDir[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[1]" has unit "W/m2"
+- sub-expression "SolarRadiation.y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/WindowsDoors/WindowSimple.mo:30:3-31:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: SolarRadiation.y = varRad.H[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[1]" has unit "W/m2"
+- sub-expression "SolarRadiation.y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/MultizonePostProcessing.mo:41:3-46:59:writable] Error: The conditional expression calc_rel_humidity could not be evaluated.
 
 
 Error in model:  AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.PartialMultizone 
@@ -479,11 +221,436 @@ Warning: The units of following sub-expressions need to be equal:
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/PartialMultizone.mo:64:3-70:56:writable] Error: The conditional expression ASurTot could not be evaluated.
 
 
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow2IwL1IwS1Gr1Uf1 
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.ASHRAE140.EastWestFacingWindows 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but AirHandlingUnit.T_oda is continuous.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but AirHandlingUnit.T_oda is continuous.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.RC.FiveElements 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/RC/OneElement.mo:62:3-68:57:writable] Error: The conditional expression ATransparent could not be evaluated.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/RC/OneElement.mo:62:3-68:57:writable] Error: The conditional expression ATransparent could not be evaluated.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.ASHRAE140.SouthFacingWindows 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow1IwL2IwS1Lf1At1Ro1 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.House.OFD_MiddleInnerLoadWall.BuildingEnvelope.WholeHouseBuildingEnvelope 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Weather.deMultiplex.y3[4] = Weather.from_degC.u
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Weather.from_degC.u" has unit "K"
+- sub-expression "Weather.deMultiplex.y3[4]" has unit "m/s"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'groundFloor_Building.Livingroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Weather.deMultiplex.y3[4] = Weather.from_degC.u
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Weather.from_degC.u" has unit "K"
+- sub-expression "Weather.deMultiplex.y3[4]" has unit "m/s"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'groundFloor_Building.Livingroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.House.OFD_MiddleInnerLoadWall.BuildingEnvelope.UpperFloorBuildingEnvelope 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'Bedroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'Bedroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.RoomEmpiricalValidation.RoomWarehouse 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow2IwL2IwS1Gr1Uf1 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HGrd[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[1]" has unit "W/m2"
+- sub-expression "constSun[1].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HDif[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[1]" has unit "W/m2"
+- sub-expression "constSun[1].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HDir[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[1]" has unit "W/m2"
+- sub-expression "constSun[1].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.H[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[1]" has unit "W/m2"
+- sub-expression "constSun[1].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HGrd[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[2]" has unit "W/m2"
+- sub-expression "constSun[2].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HDif[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[2]" has unit "W/m2"
+- sub-expression "constSun[2].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HDir[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[2]" has unit "W/m2"
+- sub-expression "constSun[2].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.H[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[2]" has unit "W/m2"
+- sub-expression "constSun[2].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HGrd[3]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[3]" has unit "W/m2"
+- sub-expression "constSun[3].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HDif[3]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[3]" has unit "W/m2"
+- sub-expression "constSun[3].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HDir[3]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[3]" has unit "W/m2"
+- sub-expression "constSun[3].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.H[3]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[3]" has unit "W/m2"
+- sub-expression "constSun[3].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HGrd[4]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[4]" has unit "W/m2"
+- sub-expression "constSun[4].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HDif[4]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[4]" has unit "W/m2"
+- sub-expression "constSun[4].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HDir[4]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[4]" has unit "W/m2"
+- sub-expression "constSun[4].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.H[4]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[4]" has unit "W/m2"
+- sub-expression "constSun[4].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HGrd[5]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[5]" has unit "W/m2"
+- sub-expression "constSun[5].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HDif[5]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[5]" has unit "W/m2"
+- sub-expression "constSun[5].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HDir[5]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[5]" has unit "W/m2"
+- sub-expression "constSun[5].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.H[5]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[5]" has unit "W/m2"
+- sub-expression "constSun[5].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HGrd[6]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[6]" has unit "W/m2"
+- sub-expression "constSun[6].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HDif[6]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[6]" has unit "W/m2"
+- sub-expression "constSun[6].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HDir[6]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[6]" has unit "W/m2"
+- sub-expression "constSun[6].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.H[6]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[6]" has unit "W/m2"
+- sub-expression "constSun[6].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/ASHREA140/CompareDynamicAndStaticSolarFrac_Case270.mo:64:3-65:84:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather_dyn.y[2] = Room_dyn.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room_dyn.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather_dyn.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HGrd[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[1]" has unit "W/m2"
+- sub-expression "constSun[1].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HDif[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[1]" has unit "W/m2"
+- sub-expression "constSun[1].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.HDir[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[1]" has unit "W/m2"
+- sub-expression "constSun[1].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[1].y = varRad.H[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[1]" has unit "W/m2"
+- sub-expression "constSun[1].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HGrd[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[2]" has unit "W/m2"
+- sub-expression "constSun[2].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HDif[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[2]" has unit "W/m2"
+- sub-expression "constSun[2].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.HDir[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[2]" has unit "W/m2"
+- sub-expression "constSun[2].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[2].y = varRad.H[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[2]" has unit "W/m2"
+- sub-expression "constSun[2].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HGrd[3]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[3]" has unit "W/m2"
+- sub-expression "constSun[3].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HDif[3]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[3]" has unit "W/m2"
+- sub-expression "constSun[3].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.HDir[3]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[3]" has unit "W/m2"
+- sub-expression "constSun[3].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[3].y = varRad.H[3]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[3]" has unit "W/m2"
+- sub-expression "constSun[3].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HGrd[4]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[4]" has unit "W/m2"
+- sub-expression "constSun[4].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HDif[4]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[4]" has unit "W/m2"
+- sub-expression "constSun[4].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.HDir[4]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[4]" has unit "W/m2"
+- sub-expression "constSun[4].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[4].y = varRad.H[4]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[4]" has unit "W/m2"
+- sub-expression "constSun[4].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HGrd[5]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[5]" has unit "W/m2"
+- sub-expression "constSun[5].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HDif[5]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[5]" has unit "W/m2"
+- sub-expression "constSun[5].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.HDir[5]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[5]" has unit "W/m2"
+- sub-expression "constSun[5].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[5].y = varRad.H[5]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[5]" has unit "W/m2"
+- sub-expression "constSun[5].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HGrd[6]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HGrd[6]" has unit "W/m2"
+- sub-expression "constSun[6].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HDif[6]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDif[6]" has unit "W/m2"
+- sub-expression "constSun[6].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.HDir[6]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.HDir[6]" has unit "W/m2"
+- sub-expression "constSun[6].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/OFDHeatLoad.mo:89:3-92:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: constSun[6].y = varRad.H[6]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.H[6]" has unit "W/m2"
+- sub-expression "constSun[6].y" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Examples/ASHREA140/CompareDynamicAndStaticSolarFrac_Case270.mo:64:3-65:84:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather_dyn.y[2] = Room_dyn.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room_dyn.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather_dyn.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.House.OFD_MiddleInnerLoadWall.BuildingEnvelope.GroundFloorBuildingEnvelope 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'Livingroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'Livingroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow1IwL2IwS1Gr1Uf1 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Windows/BaseClasses/HVisible.mo:142:5-143:58:writable] Warning: The following equation is INCONSISTENT due to specified unit information: shadedWindow.shadedWindow.window.HVisible.H_EvaHor[2] = (shadedWindow.shadedWindow.window.HVisible.HDirNor*shadedWindow.shadedWindow.window.HVisible.Cor_KMDir*Modelica.Math.sin(shadedWindow.shadedWindow.window.HVisible.alt) + shadedWindow.shadedWindow.window.HVisible.HDifHorCle*shadedWindow.shadedWindow.window.HVisible.Cor_KMDifCle + shadedWindow.shadedWindow.window.HVisible.HDifHorCov*1.0)*shadedWindow.shadedWindow.window.HVisible.tau_visDifx[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "(shadedWindow.shadedWindow.window.HVisible.HDirNor*shadedWindow.shadedWindow.window.HVisible.Cor_KMDir*Modelica.Math.sin(shadedWindow.shadedWindow.window.HVisible.alt) + shadedWindow.shadedWindow.window.HVisible.HDifHorCle*shadedWindow.shadedWindow.window.HVisible.Cor_KMDifCle + shadedWindow.shadedWindow.window.HVisible.HDifHorCov*1.0)*shadedWindow.shadedWindow.window.HVisible.tau_visDifx[2]" has unit "W/m2"
+- sub-expression "shadedWindow.shadedWindow.window.HVisible.H_EvaHor[2]" has unit "W"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Windows/BaseClasses/HVisible.mo:142:5-143:58:writable] Warning: The following equation is INCONSISTENT due to specified unit information: shadedWindow.shadedWindow.window.HVisible.H_EvaHor[2] = (shadedWindow.shadedWindow.window.HVisible.HDirNor*shadedWindow.shadedWindow.window.HVisible.Cor_KMDir*Modelica.Math.sin(shadedWindow.shadedWindow.window.HVisible.alt) + shadedWindow.shadedWindow.window.HVisible.HDifHorCle*shadedWindow.shadedWindow.window.HVisible.Cor_KMDifCle + shadedWindow.shadedWindow.window.HVisible.HDifHorCov*1.0)*shadedWindow.shadedWindow.window.HVisible.tau_visDifx[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "(shadedWindow.shadedWindow.window.HVisible.HDirNor*shadedWindow.shadedWindow.window.HVisible.Cor_KMDir*Modelica.Math.sin(shadedWindow.shadedWindow.window.HVisible.alt) + shadedWindow.shadedWindow.window.HVisible.HDifHorCle*shadedWindow.shadedWindow.window.HVisible.Cor_KMDifCle + shadedWindow.shadedWindow.window.HVisible.HDifHorCov*1.0)*shadedWindow.shadedWindow.window.HVisible.tau_visDifx[2]" has unit "W/m2"
+- sub-expression "shadedWindow.shadedWindow.window.HVisible.H_EvaHor[2]" has unit "W"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.Components.Walls.Wall 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'windowModel.corrSolGain' has partial type 'CorrSolGain'.
 
 
 Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow2IwL1IwS1Lf1At1Ro1 
@@ -509,177 +676,11 @@ Warning: The units of following sub-expressions need to be equal:
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
 
 
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow2IwL2IwS1Gr1Uf1 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow2IwL1IwS1Gr1Uf1 
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.ASHRAE140.SouthFacingWindows 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Weather.deMultiplex.y3[4] = Weather.from_degC.u
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Weather.from_degC.u" has unit "K"
-- sub-expression "Weather.deMultiplex.y3[4]" has unit "m/s"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Weather.deMultiplex.y3[4] = Weather.from_degC.u
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Weather.from_degC.u" has unit "K"
-- sub-expression "Weather.deMultiplex.y3[4]" has unit "m/s"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.House.OFD_MiddleInnerLoadWall.BuildingEnvelope.WholeHouseBuildingEnvelope 
-[/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: weather.deMultiplex.y3[4] = weather.from_degC.u
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "weather.from_degC.u" has unit "K"
-- sub-expression "weather.deMultiplex.y3[4]" has unit "m/s"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'groundFloor_Building.Livingroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/BoundaryConditions/WeatherData/Old/WeatherTRY/Weather.mo:123:7-123:46:writable] Warning: The following equation is INCONSISTENT due to specified unit information: weather.deMultiplex.y3[4] = weather.from_degC.u
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "weather.from_degC.u" has unit "K"
-- sub-expression "weather.deMultiplex.y3[4]" has unit "m/s"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'groundFloor_Building.Livingroom.outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.BaseClasses.PartialRoomFourWalls 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:41:3-41:44:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[2] = varAirExchange.port_b.Q_flow
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varAirExchange.port_b.Q_flow" has unit "W"
-- sub-expression "realOut[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:42:3-42:55:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[3] = infiltrationRate_DIN12831.port_b.Q_flow
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "infiltrationRate_DIN12831.port_b.Q_flow" has unit "W"
-- sub-expression "realOut[3]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:43:3-43:53:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[4] = dynamicVentilation.port_inside.Q_flow
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "dynamicVentilation.port_inside.Q_flow" has unit "W"
-- sub-expression "realOut[4]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Windows/BaseClasses/HVisible.mo:142:5-143:58:writable] Warning: The following equation is INCONSISTENT due to specified unit information: shadedWindow.shadedWindow.window.HVisible.H_EvaHor[2] = (shadedWindow.shadedWindow.window.HVisible.HDirNor*shadedWindow.shadedWindow.window.HVisible.Cor_KMDir*Modelica.Math.sin(shadedWindow.shadedWindow.window.HVisible.alt) + shadedWindow.shadedWindow.window.HVisible.HDifHorCle*shadedWindow.shadedWindow.window.HVisible.Cor_KMDifCle + shadedWindow.shadedWindow.window.HVisible.HDifHorCov*1.0)*shadedWindow.shadedWindow.window.HVisible.tau_visDifx[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "(shadedWindow.shadedWindow.window.HVisible.HDirNor*shadedWindow.shadedWindow.window.HVisible.Cor_KMDir*Modelica.Math.sin(shadedWindow.shadedWindow.window.HVisible.alt) + shadedWindow.shadedWindow.window.HVisible.HDifHorCle*shadedWindow.shadedWindow.window.HVisible.Cor_KMDifCle + shadedWindow.shadedWindow.window.HVisible.HDifHorCov*1.0)*shadedWindow.shadedWindow.window.HVisible.tau_visDifx[2]" has unit "W/m2"
-- sub-expression "shadedWindow.shadedWindow.window.HVisible.H_EvaHor[2]" has unit "W"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:41:3-41:44:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[2] = varAirExchange.port_b.Q_flow
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "varAirExchange.port_b.Q_flow" has unit "W"
-- sub-expression "realOut[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:42:3-42:55:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[3] = infiltrationRate_DIN12831.port_b.Q_flow
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "infiltrationRate_DIN12831.port_b.Q_flow" has unit "W"
-- sub-expression "realOut[3]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/DryAir/DryAir_test.mo:43:3-43:53:writable] Warning: The following equation is INCONSISTENT due to specified unit information: realOut[4] = dynamicVentilation.port_inside.Q_flow
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "dynamicVentilation.port_inside.Q_flow" has unit "W"
-- sub-expression "realOut[4]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Windows/BaseClasses/HVisible.mo:142:5-143:58:writable] Warning: The following equation is INCONSISTENT due to specified unit information: shadedWindow.shadedWindow.window.HVisible.H_EvaHor[2] = (shadedWindow.shadedWindow.window.HVisible.HDirNor*shadedWindow.shadedWindow.window.HVisible.Cor_KMDir*Modelica.Math.sin(shadedWindow.shadedWindow.window.HVisible.alt) + shadedWindow.shadedWindow.window.HVisible.HDifHorCle*shadedWindow.shadedWindow.window.HVisible.Cor_KMDifCle + shadedWindow.shadedWindow.window.HVisible.HDifHorCov*1.0)*shadedWindow.shadedWindow.window.HVisible.tau_visDifx[2]
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "(shadedWindow.shadedWindow.window.HVisible.HDirNor*shadedWindow.shadedWindow.window.HVisible.Cor_KMDir*Modelica.Math.sin(shadedWindow.shadedWindow.window.HVisible.alt) + shadedWindow.shadedWindow.window.HVisible.HDifHorCle*shadedWindow.shadedWindow.window.HVisible.Cor_KMDifCle + shadedWindow.shadedWindow.window.HVisible.HDifHorCov*1.0)*shadedWindow.shadedWindow.window.HVisible.tau_visDifx[2]" has unit "W/m2"
-- sub-expression "shadedWindow.shadedWindow.window.HVisible.H_EvaHor[2]" has unit "W"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.RC.FiveElements 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/RC/OneElement.mo:62:3-68:57:writable] Error: The conditional expression ATransparent could not be evaluated.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/RC/OneElement.mo:62:3-68:57:writable] Error: The conditional expression ATransparent could not be evaluated.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Ow1IwL2IwS1Gr1Uf1 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "Room.WindSpeedPort" has unit "m/s"
-- sub-expression "Source_Weather.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'outside_wall1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.MoistSplitter 
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/MoistSplitter.mo:18:3-19:62:writable] Error: Internal error NFScalarize.scalarizeEquation could not expand rhs portIn*splitFactor
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/MoistSplitter.mo:18:3-19:62:writable] Error: Internal error NFScalarize.scalarizeEquation could not expand rhs portIn*splitFactor
 
 
 Error in model:  AixLib.ThermalZones.HighOrder.Rooms.RoomEmpiricalValidation.RoomTwinHouseN2 
@@ -689,8 +690,47 @@ Error in model:  AixLib.ThermalZones.HighOrder.Rooms.RoomEmpiricalValidation.Roo
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'wallSouth.windowModel.corrSolGain' has partial type 'CorrSolGain'.
 
 
-Error in model:  AixLib.ThermalZones.HighOrder.Components.Walls.Wall 
+Error in model:  AixLib.ThermalZones.ReducedOrder.Multizone.Multizone 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/Walls/OutsideWall.mo:55:3-56:65:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Solarradiation.y = varRad.incAng[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.incAng[1]" has unit "1"
+- sub-expression "Solarradiation.y" has unit "W/m2"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Windows/BaseClasses/HVisible.mo:142:5-143:58:writable] Warning: The following equation is INCONSISTENT due to specified unit information: window.window.HVisible.H_EvaHor[2] = (window.window.HVisible.HDirNor*window.window.HVisible.Cor_KMDir*Modelica.Math.sin(window.window.HVisible.alt) + window.window.HVisible.HDifHorCle*window.window.HVisible.Cor_KMDifCle + window.window.HVisible.HDifHorCov*1.0)*window.window.HVisible.tau_visDifx[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "(window.window.HVisible.HDirNor*window.window.HVisible.Cor_KMDir*Modelica.Math.sin(window.window.HVisible.alt) + window.window.HVisible.HDifHorCle*window.window.HVisible.Cor_KMDifCle + window.window.HVisible.HDifHorCov*1.0)*window.window.HVisible.tau_visDifx[2]" has unit "W/m2"
+- sub-expression "window.window.HVisible.H_EvaHor[2]" has unit "W"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/PartialMultizone.mo:64:3-70:56:writable] Error: The conditional expression ASurTot could not be evaluated.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Examples/Walls/OutsideWall.mo:55:3-56:65:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Solarradiation.y = varRad.incAng[1]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "varRad.incAng[1]" has unit "1"
+- sub-expression "Solarradiation.y" has unit "W/m2"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Windows/BaseClasses/HVisible.mo:142:5-143:58:writable] Warning: The following equation is INCONSISTENT due to specified unit information: window.window.HVisible.H_EvaHor[2] = (window.window.HVisible.HDirNor*window.window.HVisible.Cor_KMDir*Modelica.Math.sin(window.window.HVisible.alt) + window.window.HVisible.HDifHorCle*window.window.HVisible.Cor_KMDifCle + window.window.HVisible.HDifHorCov*1.0)*window.window.HVisible.tau_visDifx[2]
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "(window.window.HVisible.HDirNor*window.window.HVisible.Cor_KMDir*Modelica.Math.sin(window.window.HVisible.alt) + window.window.HVisible.HDifHorCle*window.window.HVisible.Cor_KMDifCle + window.window.HVisible.HDifHorCov*1.0)*window.window.HVisible.tau_visDifx[2]" has unit "W/m2"
+- sub-expression "window.window.HVisible.H_EvaHor[2]" has unit "W"
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/ReducedOrder/Multizone/BaseClasses/PartialMultizone.mo:64:3-70:56:writable] Error: The conditional expression ASurTot could not be evaluated.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Examples.MultizoneMoistAirCO2Equipped 
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but multizone.AirHandlingUnit.T_oda is continuous.
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but multizone.AirHandlingUnit.T_oda is continuous.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.RC.BaseClasses.ExteriorWallContainer 
+[/var/lib/jenkins/ws/LINUX_BUILDS/tmp.build/openmodelica-1.28.0~dev-2226-g4870f77/OMCompiler/Compiler/NFFrontEnd/NFRangeIterator.mo:250:11-251:61:writable] Error: Internal error NFRangeIterator.hasNext got invalid range 1:n
+[/var/lib/jenkins/ws/LINUX_BUILDS/tmp.build/openmodelica-1.28.0~dev-2226-g4870f77/OMCompiler/Compiler/NFFrontEnd/NFRangeIterator.mo:250:11-251:61:writable] Error: Internal error NFRangeIterator.hasNext got invalid range 1:n
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.Rooms.OFD.Attic_Ro2Lf5 
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'roof1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Validation/ASHRAE140/BaseClasses/PartialCase.mo:197:3-200:24:writable] Warning: The following equation is INCONSISTENT due to specified unit information: Source_Weather.y[2] = Room.WindSpeedPort
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "Room.WindSpeedPort" has unit "m/s"
+- sub-expression "Source_Weather.y[2]" has unit "K"
 [/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/Walls/Wall.mo:80:22-80:56:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'windowModel.corrSolGain' has partial type 'CorrSolGain'.
+[/home/runner/work/AixLib/AixLib/AixLib/ThermalZones/HighOrder/Components/WindowsDoors/BaseClasses/PartialWindow.mo:17:3-17:188:writable] Error: Component 'roof1.windowModel.corrSolGain' has partial type 'CorrSolGain'.
