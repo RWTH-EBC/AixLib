@@ -6,14 +6,26 @@
 # OpenModelica: check and simulate run on GitHub-hosted runners (no license needed), in
 # parallel to the Dymola jobs. They only inform, as allow_failure on GitLab: errors are
 # shown in the job, the results and the pull request summary, but do not fail the run.
-# Like the Dymola jobs they test the whole library, or only the changed models with
-# ci_changed_only. Jobs that take longer than the time limit are reported as failed.
+# The OpenModelica check always tests the whole library (it takes about a minute).
 # The IBPSA merge is a separate workflow (ibpsa-merge.yml).
 # The OpenModelica badge of the README is created in the publish job (default branch).
 #
+# Scope of the model tests (Dymola check, simulate, regression and OpenModelica simulate):
+#   - push to a branch: only the models affected by the changes of the branch compared to
+#     the default branch: changed classes and all examples that use them, also through
+#     inheritance, redeclarations, media and changed resources (job affected_models,
+#     ModelicaPyCI.structure.affected_models). Quick feedback while working.
+#   - full CI (whole library): on the default branch, when a review is requested in the
+#     pull request or a draft is marked ready for review (full-ci-on-review.yml), with
+#     "Run workflow" or with the commit keyword ci_full.
+#   - A complete full CI sets the commit status "Modelica CI / full" on its commit
+#     (pending while it runs, success or failure at the end). Pushes that test only the
+#     affected models set it to pending. With this status required in the branch
+#     protection, a pull request can only be merged after a successful full CI on its
+#     latest commit.
+#
 # Duration: the Dymola jobs run one after another as long as there is only one runner
-# with the label dymola, so a full pipeline takes several hours. Use the commit keywords
-# (e.g. ci_changed_only or a single stage) for quick feedback on a branch.
+# with the label dymola, so a full pipeline takes several hours.
 #
 # Requirements:
 #   - A self-hosted Linux runner with Docker and the labels [self-hosted, linux, dymola]
@@ -28,6 +40,8 @@
 #       read_registry. Moving the image needs no change of this file.
 #   - OpenModelica jobs: nothing to set up (OpenModelica and the libraries of the uses
 #     annotation are installed in every run, see .github/actions/setup-openmodelica-ci).
+#   - Branch protection of the default branch: require the status check
+#     "Modelica CI / full" (Settings -> Branches or Rules -> Rulesets).
 #   - Settings -> Actions -> General -> Workflow permissions:
 #     "Allow GitHub Actions to create and approve pull requests" (HTML correction PRs).
 #   - GitHub Pages served from the branch gh-pages, folder /docs. Results of a branch are
@@ -35,8 +49,9 @@
 #     an open pull request, otherwise removed after 14 days without commits).
 #
 # Commit keywords (as before on GitLab):
-#   no keyword of this list     -> full pipeline (always on the default branch)
-#   ci_changed_only             -> full pipeline, only models changed in this branch
+#   no keyword of this list     -> all stages (always on the default branch); scope as above
+#   ci_full                     -> all stages, whole library (full CI, see above)
+#   ci_changed_only             -> only the affected models, also in a manual run
 #   ci_reference_check / ci_html / ci_style_check / ci_check_naming / ci_check /
 #   ci_simulate / ci_regression_test / ci_om_check / ci_om_simulate
 #                               -> only the respective stage
@@ -44,7 +59,7 @@
 #                               -> create and push the check / simulate whitelist
 #
 # Manual runs: Actions -> "Modelica CI (Dymola)" -> "Run workflow"; the keywords above
-# can be entered in the field ci_keywords (empty: full pipeline). GitHub only offers
+# can be entered in the field ci_keywords (empty: full CI, whole library). GitHub only offers
 # "Run workflow" (and the automatic restart after new reference results) once this
 # file exists on the default branch.
 # Note: the whole commit message is searched (exact words, ci_check does not match
@@ -66,12 +81,14 @@
 #     and changed reference results (deviations compared to the default branch, plots
 #     main vs. branch), with links to the plots
 #   - runs started with "Run workflow" or by the restart above are not shown in the checks
-#     of a pull request by GitHub; they set the commit status "Modelica CI (Dymola) / restarted
-#     run" (pending -> success / failure / error) on their commit instead
+#     of a pull request by GitHub; a full CI sets "Modelica CI / full", other such runs set
+#     the commit status "Modelica CI (Dymola) / restarted run" (pending -> success /
+#     failure / error) on their commit instead
 #   - an open pull request gets an initial comment with the contribution guidelines
 #
 # Intentionally push-only: the runner is self-hosted and AixLib is public, so
-# workflows from fork pull requests must never run on it.
+# workflows from fork pull requests must never run on it. A pull request from a fork
+# gets no full CI: push its branch to this repository to test and merge it.
 
 name: Modelica CI (Dymola)
 
@@ -85,8 +102,8 @@ on:
     inputs:
       ci_keywords:
         description: >-
-          Commit keywords to run only some stages, e.g. "ci_check ci_simulate".
-          Empty: full pipeline.
+          Commit keywords to run only some stages, e.g. "ci_check ci_simulate", or
+          ci_changed_only for the affected models only. Empty: full CI, whole library.
         required: false
         default: ""
         type: string
@@ -107,7 +124,6 @@ env:
   MAIN_BRANCH: ${{ github.event.repository.default_branch }}   # main or master, taken from the repository settings
   PAGE_URL: https://rwth-ebc.github.io/AixLib
   TEMPLATES_URL: https://github.com/RWTH-EBC/MoCITempGen.git@03_openModelica
-  CHANGED_FLAG: ${{ contains((github.event.head_commit.message || inputs.ci_keywords), 'ci_changed_only') && '--changed-flag' || '' }}
 
 defaults:
   run:
@@ -116,8 +132,10 @@ defaults:
 jobs:
   dispatch_status_start:
     # GitHub does not link workflow_dispatch runs to the pull request; a commit status does.
+    # Full CI runs report "Modelica CI / full" instead (job keywords and full_ci_status).
     name: Report restarted run (start)
-    if: github.event_name == 'workflow_dispatch'
+    needs: keywords
+    if: github.event_name == 'workflow_dispatch' && needs.keywords.outputs.full_pipeline != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -139,7 +157,11 @@ jobs:
     name: Commit keywords
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      statuses: write
     outputs:
+      scope: ${{ steps.parse.outputs.scope }}
+      full_pipeline: ${{ steps.parse.outputs.full_pipeline }}
       reference_check: ${{ steps.parse.outputs.reference_check }}
       html: ${{ steps.parse.outputs.html }}
       style_check: ${{ steps.parse.outputs.style_check }}
@@ -161,14 +183,28 @@ jobs:
           words="$(printf '%s' "$MESSAGE" | tr -c 'A-Za-z0-9_' '\n' | grep -x 'ci_[a-z_]*' | sort -u || true)"
           has() { grep -qx "$1" <<< "$words"; }
           stage_keyword=false
-          for keyword in ci_changed_only ci_reference_check ci_html ci_style_check ci_check_naming \
+          for keyword in ci_reference_check ci_html ci_style_check ci_check_naming \
               ci_check ci_simulate ci_regression_test ci_create_model_whitelist ci_create_example_whitelist \
               ci_om_check ci_om_simulate; do
             has "$keyword" && stage_keyword=true
           done
           all=false
-          if [ "$ON_DEFAULT_BRANCH" == "true" ] || [ "$stage_keyword" == "false" ] || has ci_changed_only; then
+          if [ "$ON_DEFAULT_BRANCH" == "true" ] || [ "$stage_keyword" == "false" ]; then
             all=true
+          fi
+          # Scope of the model tests: whole library (full) or the affected models (changed)
+          if [ "$ON_DEFAULT_BRANCH" == "true" ] || has ci_full; then
+            scope=full
+          elif has ci_changed_only; then
+            scope=changed
+          elif [ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]; then
+            scope=full
+          else
+            scope=changed
+          fi
+          full_pipeline=false
+          if [ "$scope" == "full" ] && [ "$all" == "true" ]; then
+            full_pipeline=true
           fi
           stage() { if [ "$all" == "true" ] || has "$1"; then echo true; else echo false; fi; }
           only() { if has "$1"; then echo true; else echo false; fi; }
@@ -184,8 +220,81 @@ jobs:
             echo "create_example_whitelist=$(only ci_create_example_whitelist)"
             echo "om_check=$(stage ci_om_check)"
             echo "om_simulate=$(stage ci_om_simulate)"
+            echo "scope=$scope"
+            echo "full_pipeline=$full_pipeline"
           } | tee -a "$GITHUB_OUTPUT"
           echo "Keywords found: $(tr '\n' ' ' <<< "$words")"
+      - name: Set the commit status of the full CI
+        # Required in the branch protection: success only after a complete full CI
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SCOPE: ${{ steps.parse.outputs.scope }}
+          FULL_PIPELINE: ${{ steps.parse.outputs.full_pipeline }}
+        run: |
+          CONTEXT="Modelica CI / full"
+          if [ "$FULL_PIPELINE" == "true" ]; then
+            DESCRIPTION="Full CI running (whole library)"
+          elif [ "$GITHUB_EVENT_NAME" == "push" ] && [ "$SCOPE" == "changed" ]; then
+            current="$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/status" \
+              --jq ".statuses[] | select(.context == \"$CONTEXT\") | .state" || true)"
+            if [ "$current" == "success" ]; then
+              echo "The full CI already passed on this commit."
+              exit 0
+            fi
+            DESCRIPTION="Only affected models tested. The full CI starts when a review is requested."
+          else
+            echo "Partial run, the status of the full CI is not changed."
+            exit 0
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" \
+            -f state=pending -f context="$CONTEXT" -f description="$DESCRIPTION" \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >/dev/null \
+            || echo "::warning::Could not set the commit status."
+
+  affected_models:
+    name: Affected models
+    # Runs that test only the affected models: the changed classes and all examples that
+    # use them, found with OpenModelica (ModelicaPyCI.structure.affected_models). If they
+    # cannot be determined, the model jobs test the whole library.
+    needs: keywords
+    if: >-
+      needs.keywords.outputs.scope == 'changed' && (
+        needs.keywords.outputs.check == 'true' || needs.keywords.outputs.simulate == 'true' ||
+        needs.keywords.outputs.regression_test == 'true' || needs.keywords.outputs.om_simulate == 'true')
+    runs-on: ubuntu-24.04   # OpenModelica has no apt packages for newer Ubuntu releases yet
+    timeout-minutes: 90
+    outputs:
+      changed_flag: ${{ steps.affected.outputs.changed_flag }}
+      check: ${{ steps.affected.outputs.check }}
+      simulate: ${{ steps.affected.outputs.simulate }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup-openmodelica-ci
+      - name: Find the affected models
+        id: affected
+        run: |
+          if ! python -c "import ModelicaPyCI.structure.affected_models" 2>/dev/null; then
+            echo "::warning::This ModelicaPyCI version cannot determine the affected models, the whole library is tested."
+            exit 0
+          fi
+          if python -m ModelicaPyCI.structure.affected_models --library "$LIBRARY" --main-branch "$MAIN_BRANCH" \
+              --output affected_models.json --summary-file "$GITHUB_STEP_SUMMARY"; then
+            {
+              echo "changed_flag=--changed-flag"
+              echo "check=$(jq '.check | length' affected_models.json)"
+              echo "simulate=$(jq '.simulate | length' affected_models.json)"
+            } | tee -a "$GITHUB_OUTPUT"
+          else
+            echo "::warning::The affected models could not be determined, the whole library is tested."
+          fi
+      - uses: actions/upload-artifact@v7
+        if: steps.affected.outputs.changed_flag != ''
+        with:
+          name: affected-models
+          path: affected_models.json
+          retention-days: 7
 
   reference_check:
     name: Reference results
@@ -410,7 +519,7 @@ jobs:
 
   model_check:
     name: Check ${{ matrix.name }}
-    needs: [keywords, reference_check, html_check]
+    needs: [keywords, affected_models, reference_check, html_check]
     if: >-
       !cancelled() && !contains(needs.*.result, 'failure') && (
         needs.keywords.outputs.check == 'true')
@@ -435,7 +544,16 @@ jobs:
         with:
           fetch-depth: 0
       - uses: ./.github/actions/setup-modelica-ci
+      - uses: ./.github/actions/affected-models
+        id: models
+        with:
+          changed-flag: ${{ needs.affected_models.outputs.changed_flag }}
+          kind: check
+          packages: ${{ matrix.packages }}
       - name: Check models
+        if: steps.models.outputs.run == 'true'
+        env:
+          CHANGED_FLAG: ${{ needs.affected_models.outputs.changed_flag }}
         run: |
           xvfb-run -n 77 python -m ModelicaPyCI.unittest.validatetest --dym-options DYM_CHECK \
             --filter-whitelist-flag $CHANGED_FLAG \
@@ -451,7 +569,7 @@ jobs:
 
   simulate:
     name: Simulate ${{ matrix.name }}
-    needs: [keywords, reference_check, html_check, model_check]
+    needs: [keywords, affected_models, reference_check, html_check, model_check]
     if: >-
       !cancelled() && !contains(needs.*.result, 'failure') && (
         needs.keywords.outputs.simulate == 'true')
@@ -476,7 +594,16 @@ jobs:
         with:
           fetch-depth: 0
       - uses: ./.github/actions/setup-modelica-ci
+      - uses: ./.github/actions/affected-models
+        id: models
+        with:
+          changed-flag: ${{ needs.affected_models.outputs.changed_flag }}
+          kind: simulate
+          packages: ${{ matrix.packages }}
       - name: Simulate examples
+        if: steps.models.outputs.run == 'true'
+        env:
+          CHANGED_FLAG: ${{ needs.affected_models.outputs.changed_flag }}
         run: |
           xvfb-run -n 77 python -m ModelicaPyCI.unittest.validatetest --dym-options DYM_SIM \
             --filter-whitelist-flag $CHANGED_FLAG \
@@ -492,7 +619,7 @@ jobs:
 
   regression:
     name: Regression ${{ matrix.name }}
-    needs: [keywords, reference_check, html_check, model_check, simulate]
+    needs: [keywords, affected_models, reference_check, html_check, model_check, simulate]
     if: >-
       !cancelled() && !contains(needs.*.result, 'failure') && (
         needs.keywords.outputs.regression_test == 'true')
@@ -518,11 +645,19 @@ jobs:
         with:
           fetch-depth: 0
       - uses: ./.github/actions/setup-modelica-ci
+      - uses: ./.github/actions/affected-models
+        id: models
+        with:
+          changed-flag: ${{ needs.affected_models.outputs.changed_flag }}
+          kind: simulate
+          packages: ${{ matrix.packages }}
       - name: Regression test
         id: regression
+        if: matrix.coverage || steps.models.outputs.run == 'true'
         working-directory: ${{ env.LIBRARY }}
         env:
           MODE_FLAGS: ${{ matrix.coverage && '--coverage-only' || '--batch' }}
+          CHANGED_FLAG: ${{ needs.affected_models.outputs.changed_flag }}
         run: |
           export CI_PYTHON_CONFIG_FILE="../ci/config/modelica_py_ci_config.toml"
           xvfb-run -n 77 python -m ModelicaPyCI.unittest.reference_check $MODE_FLAGS $CHANGED_FLAG \
@@ -537,8 +672,12 @@ jobs:
           if ! grep -q "FAIL" ci/Configfiles/exit.sh 2>/dev/null; then
             exit 0
           fi
+          # One result folder per tested package: the package group (whole library) or
+          # sub-packages such as Fluid.BoilerCHP.Examples (affected models only)
+          packages="$(find ci/result/regression -mindepth 1 -maxdepth 1 -type d ! -name referencefiles -printf '%f\n')"
+          # shellcheck disable=SC2086
           python -m ModelicaPyCI.converter.google_charts --funnel-comp-flag --error-flag \
-            --templates-url "$TEMPLATES_URL" --library "$LIBRARY" --packages ${{ matrix.packages }}
+            --templates-url "$TEMPLATES_URL" --library "$LIBRARY" --packages $packages
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
@@ -572,16 +711,9 @@ jobs:
         id: om
         continue-on-error: true
         timeout-minutes: 280   # step limit: the result is still recorded and uploaded
+        # Always the whole library: the check takes about a minute
         run: |
-          SCOPE_FLAGS=""
-          if [ -n "$CHANGED_FLAG" ]; then
-            SCOPE_FLAGS="--changed-flag"
-            # newer ModelicaPyCI compares with the default branch instead of the last two commits
-            if python -m ModelicaPyCI.unittest.om_check --help | grep -q -- "--main-branch"; then
-              SCOPE_FLAGS="$SCOPE_FLAGS --main-branch $MAIN_BRANCH"
-            fi
-          fi
-          python -m ModelicaPyCI.unittest.om_check --om-options OM_CHECK --filter-whitelist-flag $SCOPE_FLAGS \
+          python -m ModelicaPyCI.unittest.om_check --om-options OM_CHECK --filter-whitelist-flag \
             --packages ${{ matrix.packages }} --library "$LIBRARY"
       - name: Record the result
         # Read by the publish job (results on GitHub Pages and pull request summary)
@@ -605,8 +737,10 @@ jobs:
   om_simulate:
     name: OpenModelica simulate ${{ matrix.name }}
     # Informative only (allow_failure on GitLab), see the header of this file.
-    needs: keywords
-    if: needs.keywords.outputs.om_simulate == 'true'
+    needs: [keywords, affected_models]
+    if: >-
+      !cancelled() && needs.affected_models.result != 'failure' &&
+      needs.keywords.outputs.om_simulate == 'true'
     runs-on: ubuntu-24.04   # OpenModelica has no apt packages for newer Ubuntu releases yet
     timeout-minutes: 350
     strategy:
@@ -623,20 +757,21 @@ jobs:
         with:
           fetch-depth: 0
       - uses: ./.github/actions/setup-openmodelica-ci
+      - uses: ./.github/actions/affected-models
+        id: models
+        with:
+          changed-flag: ${{ needs.affected_models.outputs.changed_flag }}
+          kind: simulate
+          packages: ${{ matrix.packages }}
       - name: Simulate examples with OpenModelica
         id: om
+        if: steps.models.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 330   # step limit: the result is still recorded and uploaded
+        env:
+          CHANGED_FLAG: ${{ needs.affected_models.outputs.changed_flag }}
         run: |
-          SCOPE_FLAGS=""
-          if [ -n "$CHANGED_FLAG" ]; then
-            SCOPE_FLAGS="--changed-flag"
-            # newer ModelicaPyCI compares with the default branch instead of the last two commits
-            if python -m ModelicaPyCI.unittest.om_check --help | grep -q -- "--main-branch"; then
-              SCOPE_FLAGS="$SCOPE_FLAGS --main-branch $MAIN_BRANCH"
-            fi
-          fi
-          python -m ModelicaPyCI.unittest.om_check --om-options OM_SIM --filter-whitelist-flag $SCOPE_FLAGS \
+          python -m ModelicaPyCI.unittest.om_check --om-options OM_SIM --filter-whitelist-flag $CHANGED_FLAG \
             --packages ${{ matrix.packages }} --library "$LIBRARY"
       - name: Record the result
         # Read by the publish job (results on GitHub Pages and pull request summary)
@@ -714,7 +849,7 @@ jobs:
 
   publish:
     name: Publish results
-    needs: [reference_check, html_check, style_check, naming_guideline, model_check, simulate, regression, whitelists, om_check, om_simulate]
+    needs: [keywords, affected_models, reference_check, html_check, style_check, naming_guideline, model_check, simulate, regression, whitelists, om_check, om_simulate]
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -779,7 +914,10 @@ jobs:
           outcome() {
             local files=("$STAGE_RESULTS"/om-"$1"-*/OM_check/status/"$1"-*.txt)
             [ -e "${files[0]}" ] || return 0
-            if grep -qx failure "${files[@]}"; then echo failure; else echo success; fi
+            # skipped: no affected models in any package group
+            if grep -qx failure "${files[@]}"; then echo failure
+            elif grep -qx success "${files[@]}"; then echo success
+            else echo skipped; fi
           }
           STAGE_RESULTS="$RUNNER_TEMP/stage-results"
           echo "check=$(outcome check)" | tee -a "$GITHUB_OUTPUT"
@@ -834,10 +972,21 @@ jobs:
               echo "Kept $file"
             fi
           done
-      - name: Create index of the results
+      - name: Create the overview page of the results
+        # index.html: result of every stage and the files to look at (.github/scripts/results_index.py)
+        env:
+          SCOPE: ${{ needs.keywords.outputs.scope }}
+          AFFECTED_FLAG: ${{ needs.affected_models.outputs.changed_flag }}
+          AFFECTED_CHECK: ${{ needs.affected_models.outputs.check }}
+          AFFECTED_SIMULATE: ${{ needs.affected_models.outputs.simulate }}
         run: |
           if [ -d ci/result ] && [ -n "$(ls -A ci/result)" ]; then
-            python -m ModelicaPyCI.deploy.create_central_index_html
+            if [ -z "$AFFECTED_FLAG" ]; then
+              SCOPE=full   # the affected models could not be determined: whole library
+            fi
+            python .github/scripts/results_index.py --result-dir ci/result --branch "$GITHUB_REF_NAME" \
+              --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --scope "$SCOPE" \
+              --affected-check "$AFFECTED_CHECK" --affected-simulate "$AFFECTED_SIMULATE"
           else
             echo "No results in this run."
           fi
@@ -905,10 +1054,11 @@ jobs:
           done
           exit 1
       - name: Update the CI summary in the pull request
-        # One comment per pull request: the previous summary is deleted and the new one is
-        # posted at the end of the pull request, so it is visible and notifies. It keeps the
-        # numbers of changed reference results and failed regression tests, even when the
-        # plots are no longer published.
+        # One summary comment per pull request, after every run. With failed regression tests
+        # or new reference results, the previous summary is deleted and the new one is posted
+        # at the end of the pull request, so it is visible and notifies; otherwise the summary
+        # is updated in place. It keeps the numbers of changed reference results and failed
+        # regression tests, even when the plots are no longer published.
         if: github.ref_name != github.event.repository.default_branch
         env:
           REFERENCES_PUSHED: ${{ needs.reference_check.outputs.pushed }}
@@ -920,6 +1070,10 @@ jobs:
           R_STYLE: ${{ needs.style_check.outputs.outcome || needs.style_check.result }}
           R_OM_CHECK: ${{ steps.om.outputs.check || needs.om_check.result }}
           R_OM_SIMULATE: ${{ steps.om.outputs.simulate || needs.om_simulate.result }}
+          SCOPE: ${{ needs.keywords.outputs.scope }}
+          AFFECTED_FLAG: ${{ needs.affected_models.outputs.changed_flag }}
+          AFFECTED_CHECK: ${{ needs.affected_models.outputs.check }}
+          AFFECTED_SIMULATE: ${{ needs.affected_models.outputs.simulate }}
         run: |
           PR="$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$GITHUB_REF_NAME" --state open --json number --jq '.[0].number // empty')"
           if [ -z "$PR" ]; then
@@ -937,6 +1091,11 @@ jobs:
           # OpenModelica only informs: failures are shown as warning
           om_symbol() { if [ "$1" == "failure" ]; then echo "⚠️"; else symbol "$1"; fi; }
           RESULTS="$RESULTS · OpenModelica check $(om_symbol "$R_OM_CHECK") · OpenModelica simulate $(om_symbol "$R_OM_SIMULATE")"
+          if [ "$SCOPE" == "changed" ] && [ -n "$AFFECTED_FLAG" ]; then
+            SCOPE_TEXT="Tested: the affected models only ($AFFECTED_CHECK to check, $AFFECTED_SIMULATE examples to simulate, see the job \"Affected models\"). The full CI (whole library) starts when a review is requested."
+          else
+            SCOPE_TEXT="Tested: the whole library."
+          fi
           SUMMARY="$RUNNER_TEMP/ci_summary.md"
           BODY="$RUNNER_TEMP/ci_comment.md"
           {
@@ -945,6 +1104,8 @@ jobs:
             echo "$RESULTS"
             echo ""
             echo "<sub>✅ passed · ❌ failed · ⚠️ failed, does not block (OpenModelica) · ⏭️ not run in this run · ⚪ cancelled</sub>"
+            echo ""
+            echo "$SCOPE_TEXT"
             echo ""
             if [ "$REFERENCES_PUSHED" == "true" ]; then
               echo "New reference results were created and pushed to the branch, the CI restarts on that commit."
@@ -968,13 +1129,16 @@ jobs:
           fi
           OLD_IDS="$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
             --jq ".[] | select(.body | startswith(\"$MARKER\")) | .id")"
-          # Post a summary when there is something to report or an earlier summary would
-          # otherwise show outdated results
-          if [ -z "$OLD_IDS" ] && [ ! -s "$SUMMARY" ] && [ "$REFERENCES_PUSHED" != "true" ]; then
-            echo "Nothing to report, no comment created."
-            exit 0
+          LAST_ID="$(tail -n 1 <<< "$OLD_IDS")"
+          # Failed regression tests or new reference results: new comment at the end (notifies).
+          # Otherwise the existing summary is updated in place (no notification).
+          if [ -n "$LAST_ID" ] && [ ! -s "$SUMMARY" ] && [ "$REFERENCES_PUSHED" != "true" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$LAST_ID" -F body=@"$BODY" >/dev/null
+            OLD_IDS="$(grep -vx "$LAST_ID" <<< "$OLD_IDS" || true)"
+            echo "Summary comment $LAST_ID updated."
+          else
+            gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file "$BODY"
           fi
-          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file "$BODY"
           for id in $OLD_IDS; do
             gh api -X DELETE "repos/$GITHUB_REPOSITORY/issues/comments/$id" \
               || echo "::warning::Could not delete the previous summary comment $id."
@@ -982,13 +1146,18 @@ jobs:
       - name: Restart the CI on the commit with the new reference results
         if: needs.reference_check.outputs.pushed == 'true'
         # Pushes with GITHUB_TOKEN do not start workflows, workflow_dispatch does.
-        run: gh workflow run modelica-ci.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
+        # The restarted run keeps the scope (whole library or affected models).
+        env:
+          RESTART_KEYWORDS: ${{ needs.keywords.outputs.scope == 'full' && 'ci_full' || 'ci_changed_only' }}
+        run: |
+          gh workflow run modelica-ci.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" \
+            -f ci_keywords="$RESTART_KEYWORDS"
 
   dispatch_status:
     name: Report restarted run (result)
-    needs: [dispatch_status_start, keywords, reference_check, html_check, style_check, naming_guideline, model_check, simulate, regression, whitelists, om_check, om_simulate, publish]
+    needs: [dispatch_status_start, keywords, affected_models, reference_check, html_check, style_check, naming_guideline, model_check, simulate, regression, whitelists, om_check, om_simulate, publish]
     # always(): also report cancelled runs, otherwise the status would stay pending
-    if: ${{ always() && github.event_name == 'workflow_dispatch' }}
+    if: ${{ always() && github.event_name == 'workflow_dispatch' && needs.keywords.outputs.full_pipeline != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -1011,5 +1180,49 @@ jobs:
           # GitHub allows at most 140 characters
           gh api -X POST "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" \
             -f state="$STATE" -f context="Modelica CI (Dymola) / restarted run" \
+            -f description="${DESCRIPTION:0:140}" \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >/dev/null
+
+  full_ci_status:
+    name: Report full CI (result)
+    # Commit status "Modelica CI / full", required in the branch protection: success only
+    # if all Dymola stages passed on the whole library (OpenModelica, style and naming
+    # guideline only inform).
+    needs: [keywords, reference_check, html_check, model_check, simulate, regression, publish]
+    # always(): also report cancelled runs, otherwise the status would stay pending
+    if: ${{ always() && needs.keywords.outputs.full_pipeline == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      statuses: write
+    steps:
+      - name: Set the commit status of the full CI
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RESULTS: ${{ toJSON(needs) }}
+          REFERENCES_PUSHED: ${{ needs.reference_check.outputs.pushed }}
+        run: |
+          FAILED=""
+          CANCELLED=""
+          for job in reference_check html_check model_check simulate regression; do
+            result="$(jq -r --arg job "$job" '.[$job].result' <<< "$RESULTS")"
+            case "$result" in
+              success) ;;
+              cancelled) CANCELLED="$CANCELLED $job" ;;
+              *) FAILED="$FAILED $job ($result)" ;;
+            esac
+          done
+          if [ "$REFERENCES_PUSHED" == "true" ]; then
+            STATE=failure; DESCRIPTION="New reference results pushed, the full CI restarts on the new commit"
+          elif [ -n "$FAILED" ]; then
+            STATE=failure; DESCRIPTION="Failed:$FAILED"
+          elif [ -n "$CANCELLED" ]; then
+            STATE=error; DESCRIPTION="Cancelled:$CANCELLED"
+          else
+            STATE=success; DESCRIPTION="Full CI passed (whole library)"
+          fi
+          # GitHub allows at most 140 characters
+          gh api -X POST "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" \
+            -f state="$STATE" -f context="Modelica CI / full" \
             -f description="${DESCRIPTION:0:140}" \
             -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >/dev/null
