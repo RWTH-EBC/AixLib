@@ -1,16 +1,16 @@
-Results of the CI stages, newest run: afe68741 (2026-12-04 12:33 UTC)
-https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
+Results of the CI stages, newest run: d92e86c6 (2026-12-04 14:34 UTC)
+https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
 
 Stage             Result    Commit    Date                  Run
-reference_check   success   afe68741  2026-12-04 12:33 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
-html_check        success   afe68741  2026-12-04 12:33 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
-style_check       failure   afe68741  2026-12-04 12:33 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
-naming_guideline  success   afe68741  2026-12-04 12:33 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
-model_check       success   afe68741  2026-12-04 12:33 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
-simulate          success   afe68741  2026-12-04 12:33 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
-regression        failure   afe68741  2026-12-04 12:33 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
+reference_check   success   d92e86c6  2026-12-04 14:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
+html_check        success   d92e86c6  2026-12-04 14:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
+style_check       failure   d92e86c6  2026-12-04 14:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
+naming_guideline  success   d92e86c6  2026-12-04 14:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
+model_check       success   d92e86c6  2026-12-04 14:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
+simulate          success   d92e86c6  2026-12-04 14:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
+regression        failure   d92e86c6  2026-12-04 14:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
 whitelists        not run yet
-om_check          failure   afe68741  2026-12-04 12:33 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
-om_simulate       failure   afe68741  2026-12-04 12:33 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47329706540
+om_check          failure   d92e86c6  2026-12-04 14:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
+om_simulate       failure   d92e86c6  2026-12-04 14:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47349086819
 
 Stages that did not run in the newest run show the results of the run given in the table.

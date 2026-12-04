@@ -42,7 +42,7 @@
     },
     "model": "AixLib.Fluid.BoilerCHP.Examples.CHPSystemNoControl",
     "simulation": {
-      "elapsed_time": 0.00462,
+      "elapsed_time": 0.00478,
       "final_time": 300,
       "jacobians": 54,
       "start_time": 0,
@@ -81,7 +81,7 @@
     },
     "model": "AixLib.Fluid.BoilerCHP.Examples.CHPSystem",
     "simulation": {
-      "elapsed_time": 0.0224,
+      "elapsed_time": 0.0235,
       "final_time": 1200,
       "jacobians": 376,
       "start_time": 0,
@@ -138,7 +138,7 @@
     },
     "model": "AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric",
     "simulation": {
-      "elapsed_time": 0.00678,
+      "elapsed_time": 0.00663,
       "final_time": 1200,
       "jacobians": 134,
       "start_time": 0,
