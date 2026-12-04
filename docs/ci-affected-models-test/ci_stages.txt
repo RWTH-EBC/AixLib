@@ -1,0 +1,16 @@
+Results of the CI stages, newest run: ada17700 (2026-12-04 09:21 UTC)
+https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+
+Stage             Result    Commit    Date                  Run
+reference_check   success   ada17700  2026-12-04 09:21 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+html_check        success   ada17700  2026-12-04 09:21 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+style_check       failure   ada17700  2026-12-04 09:21 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+naming_guideline  success   ada17700  2026-12-04 09:21 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+model_check       success   ada17700  2026-12-04 09:21 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+simulate          success   ada17700  2026-12-04 09:21 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+regression        failure   ada17700  2026-12-04 09:21 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+whitelists        not run yet
+om_check          failure   ada17700  2026-12-04 09:21 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+om_simulate       failure   ada17700  2026-12-04 09:21 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/47300149428
+
+Stages that did not run in the newest run show the results of the run given in the table.
