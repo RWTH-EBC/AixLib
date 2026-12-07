@@ -42,7 +42,7 @@
     },
     "model": "AixLib.Fluid.BoilerCHP.Examples.CHPSystemNoControl",
     "simulation": {
-      "elapsed_time": 0.00478,
+      "elapsed_time": 0.00498,
       "final_time": 300,
       "jacobians": 54,
       "start_time": 0,
@@ -81,7 +81,7 @@
     },
     "model": "AixLib.Fluid.BoilerCHP.Examples.CHPSystem",
     "simulation": {
-      "elapsed_time": 0.0235,
+      "elapsed_time": 0.0224,
       "final_time": 1200,
       "jacobians": 376,
       "start_time": 0,
@@ -99,20 +99,20 @@
         "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric.mat_boiBus.Q_flow",
         "funnel_comp/AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric.mat_boiBus.fuelPower"
       ],
-      "success_rate": 0.0,
+      "success_rate": 1.0,
       "t_err_max": [
-        600.0,
-        564.0,
-        564.0,
-        624.0,
-        624.0
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "test_passed": [
-        0,
-        0,
-        0,
-        0,
-        0
+        1,
+        1,
+        1,
+        1,
+        1
       ],
       "var_groups": [
         0,
@@ -129,16 +129,16 @@
         "boiBus.fuelPower"
       ],
       "warnings": [
-        "Absolute error = 9.819e-01 at t = 600.0 for boiBus.TSupMea",
-        "Absolute error = 2.661e+01 at t = 564.0 for boiBus.TRetMea",
-        "Absolute error = 7.096e-02 at t = 564.0 for boiBus.eta",
-        "Absolute error = 6.700e+03 at t = 624.0 for boiBus.Q_flow",
-        "Absolute error = 8.752e+03 at t = 624.0 for boiBus.fuelPower"
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "model": "AixLib.Fluid.BoilerCHP.Examples.BoilerGeneric",
     "simulation": {
-      "elapsed_time": 0.00663,
+      "elapsed_time": 0.00683,
       "final_time": 1200,
       "jacobians": 134,
       "start_time": 0,
