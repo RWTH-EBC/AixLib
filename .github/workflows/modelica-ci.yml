@@ -48,6 +48,8 @@
 #     published to https://rwth-ebc.github.io/AixLib/<branch>/ (kept while the branch has
 #     an open pull request, otherwise removed after 14 days without commits).
 #
+# How to work with this CI (for developers): .github/CI.md
+#
 # Commit keywords (as before on GitLab):
 #   no keyword of this list     -> all stages (always on the default branch); scope as above
 #   ci_full                     -> all stages, whole library (full CI, see above)
@@ -123,7 +125,11 @@ env:
   MIN_FREE_LICENSES: "5"
   MAIN_BRANCH: ${{ github.event.repository.default_branch }}   # main or master, taken from the repository settings
   PAGE_URL: https://rwth-ebc.github.io/AixLib
-  TEMPLATES_URL: https://github.com/RWTH-EBC/MoCITempGen.git@03_openModelica
+  TEMPLATES_URL: https://github.com/RWTH-EBC/MoCITempGen.git@03_openModelica   # chart templates (branch, cloned by ModelicaPyCI)
+  # Python CI tooling, pinned to commits: update deliberately and test on a branch (.github/CI.md)
+  MODELICAPYCI: git+https://github.com/RWTH-EBC/ModelicaPyCI.git@6fd27ab213c092530a299d4e2381b4f218b93721
+  BUILDINGSPY: git+https://github.com/FWuellhorst/BuildingsPy.git@98132e4b7af89bb592c0347a7376cd5d054b86b8   # branch issue253_coverage
+  BUILDINGSPY_REFERENCES: git+https://github.com/FWuellhorst/BuildingsPy.git@be9b2bcbce741f169f6ce290b3228ecdc3a2f474   # branch issue558
 
 defaults:
   run:
@@ -322,7 +328,7 @@ jobs:
         working-directory: ${{ env.LIBRARY }}
         run: |
           # TODO: Remove custom version once merged to buildingspy (as on GitLab)
-          pip uninstall buildingspy -y && pip install git+https://github.com/FWuellhorst/BuildingsPy@issue558
+          pip uninstall buildingspy -y && pip install "$BUILDINGSPY_REFERENCES"
           command -v xdg-open >/dev/null || { apt-get update && apt-get install -y --no-install-recommends xdg-utils; }
           export CI_PYTHON_CONFIG_FILE="../ci/config/modelica_py_ci_config.toml"
           set +e
@@ -501,8 +507,8 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install natsort toml pandas mako requests openpyxl
-          pip install git+https://github.com/FWuellhorst/BuildingsPy.git@issue253_coverage
-          pip install git+https://github.com/RWTH-EBC/ModelicaPyCI.git
+          pip install "$BUILDINGSPY"
+          pip install "$MODELICAPYCI"
       - name: Check naming guideline of changed files
         env:
           CI_PYTHON_CONFIG_FILE: ci/config/modelica_py_ci_config.toml
@@ -876,8 +882,8 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install natsort toml pandas mako requests
-          pip install git+https://github.com/FWuellhorst/BuildingsPy.git@issue253_coverage
-          pip install git+https://github.com/RWTH-EBC/ModelicaPyCI.git
+          pip install "$BUILDINGSPY"
+          pip install "$MODELICAPYCI"
       - name: Post contribution guidelines to the pull request
         run: |
           python -m ModelicaPyCI.api_script.api_github --post-initial-pr-comment \

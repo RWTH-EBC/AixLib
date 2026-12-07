@@ -27,5 +27,6 @@ runs:
       run: |
         python -m pip install --upgrade pip
         pip install natsort toml pandas mako requests
-        pip install git+https://github.com/FWuellhorst/BuildingsPy.git@issue253_coverage
-        pip install git+https://github.com/RWTH-EBC/ModelicaPyCI.git
+        # pinned versions from the env of the workflow (MODELICAPYCI, BUILDINGSPY)
+        pip install "${BUILDINGSPY:?BUILDINGSPY is not set in the env of the workflow}"
+        pip install "${MODELICAPYCI:?MODELICAPYCI is not set in the env of the workflow}"
