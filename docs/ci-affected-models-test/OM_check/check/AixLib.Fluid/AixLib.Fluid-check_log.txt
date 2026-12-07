@@ -1,91 +1,94 @@
 
 
-Error in model:  AixLib.Fluid.Storage.BaseClasses.HeatingCoil 
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Supplies.ClosedLoop.DHCSupplyHeaterCoolerStorage 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Solar/Thermal/Examples/SolarThermalCollector.mo:73:3-74:75:writable] Warning: The following equation is INCONSISTENT due to specified unit information: hotSummerDay.y[2] = solarThermal.Irradiation
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "solarThermal.Irradiation" has unit "W/m2"
+- sub-expression "hotSummerDay.y[2]" has unit "K"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Solar/Thermal/Examples/SolarThermalCollector.mo:73:3-74:75:writable] Warning: The following equation is INCONSISTENT due to specified unit information: hotSummerDay.y[2] = solarThermal.Irradiation
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "solarThermal.Irradiation" has unit "W/m2"
+- sub-expression "hotSummerDay.y[2]" has unit "K"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.PlugFlowPipeEmbedded 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Fluid.Pools.IndoorSwimmingPool 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Data/Generic.mo:159:3-162:54:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/IndoorSwimmingPool.mo:323:16-324:37:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/IndoorSwimmingPool.mo:45:3-47:55:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/DataBase/Pools/IndoorSwimmingPoolBaseDataDefinition.mo:16:3-17:35:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Data/Generic.mo:7:3-11:47:writable] Error: Constant poolParam.V_flow_nominal is used without having been given a value.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Data/Generic.mo:159:3-162:54:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/IndoorSwimmingPool.mo:323:16-324:37:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/IndoorSwimmingPool.mo:45:3-47:55:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/DataBase/Pools/IndoorSwimmingPoolBaseDataDefinition.mo:16:3-17:35:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Data/Generic.mo:7:3-11:47:writable] Error: Constant poolParam.V_flow_nominal is used without having been given a value.
+Error in model:  AixLib.Fluid.FixedResistances.SimplePipe 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Fluid.Movers.DpControlledMovers.DpControlled_dp 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
-
-
-Error in model:  AixLib.Fluid.Movers.DpControlledMovers.Examples.DpConst 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
-
-
-Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.TableData3D 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
+Error in model:  AixLib.Fluid.HeatExchangers.Radiators.BaseClasses.MultiLayerThermalDelta 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
 Error in model:  AixLib.Fluid.Humidifiers.GenericHumidifier_u 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:83:5-84:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.FixedResistances.BaseClasses.PlugFlowCore 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.BaseClasses.PartialTableDataSDF 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInRevDev could not be evaluated.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInRevDev could not be evaluated.
+
+
+Error in model:  AixLib.Fluid.BoilerCHP.BoilerGeneric 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/PartialHeatGenerator.mo:12:3-14:46:writable] Error: Cyclically dependent constants or parameters found in scope AixLib.Fluid.BoilerCHP.BoilerGeneric: {T_start} (ignore with -d=ignoreCycles).
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/PartialHeatGenerator.mo:12:3-14:46:writable] Error: Cyclically dependent constants or parameters found in scope AixLib.Fluid.BoilerCHP.BoilerGeneric: {T_start} (ignore with -d=ignoreCycles).
+
+
+Error in model:  AixLib.Fluid.BoilerCHP.Boiler 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.HeatExchangers.HeatingRod 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.FixedResistances.HydraulicResistance 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:74:5-75:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = rotSpe
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:85:5-86:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
+- sub-expression "p[4]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:76:5-77:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe^2.0
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[6]" has unit "1"
+- sub-expression "p[5]" has unit "1"
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:83:5-84:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:74:5-75:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = rotSpe
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:85:5-86:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
+- sub-expression "p[4]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:76:5-77:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe^2.0
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[6]" has unit "1"
+- sub-expression "p[5]" has unit "1"
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingSingle 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panel_Dis1D.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panel_Dis1D.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.OpenLoop.HeatPumpCarnot 
+Error in model:  AixLib.Fluid.HeatExchangers.Radiators.Radiator 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/DesignOperation.mo:25:3-26:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: boiGen.designOperation.nomFueDem = (boiGen.designOperation.Q_flow_nominal + boiGen.designOperation.QLos_flow_nominal)/boiGen.designOperation.nomEff
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "(boiGen.designOperation.Q_flow_nominal + boiGen.designOperation.QLos_flow_nominal)/boiGen.designOperation.nomEff" has unit "1"
+- sub-expression "boiGen.designOperation.nomFueDem" has unit "W"
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.OpenLoop.VarTSupplyDpFixedTempDifferenceBypass 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/DesignOperation.mo:25:3-26:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: boiGen.designOperation.nomFueDem = (boiGen.designOperation.Q_flow_nominal + boiGen.designOperation.QLos_flow_nominal)/boiGen.designOperation.nomEff
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "(boiGen.designOperation.Q_flow_nominal + boiGen.designOperation.QLos_flow_nominal)/boiGen.designOperation.nomEff" has unit "1"
+- sub-expression "boiGen.designOperation.nomFueDem" has unit "W"
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
@@ -106,145 +109,42 @@ to specify system properties.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
+Error in model:  AixLib.Fluid.BoilerCHP.BoilerNoControl 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.Pools.BaseClasses.AirFlowMoistureToROM 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
 Error in model:  AixLib.Fluid.Movers.DpControlledMovers.Examples.DpVar 
 [/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
 [/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
 
 
-Error in model:  AixLib.Fluid.Storage.BaseClasses.HeatTransferLambdaSimple 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/BaseClasses/HeatTransferLambdaSimple.mo:15:5-15:31:writable] Notification: From here:
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Blocks/Logical.mo:678:5-678:56:writable] Error: Non-array modification 'const_lambda_eff' for array component 'amplitude', possibly due to missing 'each'.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/BaseClasses/HeatTransferLambdaSimple.mo:15:5-15:31:writable] Notification: From here:
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Blocks/Logical.mo:678:5-678:56:writable] Error: Non-array modification 'const_lambda_eff' for array component 'amplitude', possibly due to missing 'each'.
-
-
-Error in model:  AixLib.Fluid.BoilerCHP.ModularCHP.BaseClasses.BaseClassComponents.GasolineEngineChp_EngineHousing 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:73:5-74:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[2] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.bubbleDensity(satInl)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "P[2]" has unit "m2"
-- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.bubbleDensity().dl" has unit "kg/m3"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:75:5-76:34:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[3] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.density(staOut)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "P[3]" has unit "m2"
-- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.density().d" has unit "kg/m3"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:77:5-78:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[4] = satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.temperature(staInl)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.temperature(staInl)" has unit "K"
-- sub-expression "P[4]" has unit "m2"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:79:5-80:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[5] = dCle
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "dCle" has unit "m"
-- sub-expression "P[5]" has unit "m2"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:74:5-75:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = rotSpe
+Error in model:  AixLib.Fluid.Storage.StorageSimple 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:83:5-84:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[4]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:76:5-77:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe^2.0
+- sub-expression "p[5]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:85:5-86:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:141:3-144:41:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:27:3-29:68:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:99:5-99:18:writable] Error: Constant z is used without having been given a value.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:73:5-74:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[2] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.bubbleDensity(satInl)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "P[2]" has unit "m2"
-- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.bubbleDensity().dl" has unit "kg/m3"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:75:5-76:34:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[3] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.density(staOut)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "P[3]" has unit "m2"
-- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.density().d" has unit "kg/m3"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:77:5-78:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[4] = satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.temperature(staInl)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.temperature(staInl)" has unit "K"
-- sub-expression "P[4]" has unit "m2"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:79:5-80:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[5] = dCle
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "dCle" has unit "m"
-- sub-expression "P[5]" has unit "m2"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:74:5-75:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = rotSpe
+- sub-expression "p[6]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageSimple.mo:9:3-9:50:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:188:3-190:81:writable] Error: Constant n is used without having been given a value.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:83:5-84:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[4]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:76:5-77:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe^2.0
+- sub-expression "p[5]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:85:5-86:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
 Warning: The units of following sub-expressions need to be equal:
 - sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:141:3-144:41:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:27:3-29:68:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:99:5-99:18:writable] Error: Constant z is used without having been given a value.
-
-
-Error in model:  AixLib.Fluid.BoilerCHP.BoilerGeneric 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:74:5-75:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = rotSpe
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[4]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:76:5-77:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/PartialHeatGenerator.mo:12:3-14:46:writable] Error: Cyclically dependent constants or parameters found in scope AixLib.Fluid.BoilerCHP.BoilerGeneric: {T_start} (ignore with -d=ignoreCycles).
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:74:5-75:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = rotSpe
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[4]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:76:5-77:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/PartialHeatGenerator.mo:12:3-14:46:writable] Error: Cyclically dependent constants or parameters found in scope AixLib.Fluid.BoilerCHP.BoilerGeneric: {T_start} (ignore with -d=ignoreCycles).
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.DHCPipe 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.PlugFlowPipeEmbedded 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.Pools.BaseClasses.waveMachine 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Solar/Thermal/Examples/SolarThermalCollector.mo:73:3-74:75:writable] Warning: The following equation is INCONSISTENT due to specified unit information: hotSummerDay.y[2] = solarThermal.Irradiation
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "solarThermal.Irradiation" has unit "W/m2"
-- sub-expression "hotSummerDay.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/BaseClasses/waveMachine.mo:16:7-16:17:writable] Notification: From here:
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Blocks/Interfaces.mo:445:5-446:56:writable] Error: Non-array modification '"W/m"' for array component 'unit', possibly due to missing 'each'.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Solar/Thermal/Examples/SolarThermalCollector.mo:73:3-74:75:writable] Warning: The following equation is INCONSISTENT due to specified unit information: hotSummerDay.y[2] = solarThermal.Irradiation
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "solarThermal.Irradiation" has unit "W/m2"
-- sub-expression "hotSummerDay.y[2]" has unit "K"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/BaseClasses/waveMachine.mo:16:7-16:17:writable] Notification: From here:
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Blocks/Interfaces.mo:445:5-446:56:writable] Error: Non-array modification '"W/m"' for array component 'unit', possibly due to missing 'each'.
-
-
-Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.TableData4DDeltaT 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
-
-
-Error in model:  AixLib.Fluid.Solar.Thermal.SolarThermal 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+- sub-expression "p[6]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageSimple.mo:9:3-9:50:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:188:3-190:81:writable] Error: Constant n is used without having been given a value.
 
 
 Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.TableData4DdTeva 
@@ -254,9 +154,231 @@ Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.Table
 [/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
 
 
+Error in model:  AixLib.Fluid.BoilerCHP.HeatGeneratorNoControl 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.BoilerCHP.CHPNoControl 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
 Error in model:  AixLib.Fluid.HeatExchangers.Radiators.BaseClasses.PressureDropRadiator 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.HeatExchangers.Radiators.BaseClasses.PressureDropRadiator.Medium.specificEnthalpy' is partial.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.HeatExchangers.Radiators.BaseClasses.PressureDropRadiator.Medium.specificEnthalpy' is partial.
+
+
+Error in model:  AixLib.Fluid.BoilerCHP.ModularCHP.BaseClasses.BaseClassComponents.GasolineEngineChp_EngineHousing 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:141:3-144:41:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:27:3-29:68:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:99:5-99:18:writable] Error: Constant z is used without having been given a value.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:141:3-144:41:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:27:3-29:68:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:99:5-99:18:writable] Error: Constant z is used without having been given a value.
+
+
+Error in model:  AixLib.Fluid.Pools.IndoorSwimmingPool 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Data/Generic.mo:159:3-162:54:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/IndoorSwimmingPool.mo:323:16-324:37:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/IndoorSwimmingPool.mo:45:3-47:55:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/DataBase/Pools/IndoorSwimmingPoolBaseDataDefinition.mo:16:3-17:35:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Data/Generic.mo:7:3-11:47:writable] Error: Constant poolParam.V_flow_nominal is used without having been given a value.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Data/Generic.mo:159:3-162:54:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/IndoorSwimmingPool.mo:323:16-324:37:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/IndoorSwimmingPool.mo:45:3-47:55:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/DataBase/Pools/IndoorSwimmingPoolBaseDataDefinition.mo:16:3-17:35:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Data/Generic.mo:7:3-11:47:writable] Error: Constant poolParam.V_flow_nominal is used without having been given a value.
+
+
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.OpenLoop.VarTSupplyDpBypass 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.BoilerCHP.CHP 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/FixedResistances/Pipe.mo:6:3-6:62:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/FixedResistances/Pipe.mo:6:3-6:62:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/FixedResistances/Pipe.mo:6:3-6:62:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/FixedResistances/Pipe.mo:6:3-6:62:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.BaseClasses.PartialHeatPumpTableDataND 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
+
+
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.ClosedLoop.DHCSubstationHeatPumpDirectCooling 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.FixedResistances.GenericPipe 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:90:5-91:31:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[3] = rotSpe^3.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^3.0" has unit "s-3"
+- sub-expression "p[3]" has unit "Hz"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:92:5-93:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = piPre^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "piPre^2.0" has unit "1"
+- sub-expression "p[4]" has unit "Hz"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:90:5-91:31:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[3] = rotSpe^3.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^3.0" has unit "s-3"
+- sub-expression "p[3]" has unit "Hz"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:92:5-93:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = piPre^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "piPre^2.0" has unit "1"
+- sub-expression "p[4]" has unit "Hz"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.OpenLoop.VarTSupplyDpFixedTempDifferenceBypass 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.ClosedLoop.DHCSubstationHeatPumpChiller 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.Examples.GeothermalHeatPump.Components.BaseClasses.BoilerBase 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.HeatExchangers.DynamicHX 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
+- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
+- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:83:5-84:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe" has unit "Hz"
+- sub-expression "p[5]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:85:5-86:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^2.0" has unit "s-2"
+- sub-expression "p[6]" has unit "1"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
+- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
+- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:83:5-84:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe" has unit "Hz"
+- sub-expression "p[5]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:85:5-86:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^2.0" has unit "s-2"
+- sub-expression "p[6]" has unit "1"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.Storage.BaseClasses.HeatTransferLambdaSimple 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/BaseClasses/HeatTransferLambdaSimple.mo:15:5-15:31:writable] Notification: From here:
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Blocks/Logical.mo:678:5-678:56:writable] Error: Non-array modification 'const_lambda_eff' for array component 'amplitude', possibly due to missing 'each'.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/BaseClasses/HeatTransferLambdaSimple.mo:15:5-15:31:writable] Notification: From here:
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Blocks/Logical.mo:678:5-678:56:writable] Error: Non-array modification 'const_lambda_eff' for array component 'amplitude', possibly due to missing 'each'.
+
+
+Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingSingle 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panel_Dis1D.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panel_Dis1D.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+
+
+Error in model:  AixLib.Fluid.Solar.Thermal.SolarThermal 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.DHCPipe 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.BaseClassesStatic.StaticCore 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.Frosting.LiangAndZhuCalibrated 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/Frosting/LiangAndZhuCalibrated.mo:13:21-15:51:writable] Error: In relation CAST(Real, zhuFroZon.zon) == defrostEfficiency, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/Frosting/LiangAndZhuCalibrated.mo:13:21-15:51:writable] Error: In relation CAST(Real, zhuFroZon.zon) == defrostEfficiency, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
+
+
+Error in model:  AixLib.Fluid.Storage.BaseClasses.HeatingCoil 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Distributor 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:109:3-116:31:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/Distributor.mo:29:11-29:23:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:60:3-72:72:writable] Error: The conditional expression n could not be evaluated.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:109:3-116:31:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/Distributor.mo:29:11-29:23:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:60:3-72:72:writable] Error: The conditional expression n could not be evaluated.
+
+
+Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.TableData4DDeltaT 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
 
 
 Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.Examples.VCLib4DAirToWater_OneRoomRadiator 
@@ -264,12 +386,17 @@ Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.Examples.VCLib4DAirToW
 [/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/Frosting/LiangAndZhuCalibrated.mo:13:21-15:51:writable] Error: In relation CAST(Real, heaPum.refCyc.refCycHeaPumHea.iceFacCal.zhuFroZon.zon) == heaPum.refCyc.refCycHeaPumHea.iceFacCal.defrostEfficiency, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
 
 
-Error in model:  AixLib.Fluid.BoilerCHP.BoilerNoControl 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+Error in model:  AixLib.Fluid.Movers.DpControlledMovers.Examples.DpConst 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
 
 
-Error in model:  AixLib.Fluid.FixedResistances.BaseClasses.PlugFlowCore 
+Error in model:  AixLib.Fluid.Interfaces.PassThroughMedium 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.Interfaces.PassThroughMedium.Medium.specificEnthalpy' is partial.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.Interfaces.PassThroughMedium.Medium.specificEnthalpy' is partial.
+
+
+Error in model:  AixLib.Fluid.Examples.GeothermalHeatPump.Components.BoilerStandAlone 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
@@ -295,85 +422,86 @@ to specify system properties.
 [/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
 
 
-Error in model:  AixLib.Fluid.HeatExchangers.HeatingRod 
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.StaticPipe 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Supplies.ClosedLoop.DHCSupplyHeaterCoolerStorage 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.BaseClassesStatic.StaticCore 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/DesignOperation.mo:25:3-26:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: boiGen.designOperation.nomFueDem = (boiGen.designOperation.Q_flow_nominal + boiGen.designOperation.QLos_flow_nominal)/boiGen.designOperation.nomEff
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "(boiGen.designOperation.Q_flow_nominal + boiGen.designOperation.QLos_flow_nominal)/boiGen.designOperation.nomEff" has unit "1"
-- sub-expression "boiGen.designOperation.nomFueDem" has unit "W"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/DesignOperation.mo:25:3-26:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: boiGen.designOperation.nomFueDem = (boiGen.designOperation.Q_flow_nominal + boiGen.designOperation.QLos_flow_nominal)/boiGen.designOperation.nomEff
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "(boiGen.designOperation.Q_flow_nominal + boiGen.designOperation.QLos_flow_nominal)/boiGen.designOperation.nomEff" has unit "1"
-- sub-expression "boiGen.designOperation.nomFueDem" has unit "W"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Distributor 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:109:3-116:31:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/Distributor.mo:29:11-29:23:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:60:3-72:72:writable] Error: The conditional expression n could not be evaluated.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:109:3-116:31:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/Distributor.mo:29:11-29:23:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:60:3-72:72:writable] Error: The conditional expression n could not be evaluated.
-
-
-Error in model:  AixLib.Fluid.FixedResistances.SimplePipe 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.BaseClasses.PanelHeatingSegment 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
 
 
 Error in model:  AixLib.Fluid.Movers.PumpsPolynomialBased.PumpHeadControlled 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Supplies.OpenLoop.SourceIdeal 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.DistrictHeatingCooling.Supplies.OpenLoop.SourceIdeal.Medium.specificEnthalpy' is partial.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.DistrictHeatingCooling.Supplies.OpenLoop.SourceIdeal.Medium.specificEnthalpy' is partial.
-
-
-Error in model:  AixLib.Fluid.HeatExchangers.Radiators.Radiator 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingMultiple 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/Examples/StorageSolarCollector.mo:109:3-110:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: hotSummerDay.y[1] = solarThermal.T_air
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "solarThermal.T_air" has unit "K"
+- sub-expression "hotSummerDay.y[1]" has unit "W/m2"
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
 Your model is using an outer "system" component but
 an inner "system" component is not defined.
 For simulation drag Modelica.Fluid.System into your model
 to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panelheating_1D_Dis1.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/Examples/StorageSolarCollector.mo:109:3-110:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: hotSummerDay.y[1] = solarThermal.T_air
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "solarThermal.T_air" has unit "K"
+- sub-expression "hotSummerDay.y[1]" has unit "W/m2"
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
 Your model is using an outer "system" component but
 an inner "system" component is not defined.
 For simulation drag Modelica.Fluid.System into your model
 to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panelheating_1D_Dis1.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
-
-
-Error in model:  AixLib.Fluid.HeatExchangers.DynamicHX 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Fluid.Pools.BaseClasses.AirFlowMoistureToROM 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+Error in model:  AixLib.Fluid.Storage.StorageDetailed 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
+- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
+- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:109:3-116:31:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:216:11-216:30:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:141:2-141:150:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:140:2-140:248:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:108:3-109:153:writable] Notification: From here:
+[/var/lib/jenkins/ws/LINUX_BUILDS/tmp.build/openmodelica-1.28.0~dev.beta.1-13-g2006a9d/OMCompiler/Compiler/NFFrontEnd/NFCeval.mo:1321:9-1321:67:writable] Error: Internal error NFCeval.evalBinaryDiv failed to evaluate ‘data.hTank/5.0‘
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
+- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
+- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:109:3-116:31:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:216:11-216:30:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:141:2-141:150:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:140:2-140:248:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:108:3-109:153:writable] Notification: From here:
+[/var/lib/jenkins/ws/LINUX_BUILDS/tmp.build/openmodelica-1.28.0~dev.beta.1-13-g2006a9d/OMCompiler/Compiler/NFFrontEnd/NFCeval.mo:1321:9-1321:67:writable] Error: Internal error NFCeval.evalBinaryDiv failed to evaluate ‘data.hTank/5.0‘
 
 
 Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.OpenLoop.VarTSupplyDp 
@@ -381,363 +509,9 @@ Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.OpenLoop.VarTSupply
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Fluid.FixedResistances.GenericPipe 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.Interfaces.FourPortHeatExchanger 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.PlugFlowPipeZeta 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.Storage.StorageDetailed 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:109:3-116:31:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:216:11-216:30:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:141:2-141:150:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:140:2-140:248:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:108:3-109:153:writable] Notification: From here:
-[/var/lib/jenkins/ws/LINUX_BUILDS/tmp.build/openmodelica-1.28.0~dev-2226-g4870f77/OMCompiler/Compiler/NFFrontEnd/NFCeval.mo:1321:9-1321:67:writable] Error: Internal error NFCeval.evalBinaryDiv failed to evaluate ‘data.hTank/5.0‘
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:109:3-116:31:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:216:11-216:30:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:141:2-141:150:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:140:2-140:248:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageDetailed.mo:108:3-109:153:writable] Notification: From here:
-[/var/lib/jenkins/ws/LINUX_BUILDS/tmp.build/openmodelica-1.28.0~dev-2226-g4870f77/OMCompiler/Compiler/NFFrontEnd/NFCeval.mo:1321:9-1321:67:writable] Error: Internal error NFCeval.evalBinaryDiv failed to evaluate ‘data.hTank/5.0‘
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.StaticPipe 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.Interfaces.PassThroughMedium 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/Examples/StorageSolarCollector.mo:109:3-110:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: hotSummerDay.y[1] = solarThermal.T_air
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "solarThermal.T_air" has unit "K"
-- sub-expression "hotSummerDay.y[1]" has unit "W/m2"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.Interfaces.PassThroughMedium.Medium.specificEnthalpy' is partial.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/Examples/StorageSolarCollector.mo:109:3-110:57:writable] Warning: The following equation is INCONSISTENT due to specified unit information: hotSummerDay.y[1] = solarThermal.T_air
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "solarThermal.T_air" has unit "K"
-- sub-expression "hotSummerDay.y[1]" has unit "W/m2"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.Interfaces.PassThroughMedium.Medium.specificEnthalpy' is partial.
-
-
-Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.BaseClasses.PartialHeatPumpTableDataND 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
-
-
-Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.BaseClasses.PartialTableDataSDF 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:90:5-91:31:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[3] = rotSpe^3.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^3.0" has unit "s-3"
-- sub-expression "p[3]" has unit "Hz"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:92:5-93:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = piPre^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "piPre^2.0" has unit "1"
-- sub-expression "p[4]" has unit "Hz"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:73:5-74:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[2] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.bubbleDensity(satInl)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "P[2]" has unit "m2"
-- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.bubbleDensity().dl" has unit "kg/m3"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:75:5-76:34:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[3] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.density(staOut)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "P[3]" has unit "m2"
-- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.density().d" has unit "kg/m3"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:77:5-78:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[4] = satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.temperature(staInl)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.temperature(staInl)" has unit "K"
-- sub-expression "P[4]" has unit "m2"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInRevDev could not be evaluated.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:90:5-91:31:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[3] = rotSpe^3.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^3.0" has unit "s-3"
-- sub-expression "p[3]" has unit "Hz"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:92:5-93:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = piPre^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "piPre^2.0" has unit "1"
-- sub-expression "p[4]" has unit "Hz"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:73:5-74:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[2] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.bubbleDensity(satInl)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "P[2]" has unit "m2"
-- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.bubbleDensity().dl" has unit "kg/m3"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:75:5-76:34:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[3] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.density(staOut)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "P[3]" has unit "m2"
-- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.density().d" has unit "kg/m3"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:77:5-78:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[4] = satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.temperature(staInl)
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.temperature(staInl)" has unit "K"
-- sub-expression "P[4]" has unit "m2"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInRevDev could not be evaluated.
-
-
-Error in model:  AixLib.Fluid.Examples.GeothermalHeatPump.Components.BoilerStandAlone 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.Storage.StorageSimple 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageSimple.mo:9:3-9:50:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:188:3-190:81:writable] Error: Constant n is used without having been given a value.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Storage/StorageSimple.mo:9:3-9:50:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MixingVolumes/BaseClasses/PartialMixingVolume.mo:188:3-190:81:writable] Error: Constant n is used without having been given a value.
-
-
-Error in model:  AixLib.Fluid.BoilerCHP.HeatGeneratorNoControl 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.Frosting.LiangAndZhuCalibrated 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/FixedResistances/Pipe.mo:6:3-6:62:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/FixedResistances/Pipe.mo:6:3-6:62:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/Frosting/LiangAndZhuCalibrated.mo:13:21-15:51:writable] Error: In relation CAST(Real, zhuFroZon.zon) == defrostEfficiency, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/FixedResistances/Pipe.mo:6:3-6:62:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/FixedResistances/Pipe.mo:6:3-6:62:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/Frosting/LiangAndZhuCalibrated.mo:13:21-15:51:writable] Error: In relation CAST(Real, zhuFroZon.zon) == defrostEfficiency, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.OpenLoop.VarTSupplyDpBypass 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.BaseClasses.Supplies.OpenLoop.PartialSupply 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.DistrictHeatingCooling.BaseClasses.Supplies.OpenLoop.PartialSupply.Medium.specificEnthalpy' is partial.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.DistrictHeatingCooling.BaseClasses.Supplies.OpenLoop.PartialSupply.Medium.specificEnthalpy' is partial.
-
-
-Error in model:  AixLib.Fluid.Examples.GeothermalHeatPump.Components.BoilerExternalControl 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/DesignOperation.mo:25:3-26:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: nomFueDem = (Q_flow_nominal + QLos_flow_nominal)/nomEff
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "(Q_flow_nominal + QLos_flow_nominal)/nomEff" has unit "1"
-- sub-expression "nomFueDem" has unit "W"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:90:5-91:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[3] = rotSpe
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[3]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:94:5-95:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe*piPre
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe*piPre" has unit "Hz"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:96:5-97:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[6]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:98:5-99:28:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[7] = piPre^2.0*rotSpe
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "piPre^2.0*rotSpe" has unit "Hz"
-- sub-expression "p[7]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:100:5-101:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[8] = piPre*rotSpe^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "piPre*rotSpe^2.0" has unit "s-2"
-- sub-expression "p[8]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:102:5-103:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[9] = rotSpe^3.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^3.0" has unit "s-3"
-- sub-expression "p[9]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:104:5-105:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[10] = rotSpe^2.0*piPre^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^2.0*piPre^2.0" has unit "s-2"
-- sub-expression "p[10]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:106:5-107:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[11] = rotSpe^3.0*piPre
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^3.0*piPre" has unit "s-3"
-- sub-expression "p[11]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:108:5-109:28:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[12] = rotSpe^4.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^4.0" has unit "s-4"
-- sub-expression "p[12]" has unit "1"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/DesignOperation.mo:25:3-26:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: nomFueDem = (Q_flow_nominal + QLos_flow_nominal)/nomEff
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "(Q_flow_nominal + QLos_flow_nominal)/nomEff" has unit "1"
-- sub-expression "nomFueDem" has unit "W"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:90:5-91:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[3] = rotSpe
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[3]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:94:5-95:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe*piPre
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe*piPre" has unit "Hz"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:96:5-97:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[6]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:98:5-99:28:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[7] = piPre^2.0*rotSpe
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "piPre^2.0*rotSpe" has unit "Hz"
-- sub-expression "p[7]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:100:5-101:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[8] = piPre*rotSpe^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "piPre*rotSpe^2.0" has unit "s-2"
-- sub-expression "p[8]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:102:5-103:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[9] = rotSpe^3.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^3.0" has unit "s-3"
-- sub-expression "p[9]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:104:5-105:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[10] = rotSpe^2.0*piPre^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^2.0*piPre^2.0" has unit "s-2"
-- sub-expression "p[10]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:106:5-107:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[11] = rotSpe^3.0*piPre
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^3.0*piPre" has unit "s-3"
-- sub-expression "p[11]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:108:5-109:28:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[12] = rotSpe^4.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^4.0" has unit "s-4"
-- sub-expression "p[12]" has unit "1"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.BaseClasses.PanelHeatingSegment 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
-
-
-Error in model:  AixLib.Fluid.Examples.GeothermalHeatPump.Components.BaseClasses.BoilerBase 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.HeatExchangers.Radiators.BaseClasses.MultiLayerThermalDelta 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:83:5-84:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:85:5-86:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[6]" has unit "1"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:83:5-84:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe" has unit "Hz"
-- sub-expression "p[5]" has unit "1"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/VolumetricEfficiency/PolynomialVolumetricEfficiency.mo:85:5-86:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "rotSpe^2.0" has unit "s-2"
-- sub-expression "p[6]" has unit "1"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.BoilerCHP.Boiler 
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/SubmodelCooling.mo:28:3-29:75:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:20:3-20:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp1 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct1.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp1" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/MassExchangers/MembraneBasedEnthalpyExchangers/BaseClasses/HeatTransfer/CrossFlowReduction.mo:21:3-21:73:writable] Warning: The following equation is INCONSISTENT due to specified unit information: enthalpyExchanger.heaRedFac.cp2 = AixLib.Media.Air.specificHeatCapacityCp(enthalpyExchanger.airDuct2.states[1])
-Warning: The units of following sub-expressions need to be equal:
-- sub-expression "enthalpyExchanger.heaRedFac.cp2" has unit "J/K"
-- sub-expression "AixLib.Media.Air.specificHeatCapacityCp().cp" has unit "J/(kg.K)"
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.Movers.PumpsPolynomialBased.PumpSpeedControlled 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.BoilerCHP.BaseClasses.PartialHeatGenerator 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.ClosedLoop.DHCSubstationHeatPumpDirectCooling 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Fluid.BoilerCHP.CHP 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Supplies.OpenLoop.SourceIdeal 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.DistrictHeatingCooling.Supplies.OpenLoop.SourceIdeal.Medium.specificEnthalpy' is partial.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.DistrictHeatingCooling.Supplies.OpenLoop.SourceIdeal.Medium.specificEnthalpy' is partial.
 
 
 Error in model:  AixLib.Fluid.FixedResistances.Pipe 
@@ -761,16 +535,226 @@ to specify system properties.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Fluid.BoilerCHP.CHPNoControl 
+Error in model:  AixLib.Fluid.BoilerCHP.BaseClasses.PartialHeatGenerator 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.ClosedLoop.DHCSubstationHeatPumpChiller 
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Pipes.PlugFlowPipeZeta 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:74:5-75:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = rotSpe
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe" has unit "Hz"
+- sub-expression "p[4]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:76:5-77:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^2.0" has unit "s-2"
+- sub-expression "p[5]" has unit "1"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:74:5-75:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[4] = rotSpe
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe" has unit "Hz"
+- sub-expression "p[4]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/IsentropicEfficiency/PolynomialIsentropicEfficiency.mo:76:5-77:35:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^2.0" has unit "s-2"
+- sub-expression "p[5]" has unit "1"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingMultiple 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panelheating_1D_Dis1.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panelheating_1D_Dis1.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+
+
+Error in model:  AixLib.Fluid.Movers.DpControlledMovers.DpControlled_dp 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
+
+
+Error in model:  AixLib.Fluid.Interfaces.FourPortHeatExchanger 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Fluid.FixedResistances.HydraulicResistance 
+Error in model:  AixLib.Fluid.Examples.GeothermalHeatPump.Components.BoilerExternalControl 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:73:5-74:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[2] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.bubbleDensity(satInl)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "P[2]" has unit "m2"
+- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.bubbleDensity().dl" has unit "kg/m3"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:75:5-76:34:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[3] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.density(staOut)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "P[3]" has unit "m2"
+- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.density().d" has unit "kg/m3"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:77:5-78:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[4] = satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.temperature(staInl)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.temperature(staInl)" has unit "K"
+- sub-expression "P[4]" has unit "m2"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:79:5-80:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[5] = dCle
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "dCle" has unit "m"
+- sub-expression "P[5]" has unit "m2"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:73:5-74:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[2] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.bubbleDensity(satInl)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "P[2]" has unit "m2"
+- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.bubbleDensity().dl" has unit "kg/m3"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:75:5-76:34:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[3] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.density(staOut)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "P[3]" has unit "m2"
+- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.density().d" has unit "kg/m3"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:77:5-78:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[4] = satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.temperature(staInl)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.PolynomialFlowCoefficient.Medium.temperature(staInl)" has unit "K"
+- sub-expression "P[4]" has unit "m2"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:79:5-80:25:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[5] = dCle
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "dCle" has unit "m"
+- sub-expression "P[5]" has unit "m2"
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.Movers.PumpsPolynomialBased.PumpSpeedControlled 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Fluid.Pools.BaseClasses.waveMachine 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:90:5-91:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[3] = rotSpe
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe" has unit "Hz"
+- sub-expression "p[3]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:94:5-95:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe*piPre
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe*piPre" has unit "Hz"
+- sub-expression "p[5]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:96:5-97:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^2.0" has unit "s-2"
+- sub-expression "p[6]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:98:5-99:28:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[7] = piPre^2.0*rotSpe
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "piPre^2.0*rotSpe" has unit "Hz"
+- sub-expression "p[7]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:100:5-101:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[8] = piPre*rotSpe^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "piPre*rotSpe^2.0" has unit "s-2"
+- sub-expression "p[8]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:102:5-103:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[9] = rotSpe^3.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^3.0" has unit "s-3"
+- sub-expression "p[9]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:104:5-105:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[10] = rotSpe^2.0*piPre^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^2.0*piPre^2.0" has unit "s-2"
+- sub-expression "p[10]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:106:5-107:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[11] = rotSpe^3.0*piPre
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^3.0*piPre" has unit "s-3"
+- sub-expression "p[11]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:108:5-109:28:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[12] = rotSpe^4.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^4.0" has unit "s-4"
+- sub-expression "p[12]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/BaseClasses/waveMachine.mo:16:7-16:17:writable] Notification: From here:
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Blocks/Interfaces.mo:445:5-446:56:writable] Error: Non-array modification '"W/m"' for array component 'unit', possibly due to missing 'each'.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:90:5-91:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[3] = rotSpe
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe" has unit "Hz"
+- sub-expression "p[3]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:94:5-95:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[5] = rotSpe*piPre
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe*piPre" has unit "Hz"
+- sub-expression "p[5]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:96:5-97:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[6] = rotSpe^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^2.0" has unit "s-2"
+- sub-expression "p[6]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:98:5-99:28:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[7] = piPre^2.0*rotSpe
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "piPre^2.0*rotSpe" has unit "Hz"
+- sub-expression "p[7]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:100:5-101:27:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[8] = piPre*rotSpe^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "piPre*rotSpe^2.0" has unit "s-2"
+- sub-expression "p[8]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:102:5-103:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[9] = rotSpe^3.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^3.0" has unit "s-3"
+- sub-expression "p[9]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:104:5-105:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[10] = rotSpe^2.0*piPre^2.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^2.0*piPre^2.0" has unit "s-2"
+- sub-expression "p[10]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:106:5-107:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[11] = rotSpe^3.0*piPre
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^3.0*piPre" has unit "s-3"
+- sub-expression "p[11]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/Compressors/Utilities/EngineEfficiency/PolynomialEngineEfficiency.mo:108:5-109:28:writable] Warning: The following equation is INCONSISTENT due to specified unit information: p[12] = rotSpe^4.0
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "rotSpe^4.0" has unit "s-4"
+- sub-expression "p[12]" has unit "1"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Pools/BaseClasses/waveMachine.mo:16:7-16:17:writable] Notification: From here:
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Blocks/Interfaces.mo:445:5-446:56:writable] Error: Non-array modification '"W/m"' for array component 'unit', possibly due to missing 'each'.
+
+
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.BaseClasses.Supplies.OpenLoop.PartialSupply 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.DistrictHeatingCooling.BaseClasses.Supplies.OpenLoop.PartialSupply.Medium.specificEnthalpy' is partial.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Fluid.DistrictHeatingCooling.BaseClasses.Supplies.OpenLoop.PartialSupply.Medium.specificEnthalpy' is partial.
+
+
+Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.TableData3D 
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/DesignOperation.mo:25:3-26:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: nomFueDem = (Q_flow_nominal + QLos_flow_nominal)/nomEff
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "(Q_flow_nominal + QLos_flow_nominal)/nomEff" has unit "1"
+- sub-expression "nomFueDem" has unit "W"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:73:5-74:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[2] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.bubbleDensity(satInl)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "P[2]" has unit "m2"
+- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.bubbleDensity().dl" has unit "kg/m3"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:75:5-76:34:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[3] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.density(staOut)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "P[3]" has unit "m2"
+- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.density().d" has unit "kg/m3"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:77:5-78:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[4] = satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.temperature(staInl)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.temperature(staInl)" has unit "K"
+- sub-expression "P[4]" has unit "m2"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/BaseClasses/DesignOperation.mo:25:3-26:26:writable] Warning: The following equation is INCONSISTENT due to specified unit information: nomFueDem = (Q_flow_nominal + QLos_flow_nominal)/nomEff
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "(Q_flow_nominal + QLos_flow_nominal)/nomEff" has unit "1"
+- sub-expression "nomFueDem" has unit "W"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:73:5-74:33:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[2] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.bubbleDensity(satInl)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "P[2]" has unit "m2"
+- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.bubbleDensity().dl" has unit "kg/m3"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:75:5-76:34:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[3] = AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.density(staOut)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "P[3]" has unit "m2"
+- sub-expression "AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.density().d" has unit "kg/m3"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Actuators/Valves/ExpansionValves/Utilities/FlowCoefficient/PolynomialFlowCoefficient.mo:77:5-78:29:writable] Warning: The following equation is INCONSISTENT due to specified unit information: P[4] = satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.temperature(staInl)
+Warning: The units of following sub-expressions need to be equal:
+- sub-expression "satInl.Tsat - AixLib.Fluid.Actuators.Valves.ExpansionValves.Utilities.FlowCoefficient.SpecifiedFlowCoefficients.Poly_R22R407CR410A_EEV_15_22.Medium.temperature(staInl)" has unit "K"
+- sub-expression "P[4]" has unit "m2"
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialHeatPumpTableDataND.mo:11:11-11:38:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/BaseClasses/PartialTableDataSDF.mo:37:3-42:27:writable] Error: The conditional expression useInHeaPum could not be evaluated.
+
+
+Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.OpenLoop.HeatPumpCarnot 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.

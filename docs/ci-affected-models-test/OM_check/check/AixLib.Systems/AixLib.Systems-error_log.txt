@@ -1,18 +1,8 @@
 
 
-Error in model:  AixLib.Systems.HydraulicModules.BaseClasses.PumpInterface_PumpSpeedControlled 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerConstantSup 
+Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve 
 [/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
 [/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
-
-
-Error in model:  AixLib.Systems.HydraulicModules.BaseClasses.BasicPumpInterface 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Systems.HydraulicModules.BaseClasses.BasicPumpInterface.Medium.specificEnthalpy' is partial.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Systems.HydraulicModules.BaseClasses.BasicPumpInterface.Medium.specificEnthalpy' is partial.
 
 
 Error in model:  AixLib.Systems.HydraulicModules.SimpleConsumer 
@@ -20,32 +10,7 @@ Error in model:  AixLib.Systems.HydraulicModules.SimpleConsumer
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Controls.BoilerControl 
-[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
-[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
-
-
-Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.ScalableBoiler 
-[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
-[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
-
-
-Error in model:  AixLib.Systems.ModularAHU.RegisterModule 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerFeedbackNew 
-[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
-[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
-
-
 Error in model:  AixLib.Systems.ModularAHU.GenericAHU 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
-
-
-Error in model:  AixLib.Systems.TABS.Tabs 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
@@ -55,7 +20,17 @@ Error in model:  AixLib.Systems.HydraulicModules.BaseClasses.PartialHydraulicMod
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Systems.HydraulicModules.BaseClasses.PartialHydraulicModule.Medium.specificEnthalpy' is partial.
 
 
-Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve 
+Error in model:  AixLib.Systems.HydraulicModules.BaseClasses.PumpInterface_PumpHeadControlled 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerFeedbackNew 
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
+
+
+Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerConstantSup 
 [/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
 [/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
 
@@ -65,6 +40,31 @@ Error in model:  AixLib.Systems.HydraulicModules.BaseClasses.PumpInterface_Speed
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 
 
-Error in model:  AixLib.Systems.HydraulicModules.BaseClasses.PumpInterface_PumpHeadControlled 
+Error in model:  AixLib.Systems.ModularAHU.RegisterModule 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Systems.HydraulicModules.BaseClasses.PumpInterface_PumpSpeedControlled 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Systems.TABS.Tabs 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4134:7-4134:67:writable] Error: Output parameter state was not assigned a value. This is deprecated and will become an error in future releases.
+
+
+Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.ScalableBoiler 
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
+
+
+Error in model:  AixLib.Systems.HydraulicModules.BaseClasses.BasicPumpInterface 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Systems.HydraulicModules.BaseClasses.BasicPumpInterface.Medium.specificEnthalpy' is partial.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Systems.HydraulicModules.BaseClasses.BasicPumpInterface.Medium.specificEnthalpy' is partial.
+
+
+Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Controls.BoilerControl 
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
