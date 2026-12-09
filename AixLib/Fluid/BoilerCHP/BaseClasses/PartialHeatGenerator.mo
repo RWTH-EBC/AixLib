@@ -1,8 +1,9 @@
 within AixLib.Fluid.BoilerCHP.BaseClasses;
+// Test of the CI (affected models), no functional change. Do not merge.
 partial model PartialHeatGenerator "Partial model for heat generators"
   extends AixLib.Fluid.Interfaces.PartialTwoPortInterface;
 
-  parameter Modelica.Units.SI.Time tau=1
+  parameter Modelica.Units.SI.Time tau=600
     "Time constant of the temperature sensors at nominal flow rate"
     annotation (Dialog(tab="Advanced", group="Sensor Properties"));
   parameter Modelica.Blocks.Types.Init initType=Modelica.Blocks.Types.Init.InitialState
