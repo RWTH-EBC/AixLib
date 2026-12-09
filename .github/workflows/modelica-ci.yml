@@ -1087,16 +1087,34 @@ jobs:
             exit 0
           fi
           MARKER="<!-- modelica-ci-summary -->"
-          symbol() {
-            case "$1" in
-              success) echo "✅" ;; failure) echo "❌" ;; cancelled) echo "⚪" ;; *) echo "⏭️" ;;
+          # Table of the stages, same names as on the overview page and in .github/CI.md.
+          # Informative stages (do not block the merge) show failures as findings.
+          row() {
+            local icon text
+            case "$2" in
+              success) icon="✅"; text="passed" ;;
+              failure)
+                if [ "$3" == "informative" ]; then icon="⚠️"; text="findings (does not block)"
+                else icon="❌"; text="failed"; fi ;;
+              cancelled) icon="⚪"; text="cancelled" ;;
+              *) icon="⏭️"; text="not run" ;;
             esac
+            local name="$1"
+            [ "$3" == "informative" ] && name="$name · *informative*"
+            echo "| $icon | $name | $text |"
           }
-          RESULTS="Reference results $(symbol "$R_REFERENCES") · HTML $(symbol "$R_HTML") · Check $(symbol "$R_CHECK")"
-          RESULTS="$RESULTS · Simulate $(symbol "$R_SIMULATE") · Regression $(symbol "$R_REGRESSION") · Style $(symbol "$R_STYLE")"
-          # OpenModelica only informs: failures are shown as warning
-          om_symbol() { if [ "$1" == "failure" ]; then echo "⚠️"; else symbol "$1"; fi; }
-          RESULTS="$RESULTS · OpenModelica check $(om_symbol "$R_OM_CHECK") · OpenModelica simulate $(om_symbol "$R_OM_SIMULATE")"
+          STAGE_TABLE="$(
+            echo "| | Stage | Result |"
+            echo "|:-:|---|---|"
+            row "Create reference results" "$R_REFERENCES"
+            row "Check HTML documentation" "$R_HTML"
+            row "Check models (Dymola)" "$R_CHECK"
+            row "Simulate models (Dymola)" "$R_SIMULATE"
+            row "Regression test (Dymola)" "$R_REGRESSION"
+            row "Style check (Dymola)" "$R_STYLE" informative
+            row "Check models (OpenModelica)" "$R_OM_CHECK" informative
+            row "Simulate models (OpenModelica)" "$R_OM_SIMULATE" informative
+          )"
           if [ "$SCOPE" == "changed" ] && [ -n "$AFFECTED_FLAG" ]; then
             SCOPE_TEXT="Tested: the affected models only ($AFFECTED_CHECK to check, $AFFECTED_SIMULATE examples to simulate, see the job \"Affected models\"). The full CI (whole library) starts when a review is requested."
           else
@@ -1107,9 +1125,10 @@ jobs:
           {
             echo "$MARKER"
             echo "## Modelica CI results for \`${GITHUB_SHA::8}\`"
-            echo "$RESULTS"
             echo ""
-            echo "<sub>✅ passed · ❌ failed · ⚠️ failed, does not block (OpenModelica) · ⏭️ not run in this run · ⚪ cancelled</sub>"
+            echo "$STAGE_TABLE"
+            echo ""
+            echo "<sub>❌ blocks the merge · ⚠️ findings of an informative stage: does not block the merge, but please fix the findings in the models you changed · ⏭️ not run in this run (the overview page shows the results of its last run)</sub>"
             echo ""
             echo "$SCOPE_TEXT"
             echo ""
