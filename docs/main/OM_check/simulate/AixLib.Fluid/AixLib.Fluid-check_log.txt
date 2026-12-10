@@ -1,38 +1,10 @@
 
 
-Error in model:  AixLib.Fluid.Movers.DpControlledMovers.Examples.DpConst 
-Failed to build model: AixLib.Fluid.Movers.DpControlledMovers.Examples.DpConst
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
-Failed to build model: AixLib.Fluid.Movers.DpControlledMovers.Examples.DpConst
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
-
-
 Error in model:  AixLib.Fluid.HeatPumps.ModularReversible.Examples.VCLib4DAirToWater_OneRoomRadiator 
 Failed to build model: AixLib.Fluid.HeatPumps.ModularReversible.Examples.VCLib4DAirToWater_OneRoomRadiator
 [/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/Frosting/LiangAndZhuCalibrated.mo:13:21-15:51:writable] Error: In relation CAST(Real, heaPum.refCyc.refCycHeaPumHea.iceFacCal.zhuFroZon.zon) == heaPum.refCyc.refCycHeaPumHea.iceFacCal.defrostEfficiency, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
 Failed to build model: AixLib.Fluid.HeatPumps.ModularReversible.Examples.VCLib4DAirToWater_OneRoomRadiator
 [/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatPumps/ModularReversible/RefrigerantCycle/Frosting/LiangAndZhuCalibrated.mo:13:21-15:51:writable] Error: In relation CAST(Real, heaPum.refCyc.refCycHeaPumHea.iceFacCal.zhuFroZon.zon) == heaPum.refCyc.refCycHeaPumHea.iceFacCal.defrostEfficiency, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
-
-
-Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingMultiple 
-Failed to build model: AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingMultiple
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panelheating_1D_Dis1.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
-Failed to build model: AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingMultiple
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panelheating_1D_Dis1.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
 
 
 Error in model:  AixLib.Fluid.DistrictHeatingCooling.Demands.Examples.DHCSubstationHeatPumpChiller 
@@ -182,6 +154,36 @@ Warning: The model contains alias variables with redundant start and/or conflict
 Warning: The initial conditions are not fully specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
 
 
+Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingMultiple 
+Failed to build model: AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingMultiple
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panelheating_1D_Dis1.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+Failed to build model: AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingMultiple
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panelheating_1D_Dis1.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+
+
+Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingSingle 
+Failed to build model: AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingSingle
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panel_Dis1D.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+Failed to build model: AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingSingle
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panel_Dis1D.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+
+
 Error in model:  AixLib.Fluid.BoilerCHP.Examples.ModularCHPSystem 
 Failed to build model: AixLib.Fluid.BoilerCHP.Examples.ModularCHPSystem
 [/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/BaseClassComponents/GasolineEngineChp_EngineHousing.mo:10:3-12:54:writable] Warning: Components are deprecated in class.
@@ -273,13 +275,11 @@ Failed to build model: AixLib.Fluid.BoilerCHP.Examples.ModularCHPSystem
 [/home/runner/work/AixLib/AixLib/AixLib/Fluid/BoilerCHP/ModularCHP/BaseClasses/ModularCHP_PowerUnit.mo:104:3-105:60:writable] Error: Variable Medium_Fuel.H_U not found in scope ModularCHP_PowerUnit.
 
 
-Error in model:  AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingSingle 
-Failed to build model: AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingSingle
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panel_Dis1D.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
-Failed to build model: AixLib.Fluid.HeatExchangers.ActiveWalls.Examples.PanelHeatingSingle
-[/home/runner/work/AixLib/AixLib/AixLib/Fluid/HeatExchangers/ActiveWalls/BaseClasses/PanelHeatingSegment.mo:64:11-64:32:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = panel_Dis1D.panelHeatingSegment.calcMethod, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+Error in model:  AixLib.Fluid.Movers.DpControlledMovers.Examples.DpConst 
+Failed to build model: AixLib.Fluid.Movers.DpControlledMovers.Examples.DpConst
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
+Failed to build model: AixLib.Fluid.Movers.DpControlledMovers.Examples.DpConst
+[/home/runner/work/AixLib/AixLib/AixLib/Fluid/Movers/DpControlledMovers/DpControlled_dp.mo:250:3-252:26:writable] Error: In relation dpControlled_dp.pressureCurveSelected.table[1, 1] == 0.0, == on Real operands is not allowed in non-function contexts. Use --allowNonStandardModelica=realEquality to ignore this error.
 
 
 Error in model:  AixLib.Fluid.DistrictHeatingCooling.Supplies.Examples.DHCSupplyHeaterCoolerStorage 

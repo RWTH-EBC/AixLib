@@ -1,5 +1,38 @@
 
 
+Error in model:  AixLib.Media.Refrigerants.Validation.RefrigerantInversions 
+Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantInversions
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R410A_HEoS/R410a_IIR_P1_48_T233_340_Record/package.mo:8:3-24:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Validation/RefrigerantInversions.mo:64:3-64:47:writable] Error: Function Medium.specificEnthalpy_pT not found in scope RefrigerantInversions.
+Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantInversions
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R410A_HEoS/R410a_IIR_P1_48_T233_340_Record/package.mo:8:3-24:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Validation/RefrigerantInversions.mo:64:3-64:47:writable] Error: Function Medium.specificEnthalpy_pT not found in scope RefrigerantInversions.
+
+
+Error in model:  AixLib.Media.Refrigerants.Validation.RefrigerantIntegration 
+Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantIntegration
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R410A_HEoS/R410a_IIR_P1_48_T233_473_Horner/package.mo:9:3-25:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Validation/RefrigerantIntegration.mo:14:3-15:56:writable] Error: Class Medium.AbsolutePressure not found in scope RefrigerantIntegration.
+Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantIntegration
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R410A_HEoS/R410a_IIR_P1_48_T233_473_Horner/package.mo:9:3-25:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Validation/RefrigerantIntegration.mo:14:3-15:56:writable] Error: Class Medium.AbsolutePressure not found in scope RefrigerantIntegration.
+
+
+Error in model:  AixLib.Media.Refrigerants.Examples.RefrigerantProperties 
+Failed to build model: AixLib.Media.Refrigerants.Examples.RefrigerantProperties
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R134a/R134a_IIR_P1_395_T233_455_Horner.mo:10:3-26:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Examples/RefrigerantProperties.mo:60:3-61:63:writable] Error: Class Medium.SaturationProperties not found in scope RefrigerantProperties.
+Failed to build model: AixLib.Media.Refrigerants.Examples.RefrigerantProperties
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R134a/R134a_IIR_P1_395_T233_455_Horner.mo:10:3-26:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
+[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Examples/RefrigerantProperties.mo:60:3-61:63:writable] Error: Class Medium.SaturationProperties not found in scope RefrigerantProperties.
+
+
 Error in model:  AixLib.Media.Refrigerants.Validation.RefrigerantsFittedFormulas.RefrigerantsFittedFormulasR134a 
 Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantsFittedFormulas.RefrigerantsFittedFormulasR134a
 [/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
@@ -20,36 +53,3 @@ Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantsDerivati
 [/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
 [/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R134a/R134a_IIR_P1_395_T233_455_Horner.mo:10:3-26:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
 [/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Validation/RefrigerantsDerivatives/RefrigerantsDerivativesR134a.mo:14:3-15:56:writable] Error: Class MediumInt.AbsolutePressure not found in scope RefrigerantsDerivativesR134a.
-
-
-Error in model:  AixLib.Media.Refrigerants.Validation.RefrigerantIntegration 
-Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantIntegration
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R410A_HEoS/R410a_IIR_P1_48_T233_473_Horner/package.mo:9:3-25:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Validation/RefrigerantIntegration.mo:14:3-15:56:writable] Error: Class Medium.AbsolutePressure not found in scope RefrigerantIntegration.
-Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantIntegration
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R410A_HEoS/R410a_IIR_P1_48_T233_473_Horner/package.mo:9:3-25:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Validation/RefrigerantIntegration.mo:14:3-15:56:writable] Error: Class Medium.AbsolutePressure not found in scope RefrigerantIntegration.
-
-
-Error in model:  AixLib.Media.Refrigerants.Validation.RefrigerantInversions 
-Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantInversions
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R410A_HEoS/R410a_IIR_P1_48_T233_340_Record/package.mo:8:3-24:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Validation/RefrigerantInversions.mo:64:3-64:47:writable] Error: Function Medium.specificEnthalpy_pT not found in scope RefrigerantInversions.
-Failed to build model: AixLib.Media.Refrigerants.Validation.RefrigerantInversions
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R410A_HEoS/R410a_IIR_P1_48_T233_340_Record/package.mo:8:3-24:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Validation/RefrigerantInversions.mo:64:3-64:47:writable] Error: Function Medium.specificEnthalpy_pT not found in scope RefrigerantInversions.
-
-
-Error in model:  AixLib.Media.Refrigerants.Examples.RefrigerantProperties 
-Failed to build model: AixLib.Media.Refrigerants.Examples.RefrigerantProperties
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R134a/R134a_IIR_P1_395_T233_455_Horner.mo:10:3-26:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Examples/RefrigerantProperties.mo:60:3-61:63:writable] Error: Class Medium.SaturationProperties not found in scope RefrigerantProperties.
-Failed to build model: AixLib.Media.Refrigerants.Examples.RefrigerantProperties
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Interfaces/PartialHybridTwoPhaseMediumFormula.mo:1293:3-1316:21:writable] Warning: Missing redeclare prefix on class extends density_derp_T, treating like redeclare anyway.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/R134a/R134a_IIR_P1_395_T233_455_Horner.mo:10:3-26:68:writable] Error: PartialTwoPhaseMedium is partial, name lookup is not allowed in partial classes.
-[/home/runner/work/AixLib/AixLib/AixLib/Media/Refrigerants/Examples/RefrigerantProperties.mo:60:3-61:63:writable] Error: Class Medium.SaturationProperties not found in scope RefrigerantProperties.
