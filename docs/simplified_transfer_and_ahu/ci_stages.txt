@@ -1,0 +1,16 @@
+Results of the CI stages, newest run: 57dc5b39 (2026-12-10 14:55 UTC)
+https://github.com/RWTH-EBC/AixLib/actions/runs/48546760581
+
+Stage             Result    Commit    Date                  Run
+reference_check   failure   57dc5b39  2026-12-10 14:55 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546760581
+html_check        not run yet
+style_check       not run yet
+naming_guideline  success   57dc5b39  2026-12-10 14:55 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546760581
+model_check       not run yet
+simulate          not run yet
+regression        not run yet
+whitelists        not run yet
+om_check          failure   57dc5b39  2026-12-10 14:55 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546760581
+om_simulate       failure   57dc5b39  2026-12-10 14:55 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546760581
+
+Stages that did not run in the newest run show the results of the run given in the table.
