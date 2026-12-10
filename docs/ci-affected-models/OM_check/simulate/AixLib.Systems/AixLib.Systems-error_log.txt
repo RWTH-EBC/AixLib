@@ -1,0 +1,30 @@
+
+
+Error in model:  AixLib.Systems.ModularAHU.Examples.Cooler 
+Simulation execution failed for model: AixLib.Systems.ModularAHU.Examples.Cooler
+LOG_ASSERT        | error   | [/home/runner/work/AixLib/AixLib/AixLib/Media/Water.mo:66:5-67:119:writable]
+|                 | |       | The following assertion has been violated during initialization at time 0.000000
+|                 | |       | ((noEvent(registerModule.hydraulicModule.PumpInterface.pump.vol.dynBal.medium.T <= 403.15)), registerModule.hydraulicModule.PumpInterface.pump.vol.dynBal.medium.T=5116468.657986052) --> "In Cooler.registerModule.hydraulicModule.PumpInterface.pump.vol.dynBal.medium: Temperature T = 5.11647e+06 K exceeded its maximum allowed value of 130 degC (403.15 Kelvin) as required from medium model "AixLib.Media.Water"."
+LOG_ASSERT        | warning | [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:16:5-17:84:writable]
+|                 | |       | The following assertion has been violated at time 0.000000
+|                 | |       | ((registerModule.hydraulicModule.PumpInterface.port_b.h_outflow >= -1e10 and registerModule.hydraulicModule.PumpInterface.port_b.h_outflow <= 1e10), registerModule.hydraulicModule.PumpInterface.port_b.h_outflow=21406162005.41364) --> "Variable violating min/max constraint: -1e10 <= registerModule.hydraulicModule.PumpInterface.port_b.h_outflow <= 1e10, has value: 2.14062e+10"
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Warning: The initial conditions are over specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
+Simulation execution failed for model: AixLib.Systems.ModularAHU.Examples.Cooler
+LOG_ASSERT        | error   | [/home/runner/work/AixLib/AixLib/AixLib/Media/Water.mo:66:5-67:119:writable]
+|                 | |       | The following assertion has been violated during initialization at time 0.000000
+|                 | |       | ((noEvent(registerModule.hydraulicModule.PumpInterface.pump.vol.dynBal.medium.T <= 403.15)), registerModule.hydraulicModule.PumpInterface.pump.vol.dynBal.medium.T=5116468.657986052) --> "In Cooler.registerModule.hydraulicModule.PumpInterface.pump.vol.dynBal.medium: Temperature T = 5.11647e+06 K exceeded its maximum allowed value of 130 degC (403.15 Kelvin) as required from medium model "AixLib.Media.Water"."
+LOG_ASSERT        | warning | [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:16:5-17:84:writable]
+|                 | |       | The following assertion has been violated at time 0.000000
+|                 | |       | ((registerModule.hydraulicModule.PumpInterface.port_b.h_outflow >= -1e10 and registerModule.hydraulicModule.PumpInterface.port_b.h_outflow <= 1e10), registerModule.hydraulicModule.PumpInterface.port_b.h_outflow=21406162005.41364) --> "Variable violating min/max constraint: -1e10 <= registerModule.hydraulicModule.PumpInterface.port_b.h_outflow <= 1e10, has value: 2.14062e+10"
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Warning: The initial conditions are over specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
+
+
+Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve 
+Failed to build model: AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
+Failed to build model: AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
