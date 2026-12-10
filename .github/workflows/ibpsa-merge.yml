@@ -61,6 +61,9 @@ jobs:
       LIBRARY: AixLib
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
       IBPSA_URL: https://github.com/ibpsa/modelica-ibpsa.git
+      # same pinned versions as in modelica-ci.yml (update both, see .github/CI.md)
+      MODELICAPYCI: git+https://github.com/RWTH-EBC/ModelicaPyCI.git@6fd27ab213c092530a299d4e2381b4f218b93721
+      BUILDINGSPY: git+https://github.com/FWuellhorst/BuildingsPy.git@98132e4b7af89bb592c0347a7376cd5d054b86b8   # branch issue253_coverage
       CI_PYTHON_CONFIG_FILE: ci/config/modelica_py_ci_config.toml
     steps:
       - uses: actions/checkout@v7
@@ -78,8 +81,8 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install natsort toml pandas mako requests
-          pip install git+https://github.com/FWuellhorst/BuildingsPy.git@issue253_coverage
-          pip install git+https://github.com/RWTH-EBC/ModelicaPyCI.git
+          pip install "$BUILDINGSPY"
+          pip install "$MODELICAPYCI"
       - name: Clone modelica-ibpsa
         run: |
           git clone --quiet --filter=blob:none "$IBPSA_URL" modelica-ibpsa

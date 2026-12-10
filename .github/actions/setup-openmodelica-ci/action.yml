@@ -71,7 +71,8 @@ runs:
         echo "CI_PYTHON_CONFIG_FILE=ci/config/modelica_py_ci_config.toml" >> "$GITHUB_ENV"
         python -m pip install --upgrade pip
         pip install natsort toml pandas mako requests
-        pip install git+https://github.com/FWuellhorst/BuildingsPy.git@issue253_coverage
-        pip install git+https://github.com/RWTH-EBC/ModelicaPyCI.git
+        # pinned versions from the env of the workflow (MODELICAPYCI, BUILDINGSPY)
+        pip install "${BUILDINGSPY:?BUILDINGSPY is not set in the env of the workflow}"
+        pip install "${MODELICAPYCI:?MODELICAPYCI is not set in the env of the workflow}"
         # OMPython 4 changed the session classes; om_check of ModelicaPyCI is tested with 3.x
         pip install "OMPython<4"
