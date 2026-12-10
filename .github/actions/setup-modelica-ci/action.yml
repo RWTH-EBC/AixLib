@@ -1,0 +1,32 @@
+name: Setup Modelica CI environment
+description: >
+  Prepares the Dymola container for ModelicaPyCI jobs: activates the micromamba
+  base environment and installs the Python CI tooling. AixLib needs no further
+  Modelica libraries (only the Modelica Standard Library shipped with Dymola).
+  Replaces .activate_python_and_install_requirements of the GitLab CI templates
+  (EBC/EBC_all/gitlab_ci/templates, branch AixLibCI2024).
+
+runs:
+  using: composite
+  steps:
+    - name: Activate micromamba base environment
+      shell: bash
+      run: |
+        echo "/opt/conda/bin" >> "$GITHUB_PATH"
+        echo "PIP_CACHE_DIR=/opt/cache/pip" >> "$GITHUB_ENV"
+        echo "PYTHONIOENCODING=utf-8" >> "$GITHUB_ENV"
+        echo "CI_PYTHON_CONFIG_FILE=ci/config/modelica_py_ci_config.toml" >> "$GITHUB_ENV"
+        # The workspace belongs to the runner user, the container runs as root:
+        # allow git (changed-files detection, pushes by the CI) to use it.
+        git config --global --add safe.directory "$GITHUB_WORKSPACE"
+        git config --global user.name "github-actions[bot]"
+        git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+    - name: Install Python CI tooling
+      shell: bash
+      run: |
+        python -m pip install --upgrade pip
+        pip install natsort toml pandas mako requests
+        # pinned versions from the env of the workflow (MODELICAPYCI, BUILDINGSPY)
+        pip install "${BUILDINGSPY:?BUILDINGSPY is not set in the env of the workflow}"
+        pip install "${MODELICAPYCI:?MODELICAPYCI is not set in the env of the workflow}"

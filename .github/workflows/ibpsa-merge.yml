@@ -1,0 +1,159 @@
+# Merges the IBPSA library (https://github.com/ibpsa/modelica-ibpsa) into AixLib.
+# Replaces the IBPSA merge of the GitLab CI (branch IBPSA_Merge, keyword ci_trigger_ibpsa).
+# The whole process, including the manual steps afterwards, is described in
+# .github/IBPSA_MERGE.md.
+#
+# Start: Actions -> "IBPSA merge" -> "Run workflow" on the default branch.
+# The workflow
+#   1. clones modelica-ibpsa at the given branch, tag or commit,
+#   2. merges it into AixLib with ModelicaPyCI.deploy.ibpsa_merge (BuildingsPy merger;
+#      IBPSA.Experimental and IBPSA.Obsolete are not merged) and creates a new AixLib
+#      conversion script if the IBPSA conversion script changed,
+#   3. writes ci/whitelist/ibpsa_whitelist.txt (models tested in IBPSA, not in AixLib) and
+#      locks the merged models (__Dymola_LockedEditing="Model from IBPSA"),
+#   4. reports what needs manual work (.github/scripts/ibpsa_merge_report.py): models
+#      removed in IBPSA and AixLib models that use them, AixLib models that use classes
+#      renamed by a new conversion script, consistency of AixLib/package.mo,
+#   5. pushes the result to a new branch, starts the Modelica CI there and opens a
+#      pull request with the report.
+# Runs on a GitHub-hosted runner: no Dymola is needed for the merge itself.
+
+name: IBPSA merge
+
+on:
+  workflow_dispatch:
+    inputs:
+      ibpsa_ref:
+        description: Branch, tag or commit of modelica-ibpsa to merge
+        required: true
+        default: master
+        type: string
+      branch:
+        description: New branch in AixLib for the merge (must not exist yet)
+        required: true
+        default: IBPSA_Merge
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: ibpsa-merge
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  merge:
+    name: Merge IBPSA
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      IBPSA_REF: ${{ inputs.ibpsa_ref }}
+      BRANCH: ${{ inputs.branch }}
+      LIBRARY: AixLib
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      IBPSA_URL: https://github.com/ibpsa/modelica-ibpsa.git
+      # same pinned versions as in modelica-ci.yml (update both, see .github/CI.md)
+      MODELICAPYCI: git+https://github.com/RWTH-EBC/ModelicaPyCI.git@6fd27ab213c092530a299d4e2381b4f218b93721
+      BUILDINGSPY: git+https://github.com/FWuellhorst/BuildingsPy.git@98132e4b7af89bb592c0347a7376cd5d054b86b8   # branch issue253_coverage
+      CI_PYTHON_CONFIG_FILE: ci/config/modelica_py_ci_config.toml
+    steps:
+      - uses: actions/checkout@v7
+      - name: Stop if the branch already exists
+        # Never overwrite a merge branch: it usually contains manual fixes.
+        run: |
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            echo "::error::The branch $BRANCH already exists. Finish or delete it, or enter another branch name."
+            exit 1
+          fi
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"   # max. version for the numpy pin of ModelicaPyCI
+      - name: Install Python CI tooling
+        run: |
+          python -m pip install --upgrade pip
+          pip install natsort toml pandas mako requests
+          pip install "$BUILDINGSPY"
+          pip install "$MODELICAPYCI"
+      - name: Clone modelica-ibpsa
+        run: |
+          git clone --quiet --filter=blob:none "$IBPSA_URL" modelica-ibpsa
+          git -C modelica-ibpsa checkout --quiet "$IBPSA_REF"
+          IBPSA_SHA="$(git -C modelica-ibpsa rev-parse HEAD)"
+          echo "IBPSA_SHA=$IBPSA_SHA" >> "$GITHUB_ENV"
+          echo "modelica-ibpsa $IBPSA_REF = $IBPSA_SHA"
+          git -C modelica-ibpsa log -1 --format='%ci %s'
+      - name: Merge IBPSA into AixLib
+        run: |
+          cp ci/whitelist/ibpsa_whitelist.txt "$RUNNER_TEMP/ibpsa_whitelist_old.txt"   # for the report
+          python -m ModelicaPyCI.deploy.ibpsa_merge --library "$LIBRARY" --library-dir . \
+            --library-mos-scripts Resources/Scripts --merge-library IBPSA --merge-library-dir modelica-ibpsa \
+            --merge-library-mos-scripts Resources/Scripts/Conversion --temporary-mos-path "$RUNNER_TEMP/Convertmos"
+      - name: Update the IBPSA whitelist and lock the merged models
+        run: |
+          # create_whitelist uses the clone above (it only clones if the folder is missing)
+          python -m ModelicaPyCI.structure.create_whitelist --root-whitelist-library modelica-ibpsa \
+            --git-url "$IBPSA_URL" --whitelist-library IBPSA --library "$LIBRARY"
+          # Models of IBPSA.Obsolete are on the whitelist but not merged: "does not exist" errors are expected
+          python -m ModelicaPyCI.converter.lock_model
+      - name: Report what needs manual work
+        # Before the commit: new conversion scripts are recognised as untracked files
+        run: |
+          REPORT="$RUNNER_TEMP/ibpsa_merge_report.md"
+          if ! python .github/scripts/ibpsa_merge_report.py --old-whitelist "$RUNNER_TEMP/ibpsa_whitelist_old.txt" \
+              --library "$LIBRARY" --merge-library-dir modelica-ibpsa --output "$REPORT"; then
+            echo "::warning::Could not create the merge report."
+            echo "The merge report could not be created, see the workflow run." > "$REPORT"
+          fi
+          cat "$REPORT" >> "$GITHUB_STEP_SUMMARY"
+      - name: Push the merge to a new branch
+        id: push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add "$LIBRARY" ci/whitelist
+          if git diff --cached --quiet; then
+            echo "::notice::AixLib is up to date with modelica-ibpsa $IBPSA_REF (${IBPSA_SHA::10}), nothing to merge."
+            exit 0
+          fi
+          {
+            echo "### Changes"
+            git diff --cached --shortstat
+            echo
+            echo "New files: $(git diff --cached --name-only --diff-filter=A | wc -l)"
+          } >> "$GITHUB_STEP_SUMMARY"
+          git commit --quiet -m "Merge of the IBPSA library (modelica-ibpsa $IBPSA_REF, ${IBPSA_SHA::10})"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      - name: Start the Modelica CI on the new branch
+        # Pushes with GITHUB_TOKEN do not start workflows, workflow_dispatch does.
+        if: steps.push.outputs.pushed == 'true'
+        run: gh workflow run modelica-ci.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
+      - name: Open the pull request
+        if: steps.push.outputs.pushed == 'true'
+        run: |
+          BODY="$RUNNER_TEMP/pr_body.md"
+          cat > "$BODY" <<EOT
+          Automatic merge of [modelica-ibpsa](${IBPSA_URL%.git}) \`$IBPSA_REF\` (\`${IBPSA_SHA::10}\`) into AixLib, started by @$GITHUB_ACTOR ([workflow run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)).
+
+          The merge is only the first step. Before merging this pull request, follow the checklist in [.github/IBPSA_MERGE.md]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$BRANCH/.github/IBPSA_MERGE.md):
+          - [ ] Conversion script and \`version\` / \`conversion\` entries in \`AixLib/package.mo\` checked
+          - [ ] Models removed in IBPSA deleted or moved to \`Obsolete\`, AixLib models using them adapted
+          - [ ] AixLib models that use renamed or changed IBPSA classes adapted (conversion script applied)
+          - [ ] Modelica CI green; changed reference results reviewed and explained
+
+          EOT
+          cat "$RUNNER_TEMP/ibpsa_merge_report.md" >> "$BODY"
+          gh pr create --repo "$GITHUB_REPOSITORY" --base "$DEFAULT_BRANCH" \
+            --head "$BRANCH" --title "IBPSA merge (modelica-ibpsa $IBPSA_REF)" --body-file "$BODY"
+          gh pr edit "$BRANCH" --repo "$GITHUB_REPOSITORY" --add-label ibpsamerge \
+            || echo "::warning::Could not add the label ibpsamerge."

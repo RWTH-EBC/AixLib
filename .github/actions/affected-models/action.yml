@@ -1,0 +1,73 @@
+name: Affected models of a job
+description: >
+  For runs that test only the affected models (job affected_models of modelica-ci.yml):
+  downloads the list of affected models, sets CI_AFFECTED_MODELS for ModelicaPyCI and
+  tells whether the packages of this job contain affected models. Runs on the whole
+  library: nothing to download, run is always true. Needs Python (after the setup action).
+
+inputs:
+  changed-flag:
+    description: Output changed_flag of the job affected_models ("--changed-flag" or empty).
+    required: true
+  kind:
+    description: "check (models to check) or simulate (examples to simulate)"
+    required: true
+  packages:
+    description: Packages of the job, separated by spaces (e.g. "Electrical Controls").
+    required: true
+
+outputs:
+  run:
+    description: "true if the job has models to test"
+    value: ${{ steps.count.outputs.run }}
+
+runs:
+  using: composite
+  steps:
+    - name: Download the affected models
+      if: inputs.changed-flag != ''
+      uses: actions/download-artifact@v8
+      with:
+        name: affected-models
+        path: ${{ runner.temp }}/affected
+
+    - name: Affected models of this job
+      id: count
+      shell: bash
+      env:
+        CHANGED_FLAG: ${{ inputs.changed-flag }}
+        KIND: ${{ inputs.kind }}
+        PACKAGES: ${{ inputs.packages }}
+      run: |
+        if [ -z "$CHANGED_FLAG" ]; then
+          echo "Scope: whole library"
+          echo "run=true" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+        AFFECTED="$RUNNER_TEMP/affected/affected_models.json"
+        echo "CI_AFFECTED_MODELS=$AFFECTED" >> "$GITHUB_ENV"
+        # shellcheck disable=SC2086
+        count="$(python - "$AFFECTED" "$KIND" "$LIBRARY" $PACKAGES <<'EOF'
+        import json
+        import sys
+
+        affected_file, kind, library, *packages = sys.argv[1:]
+        with open(affected_file, encoding="utf-8") as file:
+            models = json.load(file)[kind]
+        total = 0
+        for package in packages:
+            selected = [model for model in models if model.startswith(f"{library}.{package}.")]
+            print(f"{package}: {len(selected)}", file=sys.stderr)
+            for model in selected:
+                print(f"  {model}", file=sys.stderr)
+            total += len(selected)
+        print(total)
+        EOF
+        )"
+        echo "Scope: affected models only, $count to $KIND in $PACKAGES"
+        if [ "$count" == "0" ]; then
+          echo "::notice::No affected models in $PACKAGES, nothing to $KIND."
+          echo "run=false" >> "$GITHUB_OUTPUT"
+        else
+          echo "run=true" >> "$GITHUB_OUTPUT"
+        fi
