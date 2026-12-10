@@ -1,16 +1,16 @@
 
 
-Error in model:  AixLib.Airflow.AirHandlingUnit.Examples.AHU 
-Failed to build model: AixLib.Airflow.AirHandlingUnit.Examples.AHU
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
-Failed to build model: AixLib.Airflow.AirHandlingUnit.Examples.AHU
-[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
-
-
 Error in model:  AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Verification.ComparisonToAHU 
 Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Verification.ComparisonToAHU
 [/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
 Failed to build model: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Verification.ComparisonToAHU
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
+
+
+Error in model:  AixLib.Airflow.AirHandlingUnit.Examples.AHU 
+Failed to build model: AixLib.Airflow.AirHandlingUnit.Examples.AHU
+[/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
+Failed to build model: AixLib.Airflow.AirHandlingUnit.Examples.AHU
 [/home/runner/work/AixLib/AixLib/AixLib/Airflow/AirHandlingUnit/AHU.mo:820:3-824:46:writable] Error: Argument 1 of pre must be a discrete expression, but ahu.T_oda is continuous.
 
 

@@ -1,16 +1,16 @@
-Results of the CI stages, newest run: b859d2d0 (2026-12-10 17:55 UTC)
-https://github.com/RWTH-EBC/AixLib/actions/runs/48586307688
+Results of the CI stages, newest run: 5bd8b95e (2026-12-10 19:34 UTC)
+https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
 
 Stage             Result    Commit    Date                  Run
-reference_check   failure   b859d2d0  2026-12-10 17:55 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48586307688
-html_check        not run yet
-style_check       not run yet
-naming_guideline  success   b859d2d0  2026-12-10 17:55 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48586307688
-model_check       not run yet
-simulate          not run yet
-regression        not run yet
+reference_check   success   5bd8b95e  2026-12-10 19:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
+html_check        success   5bd8b95e  2026-12-10 19:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
+style_check       failure   5bd8b95e  2026-12-10 19:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
+naming_guideline  success   5bd8b95e  2026-12-10 19:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
+model_check       success   5bd8b95e  2026-12-10 19:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
+simulate          success   5bd8b95e  2026-12-10 19:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
+regression        success   5bd8b95e  2026-12-10 19:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
 whitelists        not run yet
-om_check          failure   b859d2d0  2026-12-10 17:55 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48586307688
-om_simulate       failure   b859d2d0  2026-12-10 17:55 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48586307688
+om_check          failure   5bd8b95e  2026-12-10 19:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
+om_simulate       failure   5bd8b95e  2026-12-10 19:34 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48610061390
 
 Stages that did not run in the newest run show the results of the run given in the table.
