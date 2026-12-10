@@ -2,7 +2,7 @@ within AixLib.Systems.ModularEnergySystems.Modules.ModularHeatPump.BaseClasses;
 package HeatPump_Sources
   model Liquid
      extends AixLib.Fluid.Interfaces.PartialTwoPort(redeclare package Medium =
-                 AixLib.Media.Water);
+                 Medium_eva);
 
     parameter Modelica.Units.SI.Temperature TSourceNom=278.15 "Nominal temperature of TSource"
      annotation (Dialog(group="Nominal condition"));
@@ -14,26 +14,27 @@ package HeatPump_Sources
      parameter Modelica.Units.SI.Temperature TSource=TSourceNom "Temperature of heat source"
      annotation (Dialog(enable=TSourceInternal,tab="Advanced",group="General machine information"));
 
-    replaceable package MediumEvap = AixLib.Media.Water
-                                       constrainedby
-      Modelica.Media.Interfaces.PartialMedium "Medium heat source"
-        annotation (choices(
-          choice(redeclare package Medium = AixLib.Media.Water "Water"),
-          choice(redeclare package Medium =
-              AixLib.Media.Antifreeze.PropyleneGlycolWater (
-                property_T=293.15,
-                X_a=0.40)
-                "Propylene glycol water, 40% mass fraction")));
+
+    replaceable package Medium_eva = AixLib.Media.Water
+    constrainedby Modelica.Media.Interfaces.PartialMedium
+    "Medium heat source (evaporator)"
+    annotation (choices(
+      choice(redeclare package Medium_eva = AixLib.Media.Water "Water"),
+      choice(redeclare package Medium_eva =
+        AixLib.Media.Antifreeze.PropyleneGlycolWater(property_T=293.15, X_a=0.40)
+        "Propylene glycol water, 40% mass fraction")));
+
+
 
    parameter Modelica.Units.SI.TemperatureDifference DeltaTEvap=3 "Temperature difference heat source evaporator"
      annotation (Dialog(tab="Advanced",group="General machine information"));
 
 
     Fluid.Sources.Boundary_pT        bouEvap_b(redeclare package Medium =
-          MediumEvap, nPorts=1)
+          Medium_eva, nPorts=1)
       annotation (Placement(transformation(extent={{-38,-10},{-58,10}})));
     Fluid.Sources.MassFlowSource_T        bouEvap_a(
-      redeclare package Medium = MediumEvap,
+      redeclare package Medium = Medium_eva,
       use_m_flow_in=true,
       m_flow=1,
       use_T_in=true,
@@ -50,7 +51,7 @@ package HeatPump_Sources
       annotation (Placement(transformation(extent={{-86,18},{-54,42}})));
     Modelica.Blocks.Math.Division division1
       annotation (Placement(transformation(extent={{40,-60},{20,-40}})));
-    Modelica.Blocks.Sources.RealExpression mFlowEva(y=MediumEvap.cp_const*
+    Modelica.Blocks.Sources.RealExpression mFlowEva(y=Medium_eva.cp_const*
           DeltaTEvap) "massflow heat source"
       annotation (Placement(transformation(extent={{124,-68},{56,-44}})));
     AixLib.Controls.Interfaces.VapourCompressionMachineControlBus sigBus annotation (
@@ -211,20 +212,12 @@ package HeatPump_Sources
     AixLib.Controls.Interfaces.VapourCompressionMachineControlBus sigBus annotation (
         Placement(transformation(extent={{-18,84},{18,116}}), iconTransformation(
             extent={{-16,88},{18,118}})));
-    Modelica.Blocks.Sources.RealExpression zero1(y=1.0)
+    Modelica.Blocks.Sources.RealExpression zero1(y=2)
                                                      annotation (Placement(
           transformation(
           extent={{-12,-12},{12,12}},
           rotation=0,
-          origin={-76,-42})));
-    Modelica.Blocks.Sources.RealExpression zero(y=0.1)
-                                                     annotation (Placement(
-          transformation(
-          extent={{-12,-12},{12,12}},
-          rotation=0,
-          origin={-88,-62})));
-    Modelica.Blocks.Logical.Switch switch2
-      annotation (Placement(transformation(extent={{-46,-62},{-26,-42}})));
+          origin={-72,-54})));
     Modelica.Blocks.Math.Product product1
       annotation (Placement(transformation(extent={{-6,-38},{-26,-18}})));
   equation
@@ -256,24 +249,12 @@ package HeatPump_Sources
         index=-1,
         extent={{6,3},{6,3}},
         horizontalAlignment=TextAlignment.Left));
-    connect(zero1.y, switch2.u1) annotation (Line(points={{-62.8,-42},{-62,-44},
-            {-48,-44}}, color={0,0,127}));
-    connect(zero.y, switch2.u3) annotation (Line(points={{-74.8,-62},{-56,-62},
-            {-56,-60},{-48,-60}}, color={0,0,127}));
     connect(product1.u1, division1.y) annotation (Line(points={{-4,-22},{0,-22},
             {0,-28},{19,-28},{19,-50}}, color={0,0,127}));
     connect(product1.y, bouEvap_a.m_flow_in) annotation (Line(points={{-27,-28},
             {-27,-11.2},{13.2,-11.2}}, color={0,0,127}));
-    connect(sigBus.onOffMea, switch2.u2) annotation (Line(
-        points={{0.09,100.08},{-144,100.08},{-144,-52},{-48,-52}},
-        color={255,204,51},
-        thickness=0.5), Text(
-        string="%first",
-        index=-1,
-        extent={{-6,3},{-6,3}},
-        horizontalAlignment=TextAlignment.Right));
-    connect(switch2.y, product1.u2) annotation (Line(points={{-25,-52},{-6,-52},
-            {-6,-48},{12,-48},{12,-34},{-4,-34}}, color={0,0,127}));
+    connect(zero1.y, product1.u2) annotation (Line(points={{-58.8,-54},{-4,-54},
+            {-4,-34}}, color={0,0,127}));
     annotation (Icon(graphics={Rectangle(
             extent={{-88,92},{90,-88}},
             lineColor={28,108,200},

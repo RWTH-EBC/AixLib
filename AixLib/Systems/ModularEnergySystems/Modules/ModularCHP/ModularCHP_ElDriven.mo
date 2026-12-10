@@ -7,7 +7,6 @@ model ModularCHP_ElDriven
   parameter Modelica.Units.SI.Power P_el_nom = 100000 "nominal electric power";
   parameter Modelica.Units.SI.Power Q_flow_nom = 200000 "nominal thermal power";
 
-  parameter Boolean ElDriven=true;
 
   parameter Modelica.Units.SI.Temperature THotNom "Design supply temperature";
     parameter Modelica.Units.SI.Temperature TColdNom "Design supply temperature";
@@ -104,7 +103,6 @@ model ModularCHP_ElDriven
     m_flow_nominal=m_flow_nominalCC,
     T_start=354.15,
     NomPower=P_el_nom,
-    ElDriven=true,
     filename_PTHR=filename_PTHR,
     filename_etaEl=filename_etaEl,
     interneal_demand=interneal_demand)
@@ -237,13 +235,6 @@ equation
     annotation (Line(points={{-12,-88},{-4,-88}},  color={0,127,255}));
   connect(TColdHeatCircuit.port_b, hex.port_a2)
     annotation (Line(points={{-74,-100},{-4,-100}},color={0,127,255}));
-  connect(genericCHP.maxThermalPower, cHPControlBus.maxTermalPower) annotation (
-     Line(points={{8.8,11.8},{8.8,34},{18,34},{18,78},{0,78},{0,102}},   color={
-          0,0,127}), Text(
-      string="%second",
-      index=1,
-      extent={{-3,6},{-3,6}},
-      horizontalAlignment=TextAlignment.Right));
   connect(genericCHP.Pel, integrator1.u) annotation (Line(points={{13,9.4},{20,
           9.4},{20,30},{78,30}},
                             color={0,0,127}));
@@ -394,6 +385,13 @@ equation
       string="%first",
       index=-1,
       extent={{-6,3},{-6,3}},
+      horizontalAlignment=TextAlignment.Right));
+  connect(genericCHP.maxThermalPower, cHPControlBus.MaxThermalPower)
+    annotation (Line(points={{8.8,11.8},{8.8,102.1},{0.1,102.1}}, color={0,0,
+          127}), Text(
+      string="%second",
+      index=1,
+      extent={{-3,6},{-3,6}},
       horizontalAlignment=TextAlignment.Right));
   annotation (Icon(graphics={
         Rectangle(

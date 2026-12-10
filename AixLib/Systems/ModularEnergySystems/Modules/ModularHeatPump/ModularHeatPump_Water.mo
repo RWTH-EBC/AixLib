@@ -4,6 +4,18 @@ model ModularHeatPump_Water
    extends AixLib.Fluid.Interfaces.PartialTwoPortInterface(redeclare package
       Medium = AixLib.Media.Water, m_flow_nominal=QNom/MediumCon.cp_const/DeltaTCon);
 
+
+
+  replaceable package Medium_eva = AixLib.Media.Water
+  constrainedby Modelica.Media.Interfaces.PartialMedium
+  "Medium heat source (evaporator)"
+  annotation (choices(
+    choice(redeclare package Medium_eva = AixLib.Media.Water "Water"),
+    choice(redeclare package Medium_eva =
+      AixLib.Media.Antifreeze.PropyleneGlycolWater(property_T=293.15, X_a=0.40)
+      "Propylene glycol water, 40% mass fraction")));
+
+
   parameter Modelica.Units.SI.Temperature THotDes=313.15 "Design temperature of THot"
    annotation (Evaluate=false,Dialog(group="Design condition"));
   parameter Modelica.Units.SI.Temperature TSourceDes=278.15 "Design temperature of heat source"
@@ -36,8 +48,7 @@ package MediumCon = AixLib.Media.Water "Medium heat sink";
  AixLib.Fluid.HeatPumps.HeatPump heatPump(
     redeclare package Medium_con =
         AixLib.Media.Water,
-    redeclare package Medium_eva =
-        AixLib.Media.Water,
+    redeclare package Medium_eva = Medium_eva,
     refIneFre_constant=0.02,
     nthOrder=3,
     final useBusConnectorOnly=true,
@@ -60,7 +71,7 @@ package MediumCon = AixLib.Media.Water "Medium heat sink";
     tauSenT=1,
     transferHeat=false,
     allowFlowReversalEva=false,
-    allowFlowReversalCon=false,
+    allowFlowReversalCon=true,
     initType=Modelica.Blocks.Types.Init.SteadyState,
     massDynamics=Modelica.Fluid.Types.Dynamics.FixedInitial,
     energyDynamics=Modelica.Fluid.Types.Dynamics.FixedInitial,
@@ -108,6 +119,7 @@ package MediumCon = AixLib.Media.Water "Medium heat sink";
   Modelica.Blocks.Sources.BooleanExpression mode(y=true)
     annotation (Placement(transformation(extent={{84,88},{48,114}})));
   BaseClasses.HeatPump_Sources.Liquid heatSource(
+    redeclare package Medium_eva = Medium_eva,
     TSourceNom=TSourceDes,
     TSourceInternal=TSourceInternal,
     TSource=TSource)
@@ -131,6 +143,7 @@ package MediumCon = AixLib.Media.Water "Medium heat sink";
 protected
  parameter Modelica.Units.SI.TemperatureDifference DeltaTEvap=7 "Temperature difference heat source evaporator"
    annotation (Dialog(tab="Advanced",group="General machine information"));
+
 
 equation
 

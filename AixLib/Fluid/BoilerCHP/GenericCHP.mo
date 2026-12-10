@@ -10,7 +10,6 @@ model GenericCHP
 
 
   parameter Modelica.Units.SI.Power NomPower=100000;
-  parameter Boolean ElDriven=true;
   constant Real Brennwert=46753;
 
 
@@ -41,25 +40,10 @@ model GenericCHP
     annotation (Placement(transformation(extent={{100,30},{120,50}})));
   Modelica.Blocks.Interfaces.RealInput PLR
     annotation (Placement(transformation(extent={{-140,60},{-100,100}})));
-  Modelica.Blocks.Sources.BooleanExpression booleanExpression(y=ElDriven)
-    annotation (Placement(transformation(extent={{-208,18},{-140,40}})));
-  Modelica.Blocks.Sources.RealExpression nomPower(y=NomPower) "Nominal Power"
+  Modelica.Blocks.Sources.RealExpression nomElecPower(y=NomPower)
+    "Nominal Power"
     annotation (Placement(transformation(extent={{-156,48},{-116,70}})));
-  SDF.NDTable electricNomPower(
-    nin=1,
-    readFromFile=true,
-    filename=ModelicaServices.ExternalReferences.loadResource("modelica://AixLib/Resources/Data/Fluid/BoilerCHP/NotManufacturer/CHP/PowerEL_heat.sdf"),
-    dataset="/Power_el",
-    dataUnit="W",
-    scaleUnits={"W"},
-    extrapMethod=SDF.Types.ExtrapolationMethod.Hold)
-                          "Electric nominal power"
-    annotation (Placement(transformation(extent={{-94,10},{-74,30}})));
 
-  Modelica.Blocks.Logical.Switch switch2
-    annotation (Placement(transformation(extent={{-11,-11},{11,11}},
-        rotation=0,
-        origin={-33,45})));
   BaseClasses.Controllers.CHPNomBehaviour cHPNomBehaviour(filename_PTHR=
         filename_PTHR)
     annotation (Placement(transformation(extent={{-4,86},{16,106}})));
@@ -122,20 +106,6 @@ THotEngine=vol.T;
           {94,94},{110,94}},                 color={0,0,127}));
   connect(PLR, designOnOffCHP.PLR) annotation (Line(points={{-120,80},{-63,80},{
           -63,80.4},{-6,80.4}},  color={0,0,127}));
-  connect(nomPower.y,electricNomPower. u[1]) annotation (Line(points={{-114,59},
-          {-114,20},{-96,20}},                              color={0,0,127}));
-  connect(nomPower.y,switch2. u1) annotation (Line(points={{-114,59},{-114,53.8},
-          {-46.2,53.8}},             color={0,0,127}));
-  connect(booleanExpression.y,switch2. u2) annotation (Line(points={{-136.6,29},
-          {-136.6,44},{-54,44},{-54,45},{-46.2,45}},
-                                      color={255,0,255}));
-  connect(electricNomPower.y,switch2. u3) annotation (Line(points={{-73,20},{-54,
-          20},{-54,36.2},{-46.2,36.2}},                       color={0,0,127}));
-  connect(switch2.y, designOnOffCHP.Power)
-    annotation (Line(points={{-20.9,45},{-16,45},{-16,70},{-6,70}},
-                                                             color={0,0,127}));
-  connect(switch2.y, cHPNomBehaviour.Power) annotation (Line(points={{-20.9,45},
-          {-16,45},{-16,96},{-6,96}}, color={0,0,127}));
   connect(cHPNomBehaviour.MinThermalPower,minThermalPower)  annotation (Line(
         points={{17,97.6},{36,97.6},{36,118}},                           color={
           0,0,127}));
@@ -165,6 +135,10 @@ THotEngine=vol.T;
       index=1,
       extent={{-6,3},{-6,3}},
       horizontalAlignment=TextAlignment.Right));
+  connect(nomElecPower.y, designOnOffCHP.Power) annotation (Line(points={{-114,59},
+          {-30,59},{-30,70},{-6,70}}, color={0,0,127}));
+  connect(nomElecPower.y, cHPNomBehaviour.Power) annotation (Line(points={{-114,
+          59},{-106,59},{-106,60},{-90,60},{-90,96},{-6,96}}, color={0,0,127}));
   annotation (Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
         coordinateSystem(preserveAspectRatio=false)));
 end GenericCHP;
