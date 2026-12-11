@@ -1,16 +1,17 @@
-Results of the CI stages, newest run: 38844f11 (2026-12-11 12:08 UTC)
-https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
+Results of the CI stages, newest run: 350100f2 (2026-12-11 17:27 UTC)
+https://github.com/RWTH-EBC/AixLib/actions/runs/48808566439
 
 Stage             Result    Commit    Date                  Run
-reference_check   success   38844f11  2026-12-11 12:08 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
+reference_check   failure   350100f2  2026-12-11 17:27 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48808566439
 html_check        success   38844f11  2026-12-11 12:08 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
 style_check       failure   38844f11  2026-12-11 12:08 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
-naming_guideline  success   38844f11  2026-12-11 12:08 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
+naming_guideline  success   350100f2  2026-12-11 17:27 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48808566439
+conversion_check  failure   350100f2  2026-12-11 17:27 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48808566439
 model_check       success   38844f11  2026-12-11 12:08 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
 simulate          success   38844f11  2026-12-11 12:08 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
 regression        success   38844f11  2026-12-11 12:08 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
 whitelists        not run yet
-om_check          failure   38844f11  2026-12-11 12:08 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
-om_simulate       failure   38844f11  2026-12-11 12:08 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48764032668
+om_check          failure   350100f2  2026-12-11 17:27 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48808566439
+om_simulate       failure   350100f2  2026-12-11 17:27 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48808566439
 
 Stages that did not run in the newest run show the results of the run given in the table.

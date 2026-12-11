@@ -1,0 +1,39 @@
+{
+  "old_version": "3.0.1",
+  "new_version": "3.1.0",
+  "script": "ConvertAixLib_from_3.0.1_to_3.1.0.mos",
+  "script_exists": false,
+  "package_entry_missing": true,
+  "changes": [
+    {
+      "class": "AixLib.Utilities.Sources.HeaterCooler.PartialHeaterCooler",
+      "kind": "removed_class",
+      "detail": "",
+      "covered": false
+    },
+    {
+      "class": "AixLib.Utilities.Sources.HeaterCooler.PartialHeaterCoolerPI",
+      "kind": "removed_class",
+      "detail": "",
+      "covered": false
+    },
+    {
+      "class": "AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU",
+      "kind": "removed_parameter",
+      "detail": "TSteam",
+      "covered": false
+    },
+    {
+      "class": "AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped",
+      "kind": "removed_parameter",
+      "detail": "HRS",
+      "covered": false
+    },
+    {
+      "class": "AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped",
+      "kind": "removed_parameter",
+      "detail": "sampleRateAHU",
+      "covered": false
+    }
+  ]
+}
