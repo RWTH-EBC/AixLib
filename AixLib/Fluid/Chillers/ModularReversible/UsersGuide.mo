@@ -8,7 +8,7 @@ package UsersGuide
 This package contains the chiller models as part of the implementation of the
 modular reversible approach. For information of both chiller and heat pump
 models, see
-<a href=\"Modelica://AixLib.Fluid.HeatPumps.ModularReversible.UsersGuide\">
+<a href=\"modelica://AixLib.Fluid.HeatPumps.ModularReversible.UsersGuide\">
 AixLib.Fluid.HeatPumps.ModularReversible.UsersGuide</a>.
 </html>"));
 end UsersGuide;
