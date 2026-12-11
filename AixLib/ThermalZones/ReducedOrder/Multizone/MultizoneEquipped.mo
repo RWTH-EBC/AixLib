@@ -42,20 +42,20 @@ model MultizoneEquipped
     "Status of dynamic set Temperature control in AHU control depending on temperature in AHU after HRS" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control"));
 
   parameter Real gain_V_flow_Heat_Max=2
-    "max volume flow gain for further heating power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
+    "Maximum volume flow gain for further heating power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
   parameter Real gain_V_flow_Cool_Max = 2
-    "max volume flow gain for further cooling power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
+    "Maximum volume flow gain for further cooling power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
   parameter Modelica.Units.SI.Time Ti_PI_Heat_V_flow = 300 "Time constant of heating PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
   parameter Modelica.Units.SI.Time Ti_PI_Cool_V_flow = 300 "Time constant of cooling PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
 
   parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Offset_Heat = 1
-    "base air supply temperature increase when in heating mode" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
+    "Base air supply temperature increase when in heating mode" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
   parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Offset_Cool = 1
-    "base air supply temperature decrease when in cooling mode" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
+    "Base air supply temperature decrease when in cooling mode" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
   parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Heat_Max = 5
-    "max temperature difference of T_SUP for further heating power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
+    "Maximum temperature difference of T_SUP for further heating power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
   parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Cool_Max = 5
-    "max temperature difference of T_SUP for further cooling power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
+    "Maximum temperature difference of T_SUP for further cooling power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
   parameter Modelica.Units.SI.Time Ti_PI_Heat_T_SUP = 3600 "Time constant of heating PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
   parameter Modelica.Units.SI.Time Ti_PI_Cool_T_SUP = 3600 "Time constant of cooling PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
 
@@ -162,7 +162,7 @@ model MultizoneEquipped
     if ASurTot > 0 or VAir > 0
     annotation (Placement(transformation(extent={{-50,0},{10,40}})));
 
-  BaseClasses.Dynamic_AHU_Control dynamic_AHU_Control(
+  BaseClasses.DynamicAHUControl dynamic_AHU_Control(
     numZones=numZones,
     zoneParam=zoneParam,
     dynamicSetTempControlAHU=dynamicSetTempControlAHU,
@@ -466,7 +466,7 @@ equation
 </ul>
 </html>", info="<html>
 <p>This is a ready-to-use multizone model with a variable number of thermal zones. It adds heater/cooler devices and a dynamic air handling unit to <a href=\"AixLib.ThermalZones.ReducedOrder.Multizone.Multizone\">AixLib.ThermalZones.ReducedOrder.Multizone.Multizone</a>. It defines connectors and a replaceable vector of <a href=\"AixLib.ThermalZones.ReducedOrder.ThermalZone\">AixLib.ThermalZones.ReducedOrder.ThermalZone</a> models. Most connectors are conditional to allow conditional modifications according to parameters or to pass-through conditional removements in <a href=\"AixLib.ThermalZones.ReducedOrder.ThermalZone\">AixLib.ThermalZones.ReducedOrder.ThermalZone</a> and subsequently in <a href=\"AixLib.ThermalZones.ReducedOrder.RC.FourElements\">AixLib.ThermalZones.ReducedOrder.RC.FourElements</a>. </p>
-<p>The volume flow per zone and overall air supply temperature of the air handling unit may be dynamically controlled via <a href=\"AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.Dynamic_AHU_Control\">AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.Dynamic_AHU_Control</a> to control air heating and cooling of thermal zones. </p>
+<p>The volume flow per zone and overall air supply temperature of the air handling unit may be dynamically controlled via <a href=\"AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.DynamicAHUControl\">AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.DynamicAHUControl</a> to control air heating and cooling of thermal zones. </p>
 <p>Moisture and CO2 balances are conditional submodels which can be activated by setting use_moisture_balance or use_C_flow true. </p>
 <h4>Typical use and important parameters </h4>
 <p>The model needs parameters describing general properties of the building (indoor air volume, net floor area, overall surface area) and a vector with length of number of zones containing <a href=\"AixLib.DataBase.ThermalZones.ZoneBaseRecord\">AixLib.DataBase.ThermalZones.ZoneBaseRecord</a> records to define zone properties and heater/cooler properties. An additional tab allows configuring the air handling unit. The air handling unit facilitates heating, cooling, humidification, dehumidification and heat recovery modes. The user can redeclare the thermal zone model choosing from <a href=\"AixLib.ThermalZones.ReducedOrder.ThermalZone\">AixLib.ThermalZones.ReducedOrder.ThermalZone</a>. Further parameters for medium, initialization and dynamics originate from <a href=\"AixLib.Fluid.Interfaces.LumpedVolumeDeclarations\">AixLib.Fluid.Interfaces.LumpedVolumeDeclarations</a>. A typical use case is a simulation of a multizone building for district simulations. The multizone model calculates heat load and indoor air profiles. </p>

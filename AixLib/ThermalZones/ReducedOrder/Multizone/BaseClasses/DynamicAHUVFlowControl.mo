@@ -1,8 +1,8 @@
 within AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses;
-model Dynamic_AHU_V_flow_Control "Dynamic control of air volume flow in AHU to control zone temperature"
+model DynamicAHUVFlowControl "Dynamic control of air volume flow in AHU to control zone temperature"
   extends Modelica.Blocks.Icons.Block;
 
-  parameter Integer numZones = 1 "Numer of zones";
+  parameter Integer numZones = 1 "Number of zones";
   parameter AixLib.DataBase.ThermalZones.ZoneBaseRecord zoneParam[numZones]
     "Records of zones";
 
@@ -15,17 +15,17 @@ model Dynamic_AHU_V_flow_Control "Dynamic control of air volume flow in AHU to c
   "Time constant of cooling PI controller" annotation (Dialog(enable=dynamicVolumeFlowControlAHU));
 
   parameter Real gain_V_flow_Heat_Max(min=Modelica.Constants.eps) = 2
-    "max volume flow gain for further heating power" annotation (Dialog(enable=dynamicVolumeFlowControlAHU));
+    "Maximum volume flow gain for further heating power" annotation (Dialog(enable=dynamicVolumeFlowControlAHU));
   parameter Real gain_V_flow_Cool_Max(min=Modelica.Constants.eps) = 2
-    "max volume flow gain for further cooling power" annotation (Dialog(enable=dynamicVolumeFlowControlAHU));
+    "Maximum volume flow gain for further cooling power" annotation (Dialog(enable=dynamicVolumeFlowControlAHU));
 
   parameter Modelica.Units.SI.Temperature T_Treshold_Heating_AHU(min=273.15)=290.15
     "Temperature after HRS in AHU over which there should be no ahu heating
-        for temperature reasons (humidifciation/dehumidifaction still possible)"
+        for temperature reasons (humidification/dehumidification still possible)"
                                                                                  annotation (Dialog(enable=dynamicVolumeFlowControlAHU));
   parameter Modelica.Units.SI.Temperature T_Treshold_Cooling_AHU(min=273.15)=294.15
         "Temperature after HRS in AHU under which there should be no ahu cooling
-        for temperature reasons (humidifciation/dehumidifaction still possible)"
+        for temperature reasons (humidification/dehumidification still possible)"
                                                                                  annotation (Dialog(enable=dynamicVolumeFlowControlAHU));
 
   Boolean OnOff[numZones];
@@ -273,4 +273,4 @@ equation
   </li>
 </ul>
 </html>"));
-end Dynamic_AHU_V_flow_Control;
+end DynamicAHUVFlowControl;

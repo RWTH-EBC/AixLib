@@ -1,9 +1,9 @@
 within AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses;
-model Dynamic_AHU_Control
+model DynamicAHUControl
   "Dynamic controller for volume flow and supply temperature of modular AHU to regulate zone temperature"
   extends Modelica.Blocks.Icons.Block;
 
-  parameter Integer numZones = 1 "Numer of zones";
+  parameter Integer numZones = 1 "Number of zones";
   parameter AixLib.DataBase.ThermalZones.ZoneBaseRecord zoneParam[numZones]
     "Records of zones";
 
@@ -12,9 +12,9 @@ model Dynamic_AHU_Control
     "Status of dynamic AHU control depending on room temperature" annotation(Dialog(group="Volume Flow Controller"));
 
   parameter Real gain_V_flow_Heat_Max = 2
-    "max volume flow gain for further heating power" annotation(Dialog(group="Volume Flow Controller", enable=dynamicVolumeFlowControlAHU));
+    "Maximum volume flow gain for further heating power" annotation(Dialog(group="Volume Flow Controller", enable=dynamicVolumeFlowControlAHU));
   parameter Real gain_V_flow_Cool_Max = 2
-    "max volume flow gain for further cooling power" annotation(Dialog(group="Volume Flow Controller", enable=dynamicVolumeFlowControlAHU));
+    "Maximum volume flow gain for further cooling power" annotation(Dialog(group="Volume Flow Controller", enable=dynamicVolumeFlowControlAHU));
 
   parameter Modelica.Units.SI.Time Ti_PI_Heat_V_flow = 300
     "Time constant of heating PI controller" annotation(Dialog(group="Volume Flow Controller", enable=dynamicVolumeFlowControlAHU));
@@ -26,13 +26,13 @@ model Dynamic_AHU_Control
     "Status of dynamic set Temperature control in AHU control depending on temperature in AHU after HRS" annotation(Dialog(group="Supply Temperature Controller"));
 
   parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Offset_Heat = 1
-    "base air supply temperature increase when in heating mode" annotation(Dialog(group="Supply Temperature Controller", enable=dynamicSetTempControlAHU));
+    "Base air supply temperature increase when in heating mode" annotation(Dialog(group="Supply Temperature Controller", enable=dynamicSetTempControlAHU));
   parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Offset_Cool = 1
-    "base air supply temperature decrease when in cooling mode" annotation(Dialog(group="Supply Temperature Controller", enable=dynamicSetTempControlAHU));
+    "Base air supply temperature decrease when in cooling mode" annotation(Dialog(group="Supply Temperature Controller", enable=dynamicSetTempControlAHU));
   parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Heat_Max = 5
-    "max temperature difference of T_SUP for further heating power" annotation(Dialog(group="Supply Temperature Controller", enable=dynamicSetTempControlAHU));
+    "Maximum temperature difference of T_SUP for further heating power" annotation(Dialog(group="Supply Temperature Controller", enable=dynamicSetTempControlAHU));
   parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Cool_Max = 5
-    "max temperature difference of T_SUP for further cooling power" annotation(Dialog(group="Supply Temperature Controller", enable=dynamicSetTempControlAHU));
+    "Maximum temperature difference of T_SUP for further cooling power" annotation(Dialog(group="Supply Temperature Controller", enable=dynamicSetTempControlAHU));
 
   parameter Modelica.Units.SI.Time Ti_PI_Heat_T_SUP = 3600
   "Time constant of heating PI controller" annotation(Dialog(group="Supply Temperature Controller", enable=dynamicSetTempControlAHU));
@@ -42,11 +42,11 @@ model Dynamic_AHU_Control
   // Temperature Tresholds
   parameter Modelica.Units.SI.Temperature T_Treshold_Heating_AHU=290.15
     "Temperature after HRS in AHU over which there should be no ahu heating
-        for temperature reasons (humidifciation/dehumidifaction still possible)"
+        for temperature reasons (humidification/dehumidification still possible)"
                                                                                  annotation (Dialog(enable=dynamicSetTempControlAHU or dynamicVolumeFlowControlAHU));
   parameter Modelica.Units.SI.Temperature T_Treshold_Cooling_AHU=294.15
         "Temperature after HRS in AHU under which there should be no ahu cooling
-        for temperature reasons (humidifciation/dehumidifaction still possible)"
+        for temperature reasons (humidification/dehumidification still possible)"
                                                                                  annotation (Dialog(enable=dynamicSetTempControlAHU or dynamicVolumeFlowControlAHU));
 
   Modelica.Blocks.Interfaces.RealOutput Tset_AHU_Set(
@@ -89,7 +89,7 @@ model Dynamic_AHU_Control
         extent={{20,-20},{-20,20}},
         rotation=270,
         origin={40,-120})));
-  Dynamic_AHU_T_SUP_Control dynamic_T_SUP_Control_Cooling(
+  DynamicAHUTSupControl dynamic_T_SUP_Control_Cooling(
     numZones=numZones,
     zoneParam=zoneParam,
     dynamicSetTempControlAHU=dynamicSetTempControlAHU,
@@ -102,7 +102,7 @@ model Dynamic_AHU_Control
     T_Treshold_Heating_AHU=T_Treshold_Heating_AHU,
     T_Treshold_Cooling_AHU=T_Treshold_Cooling_AHU)
     annotation (Placement(transformation(extent={{-20,20},{22,62}})));
-  Dynamic_AHU_V_flow_Control dynamic_V_flow_SUP_Control(
+  DynamicAHUVFlowControl dynamic_V_flow_SUP_Control(
     numZones=numZones,
     zoneParam=zoneParam,
     dynamicVolumeFlowControlAHU=dynamicVolumeFlowControlAHU,
@@ -169,4 +169,4 @@ equation
   </li>
 </ul>
 </html>"));
-end Dynamic_AHU_Control;
+end DynamicAHUControl;

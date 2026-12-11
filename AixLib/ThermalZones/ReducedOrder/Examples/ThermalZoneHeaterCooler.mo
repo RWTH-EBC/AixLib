@@ -4,7 +4,7 @@ model ThermalZoneHeaterCooler
   extends Modelica.Icons.Example;
 
   AixLib.ThermalZones.ReducedOrder.ThermalZone.ThermalZone thermalZone(
-    redeclare AixLib.DataBase.ThermalZones.OfficePassiveHouse.OPH_1_OfficeHeaterCoolerWithThresholds zoneParam,
+    redeclare AixLib.DataBase.ThermalZones.OfficePassiveHouse.OPH1OfficeHeaterCoolerWithThresholds zoneParam,
     energyDynamics=Modelica.Fluid.Types.Dynamics.FixedInitial,
     redeclare package Medium = Modelica.Media.Air.SimpleAir,
     T_start=293.15,
