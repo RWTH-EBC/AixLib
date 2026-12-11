@@ -1,5 +1,5 @@
 within AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.BaseClasses;
-partial model PartialModularAHU "Partial model for modular ahu"
+partial model PartialModularAHU "Partial model for modular AHU"
 
   parameter Boolean humidifying = false
     "set to true if humidifying is implemented";
@@ -257,12 +257,17 @@ partial model PartialModularAHU "Partial model for modular ahu"
         Line(points={{64,-40},{72,-44},{64,-48}}, color={0,0,0})}), Diagram(
         coordinateSystem(preserveAspectRatio=false)),
     Documentation(info="<html>
-    <p>Partial model of modular air handling unit (AHU).
+    <p>Partial model of a modular air handling unit (AHU). It defines the parameters,
+    the connectors and the replaceable humidifier model that are shared by
+    <a href=\"AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU\">AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU</a>
+    and <a href=\"AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.NoModularAHU\">AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.NoModularAHU</a>.
+    This allows to replace the AHU model in
+    <a href=\"AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped\">AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped</a>.
     </p>
   </html>", revisions="<html>
   <ul>
     <li>January, 2026 by Jonatan Höpp:<br/>
-    First implementation
+    First implementation.
     </li>
   </ul>
 </html>"));

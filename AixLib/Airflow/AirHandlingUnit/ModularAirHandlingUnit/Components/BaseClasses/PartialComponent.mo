@@ -112,6 +112,10 @@ equation
     Removed internal PID. Output temperature is now directly set to set
     temperature.
   </li>
+  <li>January, 2026 by Jonatan Höpp:<br/>
+    Added parameter <code>T_start</code> as start value of the temperature
+    connectors.
+  </li>
 </ul>
 </html>"));
 end PartialComponent;

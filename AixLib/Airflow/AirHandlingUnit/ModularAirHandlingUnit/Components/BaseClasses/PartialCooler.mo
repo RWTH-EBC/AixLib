@@ -117,6 +117,10 @@ equation
     Removed internal PID. Output temperature and humidity are now
     directly set to set temperature.
   </li>
+  <li>January, 2026 by Jonatan Höpp:<br/>
+    Added unit and start value <code>T_start</code> to the set temperature
+    input.
+  </li>
 </ul>
 </html>"));
 end PartialCooler;

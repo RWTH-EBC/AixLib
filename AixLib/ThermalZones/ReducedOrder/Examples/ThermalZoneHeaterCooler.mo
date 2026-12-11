@@ -160,19 +160,33 @@ equation
   "modelica://AixLib/Resources/Scripts/Dymola/ThermalZones/ReducedOrder/Examples/ThermalZoneHeaterCooler.mos"
         "Simulate and plot"),
     Documentation(revisions="<html><ul>
-  <li>September 29, 2016, by Moritz Lauster:<br/>
-    Implemented.
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Implemented based on
+    <a href=\"modelica://AixLib.ThermalZones.ReducedOrder.Examples.ThermalZone\">
+    AixLib.ThermalZones.ReducedOrder.Examples.ThermalZone</a>.
   </li>
 </ul>
 </html>", info="<html>
 <p>
-  This example illustrates the use of <a href=
-  \"AixLib.ThermalZones.ReducedOrder.ThermalZone.ThermalZone\">AixLib.ThermalZones.ReducedOrder.ThermalZone.ThermalZone</a>.
-  Parameter set for thermal zone is for an office zone of an office
-  building build as passive house using an ideal heater and cooler. All boundary conditions are generic
-  to show how to apply different kinds of boundary conditions. The
-  results should show a typical profile for indoor air temperatures,
-  but are not related to a specific building or measurement data.
+  This example illustrates the use of the ideal heater and cooler in
+  <a href=
+  \"modelica://AixLib.ThermalZones.ReducedOrder.ThermalZone.ThermalZone\">AixLib.ThermalZones.ReducedOrder.ThermalZone.ThermalZone</a>.
+  The parameter set of the thermal zone is
+  <a href=
+  \"modelica://AixLib.DataBase.ThermalZones.OfficePassiveHouse.OPH1OfficeHeaterCoolerWithThresholds\">
+  AixLib.DataBase.ThermalZones.OfficePassiveHouse.OPH1OfficeHeaterCoolerWithThresholds</a>,
+  an office zone of an office building built as passive house. The
+  ideal heater and cooler are activated depending on the outdoor air
+  temperature thresholds, the heat flow is damped by a first order
+  element and the heating power is split into a radiative and a
+  convective part. Constant set points of 20 &deg;C for heating and
+  24 &deg;C for cooling are used.
+</p>
+<p>
+  All boundary conditions are generic to show how to apply different
+  kinds of boundary conditions. The results should show a typical
+  profile for indoor air temperatures, but are not related to a
+  specific building or measurement data.
 </p>
 </html>"));
 end ThermalZoneHeaterCooler;

@@ -84,5 +84,11 @@ equation
     Documentation(info="<html>
 <p> This example showcases the functionality of the modular air handling unit model.
 </p>
+</html>", revisions="<html>
+<ul>
+  <li>January, 2026 by Jonatan Höpp:<br/>
+    Changed humidifier from steam humidifier to spray humidifier.
+  </li>
+</ul>
 </html>"));
 end ExampleAHU;

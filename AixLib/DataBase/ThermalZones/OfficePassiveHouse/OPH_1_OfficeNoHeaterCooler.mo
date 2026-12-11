@@ -91,6 +91,10 @@ record OPH_1_OfficeNoHeaterCooler "Office zone of office building without ideal 
     TThresholdCooler=273.15 + 22);
 
   annotation (Documentation(revisions="<html><ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Removed the redundant modification
+    <code>withIdealThresholds=false</code>, which is the default value.
+  </li>
   <li>May 5, 2023, by Philip Groesdonk:<br/>
     Additional soil temperature and neighboured zone border parameters.
   </li>

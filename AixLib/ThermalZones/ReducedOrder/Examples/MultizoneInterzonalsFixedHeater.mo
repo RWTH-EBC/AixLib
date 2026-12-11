@@ -1,12 +1,9 @@
 within AixLib.ThermalZones.ReducedOrder.Examples;
 model MultizoneInterzonalsFixedHeater
   "A single-family building with interzonal heat transfer, heated with the same power as in a real-world case. This is the example generated as var D by the TEASER example 11"
-  import AixLib;
-  extends Modelica.Icons.Example;
-  replaceable package Medium = AixLib.Media.Air;
 
   AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped multizone(
-    buildingID=1,
+    buildingID=0,
     energyDynamics=Modelica.Fluid.Types.Dynamics.FixedInitial,
     T_start=277.15,
     VAir=650.4175459028824,
@@ -46,7 +43,7 @@ model MultizoneInterzonalsFixedHeater
         AixLib.ThermalZones.ReducedOrder.SolarGain.CorrectionGDoublePane,
     redeclare model AHUMod =
         AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.NoModularAHU)
-                                                                   "Multizone"
+    "Multizone"
     annotation (Placement(transformation(extent={{32,-8},{52,12}})));
 
   AixLib.BoundaryConditions.WeatherData.ReaderTMY3 weaDat(
@@ -60,7 +57,7 @@ model MultizoneInterzonalsFixedHeater
     tableOnFile=true,
     extrapolation=Modelica.Blocks.Types.Extrapolation.Periodic,
     tableName="Internals",
-    fileName=Modelica.Utilities.Files.loadResource("modelica://AixLib/Resources/LowOrder_ExampleData/Internals_Input_6Zone_SIA.txt"),
+    fileName=Modelica.Utilities.Files.loadResource("modelica://AixLib/Resources/LowOrder_ExampleData/InternalGains_MorschenichSfhFixedHeater.txt"),
     columns=2:10)
     "Profiles for internal gains"
     annotation (Placement(transformation(extent={{72,-42},{56,-26}})));
@@ -78,7 +75,7 @@ model MultizoneInterzonalsFixedHeater
     tableOnFile=true,
     tableName="Tset",
     extrapolation=Modelica.Blocks.Types.Extrapolation.Periodic,
-    fileName=Modelica.Utilities.Files.loadResource("modelica://AixLib/Resources/LowOrder_ExampleData/TsetHeat_5Zone.txt"),
+    fileName=Modelica.Utilities.Files.loadResource("modelica://AixLib/Resources/LowOrder_ExampleData/TsetHeat_MorschenichSfhFixedHeater.txt"),
     columns=2:4)
     "Set points for heater"
     annotation (Placement(transformation(extent={{72,-66},{56,-50}})));
@@ -87,7 +84,7 @@ model MultizoneInterzonalsFixedHeater
     tableOnFile=true,
     tableName="Tset",
     extrapolation=Modelica.Blocks.Types.Extrapolation.Periodic,
-    fileName=Modelica.Utilities.Files.loadResource("modelica://AixLib/Resources/LowOrder_ExampleData/TsetCool_5Zone.txt"),
+    fileName=Modelica.Utilities.Files.loadResource("modelica://AixLib/Resources/LowOrder_ExampleData/TsetCool_MorschenichSfhFixedHeater.txt"),
     columns=2:4)
     "Set points for cooler"
     annotation (Placement(transformation(extent={{72,-90},{56,-74}})));
@@ -127,6 +124,9 @@ equation
   connect(tableAHU.y, multizone.AHU)
     annotation (Line(points={{-47.2,2},{14,2},{33,2}}, color={0,0,127}));
 
+  connect(tableTSet.y, multizone.TSetHeat) annotation (Line(points={{55.2,-58},
+          {36.8,-58},{36.8,-9}}, color={0,0,127}));
+
   connect(tableTSetCool.y, multizone.TSetCool) annotation (Line(points={{55.2,-82},
           {34.6,-82},{34.6,-9}}, color={0,0,127}));
 
@@ -142,12 +142,10 @@ equation
   connect(tableIntGainsConv.y, heatFlowConv.Q_flow)
     annotation (Line(points={{-47.2,-64},{-24,-64}}, color={0,0,127}));
 
-  connect(tableTSet.y, multizone.TSetHeat) annotation (Line(points={{55.2,-58},{
-          36.8,-58},{36.8,-9}}, color={0,0,127}));
   annotation (experiment(
       StartTime=2797200,
       StopTime=5155200,
-   Tolerance=1e-6,
+	  Tolerance=1e-6,
       Interval=3600),
       __Dymola_Commands(file="Resources/Scripts/Dymola/ThermalZones/ReducedOrder/Examples/MultizoneInterzonalsFixedHeater.mos"
         "Simulate and plot"),
@@ -163,6 +161,10 @@ equation
                 fillPattern = FillPattern.Solid,
                 points={{-36,60},{64,0},{-36,-60},{-36,60}})}),
     Documentation(revisions="<html><ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Adapted to the modular AHU (<code>NoModularAHU</code>) and the
+    renamed AHU parameters.
+  </li>
   <li>December 8, 2024, by Philip Groesdonk:<br/>
     Implemented.
   </li>

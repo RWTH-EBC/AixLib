@@ -177,19 +177,19 @@ record ZoneBaseRecord "Base record definition for zone records"
   parameter Real winterReduction[3]
     "Reduction factor of userACH for cold weather" annotation(Dialog(tab="Air exchange", group="Natural air exchange", enable=useConstantACHrate==false));
   parameter Boolean withAHU
-    "Zone is connected to central air handling unit" annotation(Dialog(tab="Air exchange", group="Mechanical air exchange", enable=useConstantACHrate==false));
+    "Zone is connected to central air handling unit" annotation(Dialog(tab="Air exchange", group="Mechanical air exchange"));
   parameter Real minAHU(unit="m3/(h.m2)")
-    "Minimum specific air flow supplied by the AHU" annotation(Dialog(tab="Air exchange", group="Mechanical air exchange", enable=useConstantACHrate==false));
+    "Minimum specific air flow supplied by the AHU" annotation(Dialog(tab="Air exchange", group="Mechanical air exchange", enable=withAHU));
   parameter Real maxAHU(unit="m3/(h.m2)")
-    "Maximum specific air flow supplied by the AHU" annotation(Dialog(tab="Air exchange", group="Mechanical air exchange", enable=useConstantACHrate==false));
+    "Maximum specific air flow supplied by the AHU" annotation(Dialog(tab="Air exchange", group="Mechanical air exchange", enable=withAHU));
 
   // Heating and Cooling
   parameter Boolean withIdealThresholds=false
     "Sets if the threshold temperatures for ideal heater and cooler should be used" annotation(Dialog(tab="Energy Supply"));
   parameter Boolean use_fraRad=false
-    "Sets if the heat transfer is separated into radiative and convective heat transfer" annotation(Dialog(tab="Energy Supply"));
+    "Sets if the heat transfer of heater and cooler is separated into radiative and convective heat transfer (using FraRadHea and FraRadCoo)" annotation(Dialog(tab="Energy Supply"));
   parameter Boolean use_damTra=false
-    "Sets if inert behaviour of thermal heat transfer is considered" annotation(Dialog(tab="Energy Supply"));
+    "Sets if inert behaviour of heat transfer of heater and cooler is considered (using PT1 with gainTraHea, tauTraHea, gainTraCoo and tauTraCoo)" annotation(Dialog(tab="Energy Supply"));
 
   // Heating
   parameter Boolean HeaterOn=true "Use heater component" annotation(Dialog(tab="Energy Supply", group="Heating"));
@@ -216,9 +216,7 @@ record ZoneBaseRecord "Base record definition for zone records"
   // Initialization
   parameter Modelica.Units.SI.Temperature T_start "Initial temperature" annotation(Dialog(tab="Initialization"));
 
-annotation(Documentation(info="<html><p>
-  be used\"), Documentation(info=\"
-</p>
+annotation(Documentation(info="<html>
 <p>
   This is the base definition of zone records used in <a href=
   \"AixLib.ThermalZones.ReducedOrder.ThermalZone\">AixLib.ThermalZones.ReducedOrder.ThermalZone</a>.
@@ -234,9 +232,15 @@ annotation(Documentation(info="<html><p>
   as for datasets, see <a href=
   \"https://github.com/RWTH-EBC/TEASER\">https://github.com/RWTH-EBC/TEASER</a>
 </p>
+</html>", revisions="<html>
 <ul>
   <li>January, 2026, by Jonatan Höpp:<br/>
-    Added parameters for inert heat transfer and mechanical ventilation via AHU.
+    Added parameters for the radiative fraction (<code>use_fraRad</code>,
+    <code>FraRadHea</code>, <code>FraRadCoo</code>) and the damped heat
+    transfer (<code>use_damTra</code>, <code>gainTraHea</code>,
+    <code>tauTraHea</code>, <code>gainTraCoo</code>, <code>tauTraCoo</code>)
+    of the ideal heater and cooler. Moved the parameters of the mechanical
+    ventilation via AHU to the tab \"Air exchange\".
   </li>
   <li>May 5, 2023, by Philip Groesdonk:<br/>
     Additional soil temperature and neighboured zone border parameters.

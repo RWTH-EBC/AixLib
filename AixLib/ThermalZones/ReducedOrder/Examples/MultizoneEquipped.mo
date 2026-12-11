@@ -154,6 +154,14 @@ equation
   "modelica://AixLib/Resources/Scripts/Dymola/ThermalZones/ReducedOrder/Examples/MultizoneEquipped.mos"
         "Simulate and plot"),
     Documentation(revisions="<html><ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Adapted to the modular AHU (<code>NoModularAHU</code>) and the
+    renamed AHU parameters. The example now uses
+    <code>AixLib.Media.Air</code> with moisture balance, the heater and
+    cooler parameters of the zone records (<code>recOrSep=true</code>),
+    set points for heating and cooling from tables and the heat recovery
+    of the AHU.
+  </li>
   <li>September 29, 2016, by Moritz Lauster:<br/>
     Implemented.
   </li>
@@ -162,7 +170,7 @@ equation
 <p>
   This example illustrates the use of <a href=
   \"AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped\">AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped</a>.
-  Parameter set is for an office building build as passive house. All
+  Parameter set is for an office building built as passive house. All
   boundary conditions are generic to show how to apply different kinds
   of boundary conditions. The results should show typical profiles for
   indoor air temperatures, but are not related to a specific building

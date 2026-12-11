@@ -190,7 +190,8 @@ annotation (
     between flap position and volume flow through flap than linear.
   </li>
   <li>January, 2026 by Jonatan Höpp:<br/>
-    Added start temperature
+    Added parameter <code>T_start</code> as start value of the temperature
+    connectors.
   </li>
 </ul>
 </html>"),                  Icon(coordinateSystem(preserveAspectRatio=false),

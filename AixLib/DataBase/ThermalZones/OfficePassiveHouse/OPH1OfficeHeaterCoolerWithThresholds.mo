@@ -96,6 +96,13 @@ record OPH1OfficeHeaterCoolerWithThresholds "Office zone of office building with
     TThresholdCooler=273.15 + 20);
 
   annotation (Documentation(revisions="<html><ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Implemented as variant of
+    <a href=\"modelica://AixLib.DataBase.ThermalZones.OfficePassiveHouse.OPH_1_Office\">
+    AixLib.DataBase.ThermalZones.OfficePassiveHouse.OPH_1_Office</a>
+    with ideal heater and cooler with thresholds, damped heat transfer,
+    radiative heat fraction and AHU.
+  </li>
   <li>May 5, 2023, by Philip Groesdonk:<br/>
     Additional soil temperature and neighboured zone border parameters.
   </li>
@@ -114,10 +121,31 @@ record OPH1OfficeHeaterCoolerWithThresholds "Office zone of office building with
 </ul>
 </html>", info="<html>
 <p>
-  <span style=\"font-family: MS Shell Dlg 2;\">Zone \"Office\" of an
-  example building according to an office building with passive house
-  standard. The building is divided in six zones, this is a typical
-  zoning for an office building.</span>
+  Zone \"Office\" of an example building according to an office
+  building with passive house standard. The building is divided in six
+  zones, this is a typical zoning for an office building.
 </p>
+<p>
+  In contrast to
+  <a href=\"modelica://AixLib.DataBase.ThermalZones.OfficePassiveHouse.OPH_1_Office\">
+  AixLib.DataBase.ThermalZones.OfficePassiveHouse.OPH_1_Office</a>,
+  this record activates
+</p>
+<ul>
+  <li>the ideal heater and cooler with threshold temperatures
+  (<code>withIdealThresholds=true</code>; heating below
+  <code>TThresholdHeater</code> = 15 &deg;C, cooling above
+  <code>TThresholdCooler</code> = 20 &deg;C outdoor air temperature),
+  </li>
+  <li>the damped heat transfer of the heater and cooler
+  (<code>use_damTra=true</code>, <code>tauTraHea</code> = 300 s),
+  </li>
+  <li>the split of the heating power into radiative and convective
+  heat (<code>use_fraRad=true</code>, <code>FraRadHea</code> = 0.35),
+  </li>
+  <li>the mechanical ventilation via the AHU
+  (<code>withAHU=true</code>, <code>maxAHU</code> = 12 m3/(h.m2)).
+  </li>
+</ul>
 </html>"));
 end OPH1OfficeHeaterCoolerWithThresholds;

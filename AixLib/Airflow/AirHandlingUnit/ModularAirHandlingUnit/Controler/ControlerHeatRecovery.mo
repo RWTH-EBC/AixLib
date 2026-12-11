@@ -1,6 +1,6 @@
 within AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Controler;
 model ControlerHeatRecovery
-  "controler for heat recovery system with fixed efficiency"
+  "Controller for heat recovery system with fixed efficiency"
 
   // Initialization
   parameter Modelica.Units.SI.Temperature T_start = 293.15
@@ -123,7 +123,7 @@ equation
     Documentation(info="<html>
 <p> This model implements a control strategy for the heat recovery system.
 It switches between heating and cooling mode depending on the outdoor air temperature and exhaust air temperature.
-The output is the bypass opening value between zero (closed) and and one (fully opened).
+The output is the bypass opening value between zero (closed) and one (fully opened).
 </p>
 </html>", revisions="<html>
 <ul>
@@ -131,7 +131,8 @@ The output is the bypass opening value between zero (closed) and and one (fully 
     Implemented.
   </li>
   <li>January, 2026 by Jonatan Höpp:<br/>
-    Added start temperature
+    Added parameter <code>T_start</code> as start value of the temperature
+    connectors and set the reset values of the PI controllers.
   </li>
 </ul>
 </html>"));

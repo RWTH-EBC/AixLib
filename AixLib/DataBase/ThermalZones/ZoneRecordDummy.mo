@@ -112,18 +112,21 @@ record ZoneRecordDummy "This is a dummy record with non-physical parameter value
 
   annotation (Documentation(revisions="<html><ul>
   <li>January, 2026, by Jonatan Höpp:<br/>
-    Added parameters for inert heat transfer and mechanical ventilation
-    via AHU.
+    Corrected the HTML list of the revisions. The new parameters of
+    <a href=\"modelica://AixLib.DataBase.ThermalZones.ZoneBaseRecord\">
+    AixLib.DataBase.ThermalZones.ZoneBaseRecord</a> for the damped heat
+    transfer of the heater/cooler and the mechanical ventilation via AHU
+    keep their default values.
   </li>
   <li>May 5, 2023, by Philip Groesdonk:<br/>
     Additional soil temperature and neighboured zone border parameters.
   </li>
   <li>March 20, 2020 by Philipp Mehrfeld:<br/>
     <a href=
-    \"https://github.com/RWTH-EBC/AixLib/issues/879\">#879</a>Implement
+    \"https://github.com/RWTH-EBC/AixLib/issues/879\">#879</a>: Implemented
     dummy zone record to assign this record as default parameter value,
     where unavoidable.
-  </li> 
+  </li>
 </ul>
 </html>"));
 end ZoneRecordDummy;

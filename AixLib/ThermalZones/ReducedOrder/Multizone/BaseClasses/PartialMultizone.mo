@@ -351,6 +351,11 @@ equation
           fillColor={95,95,95},
           fillPattern=FillPattern.Solid)}),
     Documentation(revisions="<html><ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Added <code>T_start</code> as start value of the connectors
+    <code>TAir</code>, <code>TRad</code>, <code>TSetHeat</code> and
+    <code>TSetCool</code>.
+  </li>
   <li>November 3, 2024, by Philip Groesdonk:<br/>
     Added interzonal connections. This is for <a href=
     \"https://github.com/RWTH-EBC/AixLib/issues/1080\">issue 1080</a>.

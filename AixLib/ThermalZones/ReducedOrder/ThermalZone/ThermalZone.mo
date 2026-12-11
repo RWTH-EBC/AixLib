@@ -946,9 +946,11 @@ end if;
           33},{92,33},{92,82},{86,82}}, color={191,0,0}));
 
    annotation (Documentation(revisions="<html><ul>
-   <li>October, 2024, by Jonatan Höpp:<br/>
-   Changed ideal heater/cooler model to consider inert behaviour of thermal heat transfer.
-  </li>    
+  <li>October, 2024, by Jonatan Höpp:<br/>
+    The ideal heater/cooler can now consider the inert (damped) behaviour
+    of the heat transfer and a radiative fraction of the heat flow. The
+    radiative part is connected to <code>ROM.intGainsRad</code>.
+  </li>
   <li>April 20, 2023, by Philip Groesdonk:<br/>
   Added five element RC model (for heat exchange with neighboured zones) and
   an option choice for set temperatures of soil, i.e. floor element outdoor 
@@ -1027,6 +1029,15 @@ end if;
   media package must be activated. For example <span style=
   \"font-family: Courier New;\">AixLib.Media.Air(extraPropertiesNames={\"C_Flow\"})</span>
   can be used.
+</p>
+<p>
+  The optional ideal heater and cooler (<a href=
+  \"modelica://AixLib.Utilities.Sources.HeaterCooler.HeaterCoolerPI\">AixLib.Utilities.Sources.HeaterCooler.HeaterCoolerPI</a>)
+  supplies its convective heat flow to <code>intGainsConv</code> and its
+  radiative heat flow to the radiative internal gains of the RC model.
+  Whether the heat flow is damped and split into a radiative and a
+  convective part is set in the zone record (<code>use_damTra</code>,
+  <code>use_fraRad</code>) if <code>recOrSep=true</code>.
 </p>
 <p>
   <b><span style=\"color: #008000;\">Assumptions</span></b>

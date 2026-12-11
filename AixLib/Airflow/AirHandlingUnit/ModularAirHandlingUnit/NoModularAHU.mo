@@ -26,7 +26,10 @@ equation
             {160,100}})),                                        Diagram(
         coordinateSystem(preserveAspectRatio=false, extent={{-160,-100},{160,100}})),
     Documentation(info="<html>
-<p>Dummy class, when no modular air handling unit is used in <a href=\"AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped\">AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped</a>.</p>
+<p>Dummy model that is used if no modular air handling unit is used in <a href=\"AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped\">AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped</a>.</p>
+<p>The model has no physical behaviour. All outputs are set to constant values:
+a supply air temperature of 293 K, a relative humidity of the supply air of 0.5
+and zero electrical power and zero heat flow rates.</p>
 </html>", revisions="<html>
 <ul>
 <li>January, 2026 by Jonatan Höpp:<br/>

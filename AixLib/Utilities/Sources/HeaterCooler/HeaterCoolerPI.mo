@@ -1,8 +1,8 @@
 within AixLib.Utilities.Sources.HeaterCooler;
 model HeaterCoolerPI
 
-  parameter Boolean recOrSep = false "Use record or seperate parameters" annotation(choices(choice =  false
-      "Seperate",choice = true "Record",radioButtons = true));
+  parameter Boolean recOrSep = false "Use record or separate parameters" annotation(choices(choice =  false
+      "Separate",choice = true "Record",radioButtons = true));
 
   parameter Boolean Heater_on = true "Activates the heater" annotation(Dialog(tab = "Heater",enable=not recOrSep));
   parameter Real h_heater = 0 "Upper limit controller output of the heater" annotation(Dialog(tab="Heater", group="Controller",enable=not recOrSep));
@@ -72,10 +72,10 @@ model HeaterCoolerPI
   Modelica.Thermal.HeatTransfer.Interfaces.HeatPort_a heaPorRad
     "Heat port to thermal zone" annotation (Placement(transformation(extent={{80,
             -80},{100,-60}}), iconTransformation(extent={{80,-100},{100,-80}})));
-  Modelica.Blocks.Math.Gain gainRad(k=fraRadHea)
+  Modelica.Blocks.Math.Gain gainRad(k=fraRadHeaAct)
     if ((recOrSep and zoneParam.HeaterOn) or (not recOrSep and Heater_on))
     annotation (Placement(transformation(extent={{20,40},{40,60}})));
-  Modelica.Blocks.Math.Gain gainCon(k=1 - fraRadHea)
+  Modelica.Blocks.Math.Gain gainCon(k=1 - fraRadHeaAct)
     if ((recOrSep and zoneParam.HeaterOn) or (not recOrSep and Heater_on))
     annotation (Placement(transformation(extent={{20,70},{40,90}})));
   Modelica.Thermal.HeatTransfer.Sources.PrescribedHeatFlow heaRad
@@ -90,10 +90,10 @@ model HeaterCoolerPI
         extent={{10,10},{-10,-10}},
         rotation=180,
         origin={58,-62})));
-  Modelica.Blocks.Math.Gain gainCooRad(k=fraRadCoo)
+  Modelica.Blocks.Math.Gain gainCooRad(k=fraRadCooAct)
     if ((recOrSep and zoneParam.CoolerOn) or (not recOrSep and Cooler_on))
     annotation (Placement(transformation(extent={{20,-102},{40,-82}})));
-  Modelica.Blocks.Math.Gain gainCooCon(k=1 - fraRadCoo)
+  Modelica.Blocks.Math.Gain gainCooCon(k=1 - fraRadCooAct)
     if ((recOrSep and zoneParam.CoolerOn) or (not recOrSep and Cooler_on))
     annotation (Placement(transformation(extent={{20,-72},{40,-52}})));
   Modelica.Thermal.HeatTransfer.Sources.PrescribedHeatFlow cooRad
@@ -128,13 +128,13 @@ model HeaterCoolerPI
   Modelica.Blocks.Sources.BooleanExpression booleanExpressionCooler(y=if not
         recOrSep then Cooler_on else zoneParam.CoolerOn) if staOrDyn annotation (Placement(transformation(extent={{-52,-30},{-32,-14}})));
   Modelica.Blocks.Interfaces.BooleanInput heaterActive if not staOrDyn
-    "Switches Controler on and off" annotation (Placement(transformation(extent=
+    "Switches controller on and off" annotation (Placement(transformation(extent=
            {{-120,-6},{-80,34}}), iconTransformation(
         extent={{-20,-20},{20,20}},
         rotation=90,
         origin={68,-72})));
   Modelica.Blocks.Interfaces.BooleanInput coolerActive if not staOrDyn
-    "Switches Controler on and off" annotation (Placement(transformation(extent=
+    "Switches controller on and off" annotation (Placement(transformation(extent=
            {{-120,-34},{-80,6}}), iconTransformation(
         extent={{-20,-20},{20,20}},
         rotation=90,
@@ -142,20 +142,37 @@ model HeaterCoolerPI
 
 
 protected
+  final parameter Real fraRadHeaAct=if not recOrSep then fraRadHea
+    elseif zoneParam.use_fraRad then zoneParam.FraRadHea else 0
+    "Fraction of heating power to radiation that is actually used";
+  final parameter Real fraRadCooAct=if not recOrSep then fraRadCoo
+    elseif zoneParam.use_fraRad then zoneParam.FraRadCoo else 0
+    "Fraction of cooling power to radiation that is actually used";
+  final parameter Boolean use_damTraAct=not recOrSep or zoneParam.use_damTra
+    "True if damped heat transfer is actually used";
+
   Modelica.Blocks.Continuous.FirstOrder firOrdCoo(
     k=if not recOrSep then gainTraCoo else zoneParam.gainTraCoo,
     T=if not recOrSep then tauTraCoo else zoneParam.tauTraCoo,
     initType=Modelica.Blocks.Types.Init.InitialState)
-      if ((recOrSep and zoneParam.CoolerOn) or (not recOrSep and Cooler_on))
+      if use_damTraAct and ((recOrSep and zoneParam.CoolerOn) or (not recOrSep and Cooler_on))
     "Emulates the delayed cooling flow into the building due to thermal activated building systems"
     annotation (Placement(transformation(extent={{-16,-82},{4,-62}})));
   Modelica.Blocks.Continuous.FirstOrder firOrdHea(
     k=if not recOrSep then gainTraHea else zoneParam.gainTraHea,
     T=if not recOrSep then tauTraHea else zoneParam.tauTraHea,
     initType=Modelica.Blocks.Types.Init.InitialState)
-      if ((recOrSep and zoneParam.HeaterOn) or (not recOrSep and Heater_on))
+      if use_damTraAct and ((recOrSep and zoneParam.HeaterOn) or (not recOrSep and Heater_on))
     "Emulates the delayed heat flow into the building due to thermal activated building systems"
     annotation (Placement(transformation(extent={{-20,58},{0,78}})));
+  Modelica.Blocks.Routing.RealPassThrough pasThrCoo
+    if not use_damTraAct and ((recOrSep and zoneParam.CoolerOn) or (not recOrSep and Cooler_on))
+    "Undamped cooling transfer"
+    annotation (Placement(transformation(extent={{-16,-100},{0,-84}})));
+  Modelica.Blocks.Routing.RealPassThrough pasThrHea
+    if not use_damTraAct and ((recOrSep and zoneParam.HeaterOn) or (not recOrSep and Heater_on))
+    "Undamped heating transfer"
+    annotation (Placement(transformation(extent={{-20,82},{-4,98}})));
 
 equation
 
@@ -222,34 +239,70 @@ equation
           -72},{10,-62},{18,-62}}, color={0,0,127}));
   connect(firOrdCoo.y, gainCooRad.u) annotation (Line(points={{5,-72},{12,
           -72},{12,-84},{10,-84},{10,-92},{18,-92}}, color={0,0,127}));
+  connect(pITempHeat.y, pasThrHea.u) annotation (Line(points={{-1,20},{-1,44},
+          {-30,44},{-30,90},{-21.6,90}}, color={0,0,127}));
+  connect(pasThrHea.y, gainCon.u) annotation (Line(points={{-3.2,90},{10,90},
+          {10,80},{18,80}}, color={0,0,127}));
+  connect(pasThrHea.y, gainRad.u) annotation (Line(points={{-3.2,90},{8,90},
+          {8,50},{18,50}}, color={0,0,127}));
+  connect(pITempCool.y, pasThrCoo.u) annotation (Line(points={{-1,-20},{2,-20},
+          {2,-48},{-34,-48},{-34,-92},{-17.6,-92}}, color={0,0,127}));
+  connect(pasThrCoo.y, gainCooCon.u) annotation (Line(points={{0.8,-92},{6,-92},
+          {6,-62},{18,-62}}, color={0,0,127}));
+  connect(pasThrCoo.y, gainCooRad.u) annotation (Line(points={{0.8,-92},{18,-92}},
+          color={0,0,127}));
   annotation (Documentation(info="<html>
-<p>This is a heater and/or cooler with a PI-controller and a PT1-damper. It can be used as a realistic source for heating and cooling applications, considering inert behaviour of thermal heat transfer. Parameters of the PT1-damper can be defined in the zone records.</p>
+<p>
+  This is an ideal heater and/or cooler with a PI controller. It can be
+  used as a simple source for heating and cooling applications. The
+  heat flow can optionally be split into a radiative and a convective
+  part (<code>heaPorRad</code> and <code>heatCoolRoom</code>) and
+  damped by a first order element (PT1) to consider the inert behaviour
+  of the heat transfer.
+</p>
+<p>
+  If <code>recOrSep=false</code>, the separate parameters
+  <code>fraRadHea</code>, <code>fraRadCoo</code>,
+  <code>gainTraHea</code>, <code>tauTraHea</code>,
+  <code>gainTraCoo</code> and <code>tauTraCoo</code> are used and the
+  heat transfer is always damped.
+</p>
+<p>
+  If <code>recOrSep=true</code>, the parameters of the zone record
+  <code>zoneParam</code> are used. The radiative fractions
+  <code>zoneParam.FraRadHea</code> and <code>zoneParam.FraRadCoo</code>
+  are only applied if <code>zoneParam.use_fraRad=true</code>, otherwise
+  all power is transferred convectively. The PT1 element with
+  <code>zoneParam.gainTraHea</code>, <code>zoneParam.tauTraHea</code>,
+  <code>zoneParam.gainTraCoo</code> and <code>zoneParam.tauTraCoo</code>
+  is only used if <code>zoneParam.use_damTra=true</code>, otherwise the
+  heat transfer is undamped.
+</p>
+</html>", revisions="<html>
 <ul>
-  <li>January, 2026 by Jonatan Höpp:<br/>
-  Aggregated partial and non partial ideal heater/cooler models into one model.<br/>
-  This new model includes:<br/>
-    - Basic ideal heater/cooler<br/>
-    - Optional fractioning of heat transfer into radiative and convective transfer<br/>
-    - Optional damped heat transfer<br/>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Merged the partial and non-partial ideal heater/cooler models
+    (<code>PartialHeaterCooler</code>, <code>PartialHeaterCoolerPI</code>)
+    into this model. It includes the basic ideal heater/cooler, the
+    optional split of the heat flow into radiative and convective parts
+    and the optional damped heat transfer. If <code>recOrSep=true</code>,
+    the split and the damping are only used if
+    <code>zoneParam.use_fraRad</code> and
+    <code>zoneParam.use_damTra</code> are true, respectively.
   </li>
-  <li>January 15, 2025 by Fabian Wuellhorst:<br/>
-    Add option to split power into radiative and convective.
+  <li>January 15, 2025, by Fabian Wuellhorst:<br/>
+    Added option to split power into radiative and convective.
   </li>
-  <li>
-    <i>March 20, 2020 by Philipp Mehrfeld:</i><br/>
-    <a href=\"https://github.com/RWTH-EBC/AixLib/issues/879\">#879</a>
-    Assign dummy record as default parameter for zoneParam.
+  <li>March 20, 2020, by Philipp Mehrfeld:<br/>
+    <a href=\"https://github.com/RWTH-EBC/AixLib/issues/879\">#879</a>:
+    Assigned dummy record as default parameter for zoneParam.
   </li>
-  <li>
-    <i>October, 2015&#160;</i> by Moritz Lauster:<br/>
+  <li>October, 2015, by Moritz Lauster:<br/>
     Adapted to Annex60 and restructuring, combined V1 and V2 as well as
-    seperate parameter and record from EBC Libs
+    separate parameters and record from EBC Libs.
   </li>
-</ul>
-<ul>
-  <li>
-    <i>June, 2014&#160;</i> by Moritz Lauster:<br/>
-    Added some basic documentation
+  <li>June, 2014, by Moritz Lauster:<br/>
+    Added some basic documentation.
   </li>
 </ul>
 </html>"));

@@ -140,6 +140,9 @@ equation
         coordinateSystem(preserveAspectRatio=false)),
     experiment(Tolerance=1e-6, StopTime=864000, Interval=3600),
     Documentation(revisions="<html><ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Adapted to the renamed AHU parameters.
+  </li>
   <li>August 27, 2020, by Katharina Breuer:<br/>
     Add co2 balance
   </li>

@@ -4,7 +4,7 @@ model SprayHumidifier "Idealized model of a spray humidifier"
     AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.BaseClasses.PartialHumidifier;
 
   // Parameters
-  parameter Real k = 500 "exponent for humidification degree  in spray humidifier";
+  parameter Real k = 500 "Exponent for humidification degree in spray humidifier";
 
   // Variables
   Modelica.Units.SI.SpecificEnthalpy hWatIn "specific enthalpy of incoming water";

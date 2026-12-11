@@ -46,10 +46,8 @@ model PartialHumidifier
     final dp_nominal=dp_nominal,
     final m_flow_nominal=m_flow_nominal);
 
-
-
-  // constants
 protected
+  // constants
   constant Modelica.Units.SI.SpecificEnthalpy r100 = 2257E3
     "specific heat of vaporization at 100°C";
 
@@ -89,7 +87,7 @@ equation
     preferredView="info",
     Documentation(info="<html><p>
   This model provides a partial humidifier. All water added to the air
-  flow is binded in the air and leads to an increase of the absolute
+  flow is absorbed by the air and leads to an increase of the absolute
   humidity.
 </p>
 </html>", revisions="<html>
@@ -97,11 +95,12 @@ equation
   <li>April 2020, by Martin Kremer:<br/>
     First implementation.
   </li>
+  <li>January, 2026 by Jonatan Höpp:<br/>
+    Changed default value of <code>mWat_flow_nominal</code> to 0.01 kg/s and
+    added default value of 293.15 K for <code>TWatIn</code>.
+  </li>
 </ul>
-</html>"),                  Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
-        coordinateSystem(preserveAspectRatio=false)),
-                    Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
-        coordinateSystem(preserveAspectRatio=false)),
-              Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
+</html>"),
+    Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
         coordinateSystem(preserveAspectRatio=false)));
 end PartialHumidifier;

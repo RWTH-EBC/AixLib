@@ -173,12 +173,17 @@ equation
         __Dymola_Commands(file=
   "modelica://AixLib/Resources/Scripts/Dymola/ThermalZones/ReducedOrder/Examples/MultizoneMoistAirCO2EquippedSwimmingFacility.mos"
         "Simulate and plot"),
-    Documentation(info="<html>
+    Documentation(revisions="<html><ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Adapted to the renamed AHU parameters.
+  </li>
+</ul>
+</html>", info="<html>
 <p>
   This example illustrates the use of <a href=
   \"AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped\">
   AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped</a>.
-  Parameter set is for an swimming facility, including all relevant zones: 
+  Parameter set is for a swimming facility, including all relevant zones: 
   swimming hall, entrance hall, changing room, showers, life guard area, technical rooms.
   The results should show typical profiles for
   indoor air temperatures, but are not related to a specific building

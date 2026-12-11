@@ -59,14 +59,14 @@ model ModularAHU "Modular AHU"
   // Controler
   Controler.ControlerHumidifier conHum(
     final use_PhiSet=true)
-      if humidifying "Controler for Humidifier"
+      if humidifying "Controller for humidifier"
     annotation (Placement(transformation(extent={{46,-12},{54,-4}})));
   Controler.ControlerHeatRecovery conHeaRecSys(
     final dT_min=2)
-       if heatRecovery "Controler for heat recovery system"
+       if heatRecovery "Controller for heat recovery system"
     annotation (Placement(transformation(extent={{-110,34},{-90,54}})));
   Controler.ControlerCooler conCoo(
-    final activeDehumidifying=dehumidifying) if cooling "Controler for cooler"
+    final activeDehumidifying=dehumidifying) if cooling "Controller for cooler"
     annotation (Placement(transformation(extent={{-36,-90},{-16,-70}})));
 protected
   constant Modelica.Units.SI.Density rho = 1.2
@@ -351,10 +351,14 @@ equation
             {160,100}})),                                        Diagram(
         coordinateSystem(preserveAspectRatio=false, extent={{-160,-100},{160,100}})),
     Documentation(info="<html><p>
-  This model represnts a central air handling unit.
-  It can be configured in modular way. Depending on the desired functionalities it will inherit a heat recovery system, a heater, a cooler and a humidifier.
-  The type of hmumidifier can be chosen by the user. It will be either steam or adiabatic humidification.
-  Dehumidification is realized by sub-cooling only. Hence, if no cooling and heating is implemented, dehumidification will be disabled.
+  This model represents a central air handling unit.
+  It can be configured in a modular way. Depending on the desired functionalities, it contains a heat recovery system, a heater, a cooler and a humidifier.
+  The type of humidifier can be chosen by the user. It is either steam or adiabatic humidification.
+  Dehumidification is realized by sub-cooling only. Hence, if cooling and heating are not implemented, dehumidification is disabled.
+</p>
+<p>
+  Parameters, connectors and the replaceable humidifier model are defined in
+  <a href=\"AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.BaseClasses.PartialModularAHU\">AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.BaseClasses.PartialModularAHU</a>.
 </p>
 </html>", revisions="<html>
 <ul>
@@ -362,10 +366,11 @@ equation
     First Implementation.
   </li>
   <li>February, 2025 by Martin Kremer:<br/>
-    Impleted some controler and minor bug fixes.
+    Implemented some controllers and minor bug fixes.
   </li>
   <li>January, 2026 by Jonatan Höpp:<br/>
-  Moved parts of the model to partial model
+    Moved parameters and connectors to the new partial model
+    <a href=\"AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.BaseClasses.PartialModularAHU\">PartialModularAHU</a>.
   </li>
 </ul>
 </html>"));

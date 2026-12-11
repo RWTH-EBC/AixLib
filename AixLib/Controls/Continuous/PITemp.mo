@@ -15,8 +15,8 @@ model PITemp "PI controller that can switch the output range of the controller"
   parameter Modelica.Units.SI.Time TN=1 "Time Constant (T>0 required)"
     annotation (Dialog(group="Control"));
 
-  parameter Modelica.Units.SI.Time timRamOn = 0 "Time heater needs to reach full output after switching on";
-  parameter Modelica.Units.SI.Time timRamOff = 60 "Time heater needs to reach zero output after switching off";
+  parameter Modelica.Units.SI.Time timRamOn = 0 "Rising time of the trapezoid that scales the output after switching off";
+  parameter Modelica.Units.SI.Time timRamOff = 60 "Time the output needs to ramp down to zero after switching off";
 
   Modelica.Blocks.Interfaces.RealOutput y annotation(Placement(transformation(extent = {{80, -10}, {100, 10}}), iconTransformation(extent = {{80, -10}, {100, 10}})));
   parameter Boolean rangeSwitch = false "Switch controller output range";
@@ -52,33 +52,35 @@ equation
 </h4>
 <p>
   Based on a model by Alexander Hoh with some modifications and the
-  Modelica-Standard PI controller. If set to \"on\" it will controll the
-  thermal port temperature to the target value (soll). If set to \"off\"
-  the controller output will ramp down to zero with a 
-  TriggeredTrapezoid in a selectable period of time. 
+  Modelica Standard Library PI controller. If switched on, it controls the
+  temperature of the thermal port to the set point and the output is the
+  output of the PI controller. If switched off, the output of the PI controller
+  is multiplied with the output of a
+  <a href=\"modelica://Modelica.Blocks.Logical.TriggeredTrapezoid\">TriggeredTrapezoid</a>,
+  so that the output ramps down to zero within the time <code>timRamOff</code>.
+  The rising time of the trapezoid <code>timRamOn</code> only has an effect if the
+  controller is switched off before the rising of the trapezoid is completed.
 </p>
+</html>", revisions="<html>
 <ul>
   <li>
     <i>July, 2026&#160;</i> by Hendrik van der Stok:<br/>
-    Fix wrong output when switching on #1641 and 
-    propagate TriggeredTrapezoid ramp parameters. 
+    Fixed wrong output when switching on
+    (<a href=\"https://github.com/RWTH-EBC/AixLib/issues/1641\">#1641</a>) and
+    added the ramp times of the TriggeredTrapezoid as parameters.
   </li>
-</ul>
-<ul>
   <li>
     <i>April, 2016&#160;</i> by Peter Remmen:<br/>
     Moved from Utilities to Controls
   </li>
-</ul>
-<ul>
   <li>
     <i>October 7, 2013&#160;</i> by Ole Odendahl:<br/>
     Formatted documentation appropriately
   </li>
   <li>by Peter Matthes:<br/>
-    implemented
+    Implemented.
   </li>
 </ul>
-</html> "), Icon(graphics={  Rectangle(extent = {{-80, 80}, {80, -80}}, lineColor = {135, 135, 135}, fillColor = {255, 255, 170},
+</html>"), Icon(graphics={  Rectangle(extent = {{-80, 80}, {80, -80}}, lineColor = {135, 135, 135}, fillColor = {255, 255, 170},
             fillPattern =                                                                                                   FillPattern.Solid), Text(extent = {{-58, 32}, {62, -20}}, lineColor = {175, 175, 175}, textString = "%name")}));
 end PITemp;

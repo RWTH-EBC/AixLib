@@ -1,5 +1,5 @@
 within AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Controler;
-model ControlerHumidifier "controler for humidifier"
+model ControlerHumidifier "Controller for humidifier"
     // Initialization
   parameter Modelica.Units.SI.Temperature T_start = 293.15
     "Initial temperature" annotation (Dialog(
@@ -67,13 +67,20 @@ equation
           fillPattern=FillPattern.Solid,
           textString="Control")}),                               Diagram(
         coordinateSystem(preserveAspectRatio=false)),
-    Documentation(revisions="<html>
+    Documentation(info="<html>
+<p>This model provides the set value of the absolute humidity for the humidifier.
+If <code>use_PhiSet=false</code>, the set value of the absolute humidity <code>Xset</code> is passed through.
+If <code>use_PhiSet=true</code>, the absolute humidity is calculated from the set value of the
+relative humidity <code>PhiSet</code> and the set temperature <code>Tset</code>.
+</p>
+</html>", revisions="<html>
 <ul>
   <li>February, 2025 by Martin Kremer:<br/>
     Implemented.
   </li>
   <li>January, 2026 by Jonatan Höpp:<br/>
-    Added start temperature
+    Added parameter <code>T_start</code> as start value of the set
+    temperature input.
   </li>
 </ul>
 </html>"));

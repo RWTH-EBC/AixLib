@@ -113,6 +113,9 @@ equation
     Removed internal PID. Output temperature is now directly set to set
     temperature.
   </li>
+  <li>January, 2026 by Jonatan Höpp:<br/>
+    Added start value <code>T_start</code> to the set temperature input.
+  </li>
 </ul>
 </html>"));
 end PartialHeater;

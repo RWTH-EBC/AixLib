@@ -1,14 +1,13 @@
 within AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Controler;
 model ControlerCooler
-  "Controler for cooler"
+  "Controller for cooler"
 
   // Initialization
   parameter Modelica.Units.SI.Temperature T_start = 293.15
     "Initial temperature" annotation (Dialog(
       tab="Initialization",
       group="Parameters"));
-  // Initialization
-  parameter Modelica.Blocks.Interfaces.RealInput X_start = 0.01
+  parameter Modelica.Units.SI.MassFraction X_start = 0.01
     "Initial absolute humidity" annotation (Dialog(
       tab="Initialization",
       group="Parameters"));
@@ -97,8 +96,8 @@ equation
         coordinateSystem(preserveAspectRatio=false)),
     Documentation(info="<html>
 <p> This model implements a control strategy for the cooler.
-It controls the oultet temperature as set value for the cooler itself.
-If acitve dehumidification is implemented, it chooses between the minimum temperature as needed for sensible cooling and sub-cooling.
+It provides the outlet temperature as set value for the cooler itself.
+If active dehumidification is used, it chooses the minimum of the temperature needed for sensible cooling and for sub-cooling.
 </p>
 </html>", revisions="<html>
 <ul>
@@ -106,7 +105,8 @@ If acitve dehumidification is implemented, it chooses between the minimum temper
     Implemented.
   </li>
   <li>January, 2026 by Jonatan Höpp:<br/>
-    Added start temperature
+    Added parameters <code>T_start</code> and <code>X_start</code> as start
+    values of the connectors.
   </li>
 </ul>
 </html>"));
