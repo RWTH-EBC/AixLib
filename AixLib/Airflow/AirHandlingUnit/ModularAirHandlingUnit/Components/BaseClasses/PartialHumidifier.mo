@@ -10,10 +10,10 @@ model PartialHumidifier
   parameter Boolean use_X_set = false
     "if true, a set humidity is used to calculate the necessary mass flow rate";
 
-  parameter Modelica.Units.SI.MassFlowRate mWat_flow_nominal = 0.05
+  parameter Modelica.Units.SI.MassFlowRate mWat_flow_nominal = 0.01
     "nominal water/steam flow rate of humidifier"
     annotation(Dialog(enable=not use_X_set,group="Nominal conditions"));
-  parameter Modelica.Units.SI.Temperature TWatIn
+  parameter Modelica.Units.SI.Temperature TWatIn = 293.15
     "temperature of liquid water added to humidifier";
 
   // Variables
@@ -87,7 +87,7 @@ equation
     preferredView="info",
     Documentation(info="<html><p>
   This model provides a partial humidifier. All water added to the air
-  flow is binded in the air and leads to an increase of the absolute
+  flow is absorbed by the air and leads to an increase of the absolute
   humidity.
 </p>
 </html>", revisions="<html>
@@ -95,11 +95,12 @@ equation
   <li>April 2020, by Martin Kremer:<br/>
     First implementation.
   </li>
+  <li>January, 2026 by Jonatan Höpp:<br/>
+    Changed default value of <code>mWat_flow_nominal</code> to 0.01 kg/s and
+    added default value of 293.15 K for <code>TWatIn</code>.
+  </li>
 </ul>
-</html>"),                  Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
-        coordinateSystem(preserveAspectRatio=false)),
-                    Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
-        coordinateSystem(preserveAspectRatio=false)),
-              Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
+</html>"),
+    Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
         coordinateSystem(preserveAspectRatio=false)));
 end PartialHumidifier;

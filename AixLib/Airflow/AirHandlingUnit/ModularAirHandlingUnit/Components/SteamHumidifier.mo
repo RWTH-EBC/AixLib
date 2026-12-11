@@ -4,10 +4,7 @@ model SteamHumidifier
     AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.BaseClasses.PartialHumidifier;
 
   parameter Modelica.Units.SI.Temperature TSteam=373.15
-    "Temperature of steam"
-    annotation (Dialog(
-      tab="Advanced",
-      group="Vaporization"));
+    "Temperature of steam";
 
   Modelica.Units.SI.SpecificEnthalpy hSteam "specific enthalpy of steam";
 
@@ -36,9 +33,9 @@ equation
         annotation (
     preferredView="info",
     Documentation(info="<html><p>
-  This model describes an idealized steam humidifier.The enthalpy of
+  This model describes an idealized steam humidifier. The enthalpy of
   the steam is considered by its temperature. All steam added to the
-  air flow is binded in the air and leads to an increase of the
+  air flow is absorbed by the air and leads to an increase of the
   absolute humidity.
 </p>
 <p>
@@ -216,9 +213,5 @@ equation
           fillPattern=FillPattern.Solid,
           pattern=LinePattern.None,
           lineColor={0,0,0})}),                                                Diagram(
-        coordinateSystem(preserveAspectRatio=false)),
-                    Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
-        coordinateSystem(preserveAspectRatio=false)),
-              Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
         coordinateSystem(preserveAspectRatio=false)));
 end SteamHumidifier;

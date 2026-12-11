@@ -11,7 +11,7 @@ partial model PartialCooler
     annotation(Dialog(enable=not use_T_set));
 
   // Variables
-  Modelica.Blocks.Interfaces.RealInput T_set if use_T_set annotation (Placement(
+  Modelica.Blocks.Interfaces.RealInput T_set(unit="K", start=T_start)  if use_T_set annotation (Placement(
         transformation(
         extent={{-20,-20},{20,20}},
         rotation=-90,
@@ -46,7 +46,7 @@ protected
     "mass flow over boundary";
   Modelica.Units.SI.HeatFlowRate Qb_flow
     "heat flow over boundary";
-  Modelica.Blocks.Interfaces.RealInput T_intern
+  Modelica.Blocks.Interfaces.RealInput T_intern(final unit="K")
     "internal temperature";
   Modelica.Blocks.Interfaces.RealInput X_intern
     "internal mass fraction";
@@ -116,6 +116,10 @@ equation
   <li>December, 2019, by Martin Kremer:<br/>
     Removed internal PID. Output temperature and humidity are now
     directly set to set temperature.
+  </li>
+  <li>January, 2026 by Jonatan Höpp:<br/>
+    Added unit and start value <code>T_start</code> to the set temperature
+    input.
   </li>
 </ul>
 </html>"));
