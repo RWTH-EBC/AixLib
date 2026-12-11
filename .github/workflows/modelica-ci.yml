@@ -55,8 +55,8 @@
 #   ci_full                     -> all stages, whole library (full CI, see above)
 #   ci_changed_only             -> only the affected models, also in a manual run
 #   ci_reference_check / ci_html / ci_style_check / ci_check_naming / ci_check /
-#   ci_simulate / ci_regression_test / ci_om_check / ci_om_simulate
-#                               -> only the respective stage
+#   ci_simulate / ci_regression_test / ci_om_check / ci_om_simulate /
+#   ci_conversion_check         -> only the respective stage
 #   ci_create_model_whitelist / ci_create_example_whitelist
 #                               -> create and push the check / simulate whitelist
 #
@@ -127,7 +127,7 @@ env:
   PAGE_URL: https://rwth-ebc.github.io/AixLib
   TEMPLATES_URL: https://github.com/RWTH-EBC/MoCITempGen.git@03_openModelica   # chart templates (branch, cloned by ModelicaPyCI)
   # Python CI tooling, pinned to commits: update deliberately and test on a branch (.github/CI.md)
-  MODELICAPYCI: git+https://github.com/RWTH-EBC/ModelicaPyCI.git@6fd27ab213c092530a299d4e2381b4f218b93721
+  MODELICAPYCI: git+https://github.com/RWTH-EBC/ModelicaPyCI.git@329f3fcb7912c99cd40c3ce906269806e4a57c3a
   BUILDINGSPY: git+https://github.com/FWuellhorst/BuildingsPy.git@98132e4b7af89bb592c0347a7376cd5d054b86b8   # branch issue253_coverage
   BUILDINGSPY_REFERENCES: git+https://github.com/FWuellhorst/BuildingsPy.git@be9b2bcbce741f169f6ce290b3228ecdc3a2f474   # branch issue558
 
@@ -179,6 +179,7 @@ jobs:
       create_example_whitelist: ${{ steps.parse.outputs.create_example_whitelist }}
       om_check: ${{ steps.parse.outputs.om_check }}
       om_simulate: ${{ steps.parse.outputs.om_simulate }}
+      conversion_check: ${{ steps.parse.outputs.conversion_check }}
     steps:
       - name: Read the keywords of the commit message
         id: parse
@@ -191,7 +192,7 @@ jobs:
           stage_keyword=false
           for keyword in ci_reference_check ci_html ci_style_check ci_check_naming \
               ci_check ci_simulate ci_regression_test ci_create_model_whitelist ci_create_example_whitelist \
-              ci_om_check ci_om_simulate; do
+              ci_om_check ci_om_simulate ci_conversion_check; do
             has "$keyword" && stage_keyword=true
           done
           all=false
@@ -226,6 +227,7 @@ jobs:
             echo "create_example_whitelist=$(only ci_create_example_whitelist)"
             echo "om_check=$(stage ci_om_check)"
             echo "om_simulate=$(stage ci_om_simulate)"
+            echo "conversion_check=$(stage ci_conversion_check)"
             echo "scope=$scope"
             echo "full_pipeline=$full_pipeline"
           } | tee -a "$GITHUB_OUTPUT"
@@ -519,6 +521,61 @@ jobs:
         if: always()
         with:
           name: naming-guideline-result
+          path: ci/result/
+          retention-days: 7
+          if-no-files-found: ignore
+
+  conversion_check:
+    name: Conversion script
+    # Changes of the public interface compared to the default branch (removed or moved
+    # classes, removed parameters and connectors, new parameters without default value) and
+    # whether the conversion script covers them; writes a first draft of the script
+    # (ModelicaPyCI.structure.conversion_check). Informative: findings do not block the merge.
+    needs: keywords
+    if: >-
+      needs.keywords.outputs.conversion_check == 'true' &&
+      github.ref_name != github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    continue-on-error: true
+    outputs:
+      # needs.conversion_check.result is "success" because of continue-on-error
+      outcome: ${{ steps.conversion.outcome }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install Python CI tooling
+        run: |
+          python -m pip install --upgrade pip
+          pip install natsort toml pandas mako requests
+          pip install "$MODELICAPYCI"
+      - name: Compare the public interface with the default branch
+        id: conversion
+        env:
+          CI_PYTHON_CONFIG_FILE: ci/config/modelica_py_ci_config.toml
+        run: |
+          if ! python -c "import ModelicaPyCI.structure.conversion_check" 2>/dev/null; then
+            echo "::warning::This ModelicaPyCI version has no conversion_check."
+            exit 0
+          fi
+          set +e
+          python -m ModelicaPyCI.structure.conversion_check --library "$LIBRARY" --main-branch "$MAIN_BRANCH" \
+            --page-url "$PAGE_URL/$GITHUB_REF_NAME" --fail-on-findings
+          code=$?
+          set -e
+          cat ci/result/conversion/conversion_summary.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          if [ "$code" != "0" ]; then
+            echo "::warning::Changes of the public interface are not in the conversion script, see the draft in the summary."
+          fi
+          exit "$code"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: conversion-check-result
           path: ci/result/
           retention-days: 7
           if-no-files-found: ignore
@@ -855,7 +912,7 @@ jobs:
 
   publish:
     name: Publish results
-    needs: [keywords, affected_models, reference_check, html_check, style_check, naming_guideline, model_check, simulate, regression, whitelists, om_check, om_simulate]
+    needs: [keywords, affected_models, reference_check, html_check, style_check, naming_guideline, conversion_check, model_check, simulate, regression, whitelists, om_check, om_simulate]
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -1076,6 +1133,7 @@ jobs:
           R_STYLE: ${{ needs.style_check.outputs.outcome || needs.style_check.result }}
           R_OM_CHECK: ${{ steps.om.outputs.check || needs.om_check.result }}
           R_OM_SIMULATE: ${{ steps.om.outputs.simulate || needs.om_simulate.result }}
+          R_CONVERSION: ${{ needs.conversion_check.outputs.outcome || needs.conversion_check.result }}
           SCOPE: ${{ needs.keywords.outputs.scope }}
           AFFECTED_FLAG: ${{ needs.affected_models.outputs.changed_flag }}
           AFFECTED_CHECK: ${{ needs.affected_models.outputs.check }}
@@ -1114,6 +1172,7 @@ jobs:
             row "Style check (Dymola)" "$R_STYLE" informative
             row "Check models (OpenModelica)" "$R_OM_CHECK" informative
             row "Simulate models (OpenModelica)" "$R_OM_SIMULATE" informative
+            row "Conversion script" "$R_CONVERSION" informative
           )"
           if [ "$SCOPE" == "changed" ] && [ -n "$AFFECTED_FLAG" ]; then
             SCOPE_TEXT="Tested: the affected models only ($AFFECTED_CHECK to check, $AFFECTED_SIMULATE examples to simulate, see the job \"Affected models\"). The full CI (whole library) starts when a review is requested."
@@ -1141,6 +1200,12 @@ jobs:
               cat "$SUMMARY"
             else
               echo "No failed regression tests and no changed reference results in this run."
+            fi
+            # Conversion check of this run only (the folder in ci/result may be from an earlier run)
+            CONVERSION_SUMMARY="$RUNNER_TEMP/stage-results/conversion-check-result/conversion/conversion_summary.md"
+            if [ -s "$CONVERSION_SUMMARY" ]; then
+              echo ""
+              cat "$CONVERSION_SUMMARY"
             fi
             echo ""
             echo "All results: $PAGE_URL/$GITHUB_REF_NAME/index.html · [Workflow run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)"

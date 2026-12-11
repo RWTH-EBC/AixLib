@@ -41,6 +41,7 @@ The same names are used in the pull request comment and on the overview page.
 | Regression test (Dymola) | Compares the simulation results of the examples with their reference results | yes |
 | Style check (Dymola) | Style of the changed models | no, informative |
 | Naming guideline | Names in the changed files | no, informative |
+| Conversion script | Changes of the public interface that can break models of users, and a draft of the conversion script for them (see [Conversion script](#conversion-script)) | no, informative |
 | Check models (OpenModelica) | Checks the models with OpenModelica | no, informative |
 | Simulate models (OpenModelica) | Simulates the examples with OpenModelica | no, informative |
 | Create whitelists | Lists of models that fail in Dymola and are not tested; only with a commit keyword | – |
@@ -52,6 +53,9 @@ be merged even when they have findings (⚠️). They are still worth a look:
   their findings.
 - OpenModelica: AixLib is developed for Dymola, many models do not yet work in
   OpenModelica. These stages show which; please do not add new errors with your changes.
+- Conversion script: models of users may break with your changes. Add the conversion
+  (see [Conversion script](#conversion-script)) or explain in the pull request why none is
+  needed.
 
 ## What runs when
 
@@ -95,6 +99,30 @@ model names) are listed there as well; the full CI tests them.
   creates it again as above. Check the plots before you ask for a review.
 - After the CI pushed to your branch: **pull before you push again**.
 
+## Conversion script
+
+Users have models that use or extend AixLib classes. If a pull request removes or moves
+a class, removes a parameter or connector, or adds a parameter without default value,
+these models fail with the new version. A conversion script lets Dymola update them
+automatically when they are opened with the new version.
+
+The stage *Conversion script* compares the public interface with `main` (also for classes
+that inherit a change) and writes a **draft** of the script for the changes that the
+conversion script of the next version does not cover yet. The pull request comment shows
+the changes and the draft, the overview page links it. What to do:
+
+1. Open the draft, check every line and decide the `TODO` lines: e.g. keep a removed class
+   in `AixLib.Obsolete`, give a new parameter a default value, or replace a removed
+   parameter with `convertElement` if it was renamed.
+2. Save it as `AixLib/Resources/Scripts/ConvertAixLib_from_<old>_to_<new>.mos`, or add the
+   lines to this script if it exists already, and add the entry shown in the comment to the
+   conversion annotation of `AixLib/package.mo`.
+3. A change that needs no conversion is marked as handled by a comment in the script with
+   the class in quotes and the name, e.g. `// "AixLib.Fluid.X" port_c: no conversion needed`.
+
+The stage reads the Modelica code with a simple parser, not with a Modelica tool: it does
+not see e.g. a changed meaning of a parameter, and the draft is a starting point.
+
 ## Commit keywords
 
 Words in the commit message (exact words, anywhere in the message) start only some stages
@@ -104,7 +132,7 @@ or change the scope. In *Run workflow* they go into the field *ci_keywords*.
 |---|---|
 | `ci_full` | Full CI (whole library) |
 | `ci_changed_only` | Only the affected models, also in a manual run |
-| `ci_reference_check`, `ci_html`, `ci_style_check`, `ci_check_naming`, `ci_check`, `ci_simulate`, `ci_regression_test`, `ci_om_check`, `ci_om_simulate` | Only this stage |
+| `ci_reference_check`, `ci_html`, `ci_style_check`, `ci_check_naming`, `ci_check`, `ci_simulate`, `ci_regression_test`, `ci_om_check`, `ci_om_simulate`, `ci_conversion_check` | Only this stage |
 | `ci_create_model_whitelist`, `ci_create_example_whitelist` | Create and push the whitelist of models that fail the check / simulation in Dymola |
 
 Examples:
