@@ -186,9 +186,9 @@ record ZoneBaseRecord "Base record definition for zone records"
   // Heating and Cooling
   parameter Boolean withIdealThresholds=false
     "Sets if the threshold temperatures for ideal heater and cooler should be used" annotation(Dialog(tab="Energy Supply"));
-  parameter Boolean withFraRadConvHeatTransfer=false
-    "Sets if the heat transfer is seperated into radiative and convective heat transfer" annotation(Dialog(tab="Energy Supply"));
-  parameter Boolean withDampedHeatTransfer=false
+  parameter Boolean use_fraRad=false
+    "Sets if the heat transfer is separated into radiative and convective heat transfer" annotation(Dialog(tab="Energy Supply"));
+  parameter Boolean use_damTra=false
     "Sets if inert behaviour of thermal heat transfer is considered" annotation(Dialog(tab="Energy Supply"));
 
   // Heating
@@ -198,9 +198,9 @@ record ZoneBaseRecord "Base record definition for zone records"
   parameter Real KRHeat "Gain of heating controller" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
   parameter Modelica.Units.SI.Time TNHeat "Time constant of the heating controller" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
   parameter Modelica.Units.SI.Temperature TThresholdHeater "Threshold temperature below ideal heater is used" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and withIdealThresholds==true));
-  parameter Real FraRadHea(min=0,max=1)=0 "Fraction of heating transfer to radiation" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and withFraRadConvHeatTransfer==true));
-  parameter Real kDampedTransferHea=1 "Gain of PT1 for damped heating transfer" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and withDampedHeatTransfer==true));
-  parameter Modelica.Units.SI.Time TauDampedTransferHea=1 "Time constant of PT1 for damped heating transfer" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and withDampedHeatTransfer==true));
+  parameter Real FraRadHea(min=0,max=1)=0 "Fraction of heating transfer to radiation" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and use_fraRad==true));
+  parameter Real gainTraHea=1 "Gain of PT1 for damped heating transfer" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and use_damTra==true));
+  parameter Modelica.Units.SI.Time tauTraHea=1 "Time constant of PT1 for damped heating transfer" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and use_damTra==true));
 
   // Cooling
   parameter Boolean CoolerOn=true "Use chiller component" annotation(Dialog(tab="Energy Supply", group="Cooling"));
@@ -209,9 +209,9 @@ record ZoneBaseRecord "Base record definition for zone records"
   parameter Real KRCool "Gain of the cooling controller" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
   parameter Modelica.Units.SI.Time TNCool "Time constant of the cooling controller" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
   parameter Modelica.Units.SI.Temperature TThresholdCooler "Threshold temperature above ideal cooler is used" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and withIdealThresholds==true));
-  parameter Real FraRadCoo(min=0,max=1)=0 "Fraction of cooling transfer to radiation" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and withFraRadConvHeatTransfer==true));
-  parameter Real kDampedTransferCoo=1 "Gain of PT1 for damped cooling transfer" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and withDampedHeatTransfer==true));
-  parameter Modelica.Units.SI.Time TauDampedTransferCoo=1 "Time Constant of PT1 for damped cooling transfer" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and withDampedHeatTransfer==true));
+  parameter Real FraRadCoo(min=0,max=1)=0 "Fraction of cooling transfer to radiation" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and use_fraRad==true));
+  parameter Real gainTraCoo=1 "Gain of PT1 for damped cooling transfer" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and use_damTra==true));
+  parameter Modelica.Units.SI.Time tauTraCoo=1 "Time constant of PT1 for damped cooling transfer" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and use_damTra==true));
 
   // Initialization
   parameter Modelica.Units.SI.Temperature T_start "Initial temperature" annotation(Dialog(tab="Initialization"));

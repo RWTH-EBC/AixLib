@@ -124,9 +124,9 @@ model ThermalZoneHeaterCooler
     "Split additional internal gains into radiative an convective"
     annotation (Placement(transformation(extent={{66,-24},{54,-12}})));
 
-  Modelica.Blocks.Sources.Constant TsetHea(k=273.15 + 20)
+  Modelica.Blocks.Sources.Constant TSetHea(k=273.15 + 20)
     annotation (Placement(transformation(extent={{-90,-46},{-70,-26}})));
-  Modelica.Blocks.Sources.Constant TsetCool(k=273.15 + 24)
+  Modelica.Blocks.Sources.Constant TSetCoo(k=273.15 + 24)
     annotation (Placement(transformation(extent={{-90,-12},{-70,8}})));
 equation
   connect(weaDat.weaBus, thermalZone.weaBus) annotation (Line(
@@ -149,9 +149,9 @@ equation
     annotation (Line(points={{73,0},{67.2,0}},          color={0,0,127}));
   connect(sine.y, gain1.u) annotation (Line(points={{73,0},{70,0},{70,-18},{67.2,
           -18}}, color={0,0,127}));
-  connect(TsetHea.y, thermalZone.TSetHeat) annotation (Line(points={{-69,-36},{-16,
+  connect(TSetHea.y, thermalZone.TSetHeat) annotation (Line(points={{-69,-36},{-16,
           -36},{-16,1.2},{-9.6,1.2}}, color={0,0,127}));
-  connect(TsetCool.y, thermalZone.TSetCool) annotation (Line(points={{-69,-2},{-20,
+  connect(TSetCoo.y, thermalZone.TSetCool) annotation (Line(points={{-69,-2},{-20,
           -2},{-20,4},{-9.6,4}}, color={0,0,127}));
   annotation (Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
         coordinateSystem(preserveAspectRatio=false)),

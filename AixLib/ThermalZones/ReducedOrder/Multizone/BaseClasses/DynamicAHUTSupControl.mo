@@ -7,45 +7,40 @@ model DynamicAHUTSupControl
   parameter AixLib.DataBase.ThermalZones.ZoneBaseRecord zoneParam[numZones]
     "Records of zones";
 
-  parameter Boolean dynamicSetTempControlAHU=false
+  parameter Boolean dynTSupCtrAHU=false
     "Status of dynamic set Temperature control in AHU control depending on temperature in AHU after HRS";
 
-  parameter Modelica.Units.SI.Time Ti_PI_Heat(min=1) = 3600 "Time constant of heating PI controller" annotation (Dialog(enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.Time Ti_PI_Cool(min=1) = 3600 "Time constant of cooling PI controller" annotation (Dialog(enable=dynamicSetTempControlAHU));
+  parameter Modelica.Units.SI.Time timIntHea(min=1) = 3600 "Time constant of heating PI controller" annotation (Dialog(enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.Time timIntCoo(min=1) = 3600 "Time constant of cooling PI controller" annotation (Dialog(enable=dynTSupCtrAHU));
 
-  parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Offset_Heat(min=Modelica.Constants.eps) = 1
-    "Base air supply temperature increase when in heating mode" annotation (Dialog(enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Offset_Cool(min=Modelica.Constants.eps) = 1
-    "Base air supply temperature decrease when in cooling mode" annotation (Dialog(enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Heat_Max(min=Modelica.Constants.eps) = 5
-    "Maximum temperature difference of T_SUP for further heating power" annotation (Dialog(enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Cool_Max(min=Modelica.Constants.eps) = 5
-    "Maximum temperature difference of T_SUP for further cooling power" annotation (Dialog(enable=dynamicSetTempControlAHU));
+  parameter Modelica.Units.SI.TemperatureDifference dTSupBasHea(min=Modelica.Constants.eps) = 1
+    "Base air supply temperature increase when in heating mode" annotation (Dialog(enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.TemperatureDifference dTSupBasCoo(min=Modelica.Constants.eps) = 1
+    "Base air supply temperature decrease when in cooling mode" annotation (Dialog(enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.TemperatureDifference dTSupHeaMax(min=Modelica.Constants.eps) = 5
+    "Maximum temperature difference of T_SUP for further heating power" annotation (Dialog(enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.TemperatureDifference dTSupCooMax(min=Modelica.Constants.eps) = 5
+    "Maximum temperature difference of T_SUP for further cooling power" annotation (Dialog(enable=dynTSupCtrAHU));
 
-  parameter Modelica.Units.SI.Temperature T_Treshold_Heating_AHU(min=273.15)=290.15
-    "Temperature after HRS in AHU over which there should be no ahu heating
-        for temperature reasons (humidification/dehumidification still possible)"
-                                                                                 annotation (Dialog(enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.Temperature T_Treshold_Cooling_AHU(min=273.15)=294.15
-        "Temperature after HRS in AHU under which there should be no ahu cooling
-        for temperature reasons (humidification/dehumidification still possible)"
-                                                                                 annotation (Dialog(enable=dynamicSetTempControlAHU));
+  parameter Modelica.Units.SI.Temperature TThrHeaAHU(min=273.15)=290.15
+    "Temperature after HRS in AHU above which there is no AHU heating for temperature reasons (humidification/dehumidification still possible)"
+    annotation (Dialog(enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.Temperature TThrCooAHU(min=273.15)=294.15
+    "Temperature after HRS in AHU below which there is no AHU cooling for temperature reasons (humidification/dehumidification still possible)"
+    annotation (Dialog(enable=dynTSupCtrAHU));
 
-  Boolean OnOff;
-  Boolean HeatingCooling;
-
-  Modelica.Blocks.Interfaces.RealOutput Tset_AHU_Out(
-    each final quantity="ThermodynamicTemperature",
-    each final unit="K",
-    each displayUnit="degC",
-    each min=0)
+  Modelica.Blocks.Interfaces.RealOutput TSetAHUOut(
+    final quantity="ThermodynamicTemperature",
+    final unit="K",
+    displayUnit="degC",
+    min=0) "Adjusted set temperature of AHU supply air"
     annotation (Placement(transformation(extent={{-100,-20},{-140,20}}),
         iconTransformation(extent={{-100,-20},{-140,20}})));
-  Modelica.Blocks.Interfaces.RealInput Tset_AHU_In(
-    each final quantity="ThermodynamicTemperature",
-    each final unit="K",
-    each displayUnit="degC",
-    each min=0)
+  Modelica.Blocks.Interfaces.RealInput TSetAHUIn(
+    final quantity="ThermodynamicTemperature",
+    final unit="K",
+    displayUnit="degC",
+    min=0) "Original set temperature of AHU supply air"
     annotation (Placement(transformation(
         extent={{20,20},{-20,-20}},
         rotation=0,
@@ -58,7 +53,8 @@ model DynamicAHUTSupControl
     each final quantity="ThermodynamicTemperature",
     each final unit="K",
     each displayUnit="degC",
-    each min=0)                                     annotation (Placement(
+    each min=0) "Set temperatures for cooling of zones"
+                                                    annotation (Placement(
         transformation(
         extent={{20,20},{-20,-20}},
         rotation=270,
@@ -68,71 +64,73 @@ model DynamicAHUTSupControl
         origin={-40,-120})));
   Modelica.Blocks.Math.Add add
     annotation (Placement(transformation(extent={{-82,6},{-94,-6}})));
-  AixLib.Controls.Continuous.LimPID PI_AHU_Cool(
-    k=max(0.1*dT_SUP_Cool_Max, Modelica.Constants.eps),
-    yMax=max((dT_SUP_Cool_Max - dT_SUP_Offset_Cool), Modelica.Constants.eps),
+  AixLib.Controls.Continuous.LimPID PICoo(
+    k=max(0.1*dTSupCooMax, Modelica.Constants.eps),
+    yMax=max((dTSupCooMax - dTSupBasCoo), Modelica.Constants.eps),
     yMin=0,
     controllerType=Modelica.Blocks.Types.SimpleController.PI,
-    Ti=max(Ti_PI_Cool, 1),
+    Ti=max(timIntCoo, 1),
     Td=0.1,
     reverseActing=false,
     reset=AixLib.Types.Reset.Parameter,
     y_reset=0)
             annotation (Placement(transformation(extent={{0,-40},{-20,-60}})));
-  AixLib.Controls.Continuous.LimPID PI_AHU_Heat(
-    k=max(0.1*dT_SUP_Heat_Max, Modelica.Constants.eps),
-    yMax=max(dT_SUP_Heat_Max - dT_SUP_Offset_Heat, Modelica.Constants.eps),
+  AixLib.Controls.Continuous.LimPID PIHea(
+    k=max(0.1*dTSupHeaMax, Modelica.Constants.eps),
+    yMax=max(dTSupHeaMax - dTSupBasHea, Modelica.Constants.eps),
     yMin=0,
     controllerType=Modelica.Blocks.Types.SimpleController.PI,
-    Ti=max(Ti_PI_Heat, 1),
+    Ti=max(timIntHea, 1),
     Td=0.1,
     reset=AixLib.Types.Reset.Parameter,
     y_reset=0)
             annotation (Placement(transformation(extent={{0,40},{-20,60}})));
-  Modelica.Blocks.Math.Gain gainHeat(k=1)
+  Modelica.Blocks.Math.Gain gaiHea(k=1)
     annotation (Placement(transformation(extent={{-28,44},{-40,56}})));
-  Modelica.Blocks.Logical.Switch switchOff
+  Modelica.Blocks.Logical.Switch swiOff
     annotation (Placement(transformation(extent={{-12,-8},{-28,8}})));
   Modelica.Blocks.Sources.Constant const6(k=0)
     annotation (Placement(transformation(extent={{-44,-12},{-36,-4}})));
-  Modelica.Blocks.Sources.BooleanExpression booleanExpressionOnOff(y=OnOff)
+  Modelica.Blocks.Sources.BooleanExpression booExpOnOff(y=(notHysHea.y or
+        hysCoo.y) and (dTCooMax.yMax > dTHeaMax.yMin or dTCooMax.yMax <
+        dTHeaMax.yMin)) "True if supply temperature control is active"
     annotation (Placement(transformation(extent={{86,-20},{76,-8}})));
-  Modelica.Blocks.Logical.Switch switchHeatingCooling
+  Modelica.Blocks.Logical.Switch swiHeaCoo
     annotation (Placement(transformation(extent={{22,-8},{6,8}})));
-  Modelica.Blocks.Logical.Switch switchOnOff
+  Modelica.Blocks.Logical.Switch swiOnOff
     annotation (Placement(transformation(extent={{-58,-8},{-74,8}})));
-  Modelica.Blocks.Sources.BooleanConstant booleanConstant(k=
-        dynamicSetTempControlAHU)
+  Modelica.Blocks.Sources.BooleanConstant booCon(k=dynTSupCtrAHU)
     annotation (Placement(transformation(extent={{-70,-34},{-58,-22}})));
-  Utilities.Logical.DynamicHysteresis HysteresisHeating
+  AixLib.Utilities.Logical.DynamicHysteresis hysHea
     annotation (Placement(transformation(extent={{80,60},{60,40}})));
-  Modelica.Blocks.Sources.Constant const5(k=T_Treshold_Heating_AHU)
+  Modelica.Blocks.Sources.Constant const5(k=TThrHeaAHU)
     annotation (Placement(transformation(extent={{34,74},{46,86}})));
-  Utilities.Logical.DynamicHysteresis HysteresisCooling
+  AixLib.Utilities.Logical.DynamicHysteresis hysCoo
     annotation (Placement(transformation(extent={{80,-60},{60,-40}})));
-  Modelica.Blocks.Sources.Constant const7(k=T_Treshold_Cooling_AHU)
+  Modelica.Blocks.Sources.Constant const7(k=TThrCooAHU)
     annotation (Placement(transformation(extent={{46,-92},{58,-80}})));
   Modelica.Blocks.Math.Add add2(k1=+1, k2=-1) annotation (Placement(
         transformation(
         extent={{5,5},{-5,-5}},
         rotation=-90,
         origin={75,-71})));
-  Modelica.Blocks.Sources.RealExpression realExpression(y=(
-        T_Treshold_Cooling_AHU - T_Treshold_Heating_AHU)/4)
+  Modelica.Blocks.Sources.RealExpression reaExp(y=(TThrCooAHU - TThrHeaAHU)/4)
     annotation (Placement(transformation(extent={{160,-10},{140,10}})));
   Modelica.Blocks.Math.Add add3(k1=+1, k2=+1) annotation (Placement(
         transformation(
         extent={{-5,-5},{5,5}},
         rotation=-90,
         origin={67,71})));
-  Modelica.Blocks.Sources.BooleanExpression booleanExpressionHeatingCooling(y=
-        HeatingCooling)
+  Modelica.Blocks.Sources.BooleanExpression booExpHeaCoo(y=notHysHea.y and ((
+        dTCooMax.yMax > dTHeaMax.yMin and not hysCoo.y) or dTCooMax.yMax <
+        dTHeaMax.yMin)) "True if in heating mode, false if in cooling mode"
     annotation (Placement(transformation(extent={{46,-6},{36,6}})));
   Modelica.Blocks.Interfaces.RealInput TSetHeat[numZones](
     each final quantity="ThermodynamicTemperature",
     each final unit="K",
     each displayUnit="degC",
-    each min=0)                                     annotation (Placement(
+    each min=0) "Set temperatures for heating of zones"
+                                                    annotation (Placement(
         transformation(
         extent={{20,20},{-20,-20}},
         rotation=270,
@@ -140,205 +138,183 @@ model DynamicAHUTSupControl
         extent={{20,-20},{-20,20}},
         rotation=270,
         origin={40,-120})));
-  Modelica.Blocks.MathBoolean.Not NotHysteresisHeating
+  Modelica.Blocks.MathBoolean.Not notHysHea
     annotation (Placement(transformation(extent={{46,54},{38,62}})));
-  Modelica.Blocks.Math.Add dT_Cool[numZones](each k1=+1, each k2=-1) annotation (
+  Modelica.Blocks.Math.Add dTCoo[numZones](each k1=+1, each k2=-1) annotation (
       Placement(transformation(
         extent={{5,-5},{-5,5}},
         rotation=0,
         origin={39,-29})));
-  Modelica.Blocks.Math.Add dT_Heat[numZones](each k1=+1, each k2=-1) annotation (
+  Modelica.Blocks.Math.Add dTHea[numZones](each k1=+1, each k2=-1) annotation (
       Placement(transformation(
         extent={{5,-5},{-5,5}},
         rotation=0,
         origin={39,29})));
-  Modelica.Blocks.Sources.RealExpression T_Max_Overheated_Zone(y=Tmeasure[
-        dT_Cool_Max.iMax])
+  Modelica.Blocks.Sources.RealExpression TZonOveHea(y=TMea[dTCooMax.indMax])
+    "Temperature of the most overheated zone"
     annotation (Placement(transformation(extent={{120,-60},{100,-40}})));
-  Utilities.Math.MinMax dT_Cool_Max(nu=numZones)
+  AixLib.Utilities.Math.MinMax dTCooMax(nu=numZones)
     annotation (Placement(transformation(extent={{4,-34},{-6,-24}})));
-  Utilities.Math.MinMax dT_Heat_Max(nu=numZones)
+  AixLib.Utilities.Math.MinMax dTHeaMax(nu=numZones)
     annotation (Placement(transformation(extent={{4,24},{-6,34}})));
-  Modelica.Blocks.Sources.RealExpression T_Max_Undercooled_Zone(y=Tmeasure[
-        dT_Heat_Max.iMin])
+  Modelica.Blocks.Sources.RealExpression TZonUndCoo(y=TMea[dTHeaMax.indMin])
+    "Temperature of the most undercooled zone"
     annotation (Placement(transformation(extent={{120,40},{100,60}})));
   Modelica.Blocks.Sources.Constant const1(k=0)
     annotation (Placement(transformation(extent={{18,-54},{10,-46}})));
   Modelica.Blocks.Sources.Constant const2(k=0)
     annotation (Placement(transformation(extent={{18,46},{10,54}})));
-  Modelica.Blocks.Logical.Switch switchHeatingCoolingOffset
+  Modelica.Blocks.Logical.Switch swiHeaCooBas
     annotation (Placement(transformation(extent={{-6,72},{-22,88}})));
-  Modelica.Blocks.Sources.Constant dT_SUP_Cool(k=-dT_SUP_Offset_Cool)
+  Modelica.Blocks.Sources.Constant dTBasCoo(k=-dTSupBasCoo)
     annotation (Placement(transformation(extent={{14,70},{6,78}})));
-  Modelica.Blocks.Sources.Constant dT_Offset_Heat(k=dT_SUP_Offset_Heat)
+  Modelica.Blocks.Sources.Constant dTBasHea(k=dTSupBasHea)
     annotation (Placement(transformation(extent={{14,82},{6,90}})));
-  Modelica.Blocks.Math.Add dT_Offset(k1=+1, k2=+1) annotation (Placement(
+  Modelica.Blocks.Math.Add dTBas(k1=+1, k2=+1) annotation (Placement(
         transformation(
         extent={{4,-4},{-4,4}},
         rotation=0,
         origin={-2,12})));
-  Modelica.Blocks.Interfaces.RealInput Tmeasure[numZones](
+  Modelica.Blocks.Interfaces.RealInput TMea[numZones](
     each final quantity="ThermodynamicTemperature",
     each final unit="K",
     each displayUnit="degC",
-    each min=0) annotation (Placement(transformation(
+    each min=0) "Measured air temperatures of zones"
+                annotation (Placement(transformation(
         extent={{20,20},{-20,-20}},
         rotation=0,
         origin={100,0}), iconTransformation(
         extent={{-20,-20},{20,20}},
         rotation=180,
         origin={120,-48})));
-  Modelica.Blocks.Logical.Or OrResetHeat
+  Modelica.Blocks.Logical.Or orResHea
     annotation (Placement(transformation(extent={{46,38},{36,48}})));
-  Modelica.Blocks.Logical.Or OrResetCool
+  Modelica.Blocks.Logical.Or orResCoo
     annotation (Placement(transformation(extent={{36,-48},{26,-58}})));
-  Modelica.Blocks.MathBoolean.RisingEdge rising2
+  Modelica.Blocks.MathBoolean.RisingEdge risEdg2
     annotation (Placement(transformation(extent={{66,6},{58,14}})));
-  Modelica.Blocks.MathBoolean.RisingEdge rising1
+  Modelica.Blocks.MathBoolean.RisingEdge risEdg1
     annotation (Placement(transformation(extent={{32,54},{24,62}})));
-  Modelica.Blocks.MathBoolean.RisingEdge rising3
+  Modelica.Blocks.MathBoolean.RisingEdge risEdg3
     annotation (Placement(transformation(extent={{54,-58},{46,-50}})));
-  Modelica.Blocks.Math.Gain gainHeat1(k=-1)
+  Modelica.Blocks.Math.Gain gaiHea1(k=-1)
     annotation (Placement(transformation(extent={{-28,-56},{-40,-44}})));
 equation
-
-  if not NotHysteresisHeating.y and not HysteresisCooling.y then
-    OnOff = false;
-    HeatingCooling = false;
-  elseif dT_Cool_Max.yMax > dT_Heat_Max.yMin and HysteresisCooling.y then
-    HeatingCooling = false;
-    OnOff = true;
-  elseif dT_Cool_Max.yMax > dT_Heat_Max.yMin and NotHysteresisHeating.y then
-    HeatingCooling = true;
-    OnOff = true;
-  elseif dT_Cool_Max.yMax < dT_Heat_Max.yMin and NotHysteresisHeating.y then
-    HeatingCooling = true;
-    OnOff = true;
-  elseif dT_Cool_Max.yMax < dT_Heat_Max.yMin and HysteresisCooling.y then
-    HeatingCooling = false;
-    OnOff = true;
-  else
-    OnOff = false;
-    HeatingCooling = false;
-  end if;
-
-  for i in 1:numZones loop
-    connect(dT_Heat[i].y, dT_Heat_Max.u[i]);
-    connect(dT_Cool[i].y, dT_Cool_Max.u[i]);
-  end for;
-
-
-  connect(Tset_AHU_In, add.u2) annotation (Line(points={{100,100},{100,98},{84,98},
+  connect(dTHea.y, dTHeaMax.u) annotation (Line(points={{33.5,29},{5,29}},
+        color={0,0,127}));
+  connect(dTCoo.y, dTCooMax.u) annotation (Line(points={{33.5,-29},{5,-29}},
+        color={0,0,127}));
+  connect(TSetAHUIn, add.u2) annotation (Line(points={{100,100},{100,98},{84,98},
           {84,100},{-78,100},{-78,4},{-80.8,4},{-80.8,3.6}},
                        color={0,0,127}));
-  connect(add.y, Tset_AHU_Out)
+  connect(add.y, TSetAHUOut)
     annotation (Line(points={{-94.6,0},{-120,0}},
                                                 color={0,0,127}));
-  connect(PI_AHU_Heat.y,gainHeat.u)
+  connect(PIHea.y,gaiHea.u)
     annotation (Line(points={{-21,50},{-26.8,50}},
                                                 color={0,0,127}));
-  connect(const6.y,switchOff. u3)
+  connect(const6.y,swiOff. u3)
     annotation (Line(points={{-35.6,-8},{-32,-8},{-32,-12},{-6,-12},{-6,-6.4},{
           -10.4,-6.4}},                            color={0,0,127}));
-  connect(booleanExpressionOnOff.y,switchOff. u2)
+  connect(booExpOnOff.y,swiOff. u2)
     annotation (Line(points={{75.5,-14},{-4,-14},{-4,0},{-10.4,0}},
                                                  color={255,0,255}));
-  connect(const6.y,switchOnOff. u3) annotation (Line(points={{-35.6,-8},{-32,-8},
+  connect(const6.y,swiOnOff. u3) annotation (Line(points={{-35.6,-8},{-32,-8},
           {-32,-16},{-54,-16},{-54,-6.4},{-56.4,-6.4}},
                                            color={0,0,127}));
-  connect(booleanConstant.y,switchOnOff. u2) annotation (Line(points={{-57.4,-28},
+  connect(booCon.y,swiOnOff. u2) annotation (Line(points={{-57.4,-28},
           {-52,-28},{-52,0},{-56.4,0}},
         color={255,0,255}));
   connect(const7.y,add2. u1) annotation (Line(points={{58.6,-86},{72,-86},{72,-77}},
                  color={0,0,127}));
-  connect(realExpression.y,add2. u2) annotation (Line(points={{139,0},{130,0},{130,
+  connect(reaExp.y,add2. u2) annotation (Line(points={{139,0},{130,0},{130,
           -84},{78,-84},{78,-77}},   color={0,0,127}));
   connect(const5.y,add3. u2)
     annotation (Line(points={{46.6,80},{64,80},{64,77}},    color={0,0,127}));
-  connect(realExpression.y,add3. u1) annotation (Line(points={{139,0},{130,0},{130,
+  connect(reaExp.y,add3. u1) annotation (Line(points={{139,0},{130,0},{130,
           80},{70,80},{70,77}},   color={0,0,127}));
-  connect(booleanExpressionHeatingCooling.y, switchHeatingCooling.u2)
+  connect(booExpHeaCoo.y, swiHeaCoo.u2)
     annotation (Line(points={{35.5,0},{23.6,0}}, color={255,0,255}));
-  connect(gainHeat.y,switchHeatingCooling. u1) annotation (Line(points={{-40.6,50},
+  connect(gaiHea.y,swiHeaCoo. u1) annotation (Line(points={{-40.6,50},
           {-44,50},{-44,22},{28,22},{28,6},{23.6,6},{23.6,6.4}},
                                                    color={0,0,127}));
-  connect(add3.y, HysteresisHeating.uHigh)
+  connect(add3.y, hysHea.uHigh)
     annotation (Line(points={{67,65.5},{67,62}}, color={0,0,127}));
-  connect(const5.y, HysteresisHeating.uLow) annotation (Line(points={{46.6,80},{
+  connect(const5.y, hysHea.uLow) annotation (Line(points={{46.6,80},{
           64,80},{64,82},{75,82},{75,62}}, color={0,0,127}));
-  connect(add2.y, HysteresisCooling.uLow)
+  connect(add2.y, hysCoo.uLow)
     annotation (Line(points={{75,-65.5},{75,-62}}, color={0,0,127}));
-  connect(const7.y, HysteresisCooling.uHigh) annotation (Line(points={{58.6,-86},
+  connect(const7.y, hysCoo.uHigh) annotation (Line(points={{58.6,-86},
           {66,-86},{66,-62},{67,-62}}, color={0,0,127}));
-  connect(HysteresisHeating.y, NotHysteresisHeating.u) annotation (Line(points={
+  connect(hysHea.y, notHysHea.u) annotation (Line(points={
           {59,50},{52,50},{52,58},{47.6,58}}, color={255,0,255}));
-  connect(switchOnOff.y, add.u1) annotation (Line(points={{-74.8,0},{-78,0},{-78,
+  connect(swiOnOff.y, add.u1) annotation (Line(points={{-74.8,0},{-78,0},{-78,
           -3.6},{-80.8,-3.6}}, color={0,0,127}));
-  connect(TSetHeat, dT_Heat.u2) annotation (Line(points={{30,-120},{30,-42},{50,
+  connect(TSetHeat, dTHea.u2) annotation (Line(points={{30,-120},{30,-42},{50,
           -42},{50,26},{45,26}}, color={0,0,127}));
-  connect(dT_Cool_Max.yMax, PI_AHU_Cool.u_m) annotation (Line(points={{-6.5,-26},
+  connect(dTCooMax.yMax, PICoo.u_m) annotation (Line(points={{-6.5,-26},
           {-10,-26},{-10,-38}}, color={0,0,127}));
-  connect(dT_Heat_Max.yMin, PI_AHU_Heat.u_m)
+  connect(dTHeaMax.yMin, PIHea.u_m)
     annotation (Line(points={{-6.5,26},{-10,26},{-10,38}}, color={0,0,127}));
-  connect(T_Max_Undercooled_Zone.y, HysteresisHeating.u)
+  connect(TZonUndCoo.y, hysHea.u)
     annotation (Line(points={{99,50},{82,50}}, color={0,0,127}));
-  connect(T_Max_Overheated_Zone.y, HysteresisCooling.u)
+  connect(TZonOveHea.y, hysCoo.u)
     annotation (Line(points={{99,-50},{82,-50}}, color={0,0,127}));
-  connect(const1.y, PI_AHU_Cool.u_s)
+  connect(const1.y, PICoo.u_s)
     annotation (Line(points={{9.6,-50},{2,-50}}, color={0,0,127}));
-  connect(const2.y, PI_AHU_Heat.u_s)
+  connect(const2.y, PIHea.u_s)
     annotation (Line(points={{9.6,50},{2,50}}, color={0,0,127}));
-  connect(booleanExpressionHeatingCooling.y, switchHeatingCoolingOffset.u2)
+  connect(booExpHeaCoo.y, swiHeaCooBas.u2)
     annotation (Line(points={{35.5,0},{30,0},{30,50},{20,50},{20,80},{-4.4,80}},
         color={255,0,255}));
-  connect(dT_SUP_Cool.y, switchHeatingCoolingOffset.u3)
+  connect(dTBasCoo.y, swiHeaCooBas.u3)
     annotation (Line(points={{5.6,74},{6,73.6},{-4.4,73.6}}, color={0,0,127}));
-  connect(dT_Offset_Heat.y, switchHeatingCoolingOffset.u1)
+  connect(dTBasHea.y, swiHeaCooBas.u1)
     annotation (Line(points={{5.6,86},{6,86.4},{-4.4,86.4}}, color={0,0,127}));
-  connect(switchHeatingCooling.y, dT_Offset.u2) annotation (Line(points={{5.2,0},
+  connect(swiHeaCoo.y, dTBas.u2) annotation (Line(points={{5.2,0},
           {4,0},{4,10},{2,10},{2,9.6},{2.8,9.6}}, color={0,0,127}));
-  connect(dT_Offset.y, switchOff.u1) annotation (Line(points={{-6.4,12},{-8,12},
+  connect(dTBas.y, swiOff.u1) annotation (Line(points={{-6.4,12},{-8,12},
           {-8,6.4},{-10.4,6.4}}, color={0,0,127}));
-  connect(switchHeatingCoolingOffset.y, dT_Offset.u1) annotation (Line(points={{
+  connect(swiHeaCooBas.y, dTBas.u1) annotation (Line(points={{
           -22.8,80},{-48,80},{-48,20},{8,20},{8,14.4},{2.8,14.4}}, color={0,0,127}));
-  connect(TSetCool, dT_Cool.u2) annotation (Line(points={{-30,-120},{-30,-94},{28,
+  connect(TSetCool, dTCoo.u2) annotation (Line(points={{-30,-120},{-30,-94},{28,
           -94},{28,-40},{48,-40},{48,-32},{45,-32}},    color={0,0,127}));
-  connect(Tmeasure, dT_Cool.u1) annotation (Line(points={{100,0},{52,0},{52,-26},
+  connect(TMea, dTCoo.u1) annotation (Line(points={{100,0},{52,0},{52,-26},
           {45,-26}}, color={0,0,127}));
-  connect(Tmeasure, dT_Heat.u1) annotation (Line(points={{100,0},{52,0},{52,32},
+  connect(TMea, dTHea.u1) annotation (Line(points={{100,0},{52,0},{52,32},
           {45,32}}, color={0,0,127}));
-  connect(switchOff.y, switchOnOff.u1) annotation (Line(points={{-28.8,0},{-40,0},
+  connect(swiOff.y, swiOnOff.u1) annotation (Line(points={{-28.8,0},{-40,0},
           {-40,6.4},{-56.4,6.4}}, color={0,0,127}));
-  connect(OrResetHeat.y, PI_AHU_Heat.trigger) annotation (Line(points={{35.5,43},
+  connect(orResHea.y, PIHea.trigger) annotation (Line(points={{35.5,43},
           {22,43},{22,38},{-2,38}}, color={255,0,255}));
-  connect(OrResetCool.y, PI_AHU_Cool.trigger) annotation (Line(points={{25.5,
+  connect(orResCoo.y, PICoo.trigger) annotation (Line(points={{25.5,
           -53},{25.5,-52},{22,-52},{22,-38},{-2,-38}}, color={255,0,255}));
-  connect(booleanExpressionOnOff.y, rising2.u) annotation (Line(points={{75.5,
+  connect(booExpOnOff.y, risEdg2.u) annotation (Line(points={{75.5,
           -14},{72,-14},{72,10},{67.6,10}}, color={255,0,255}));
-  connect(NotHysteresisHeating.y, rising1.u)
+  connect(notHysHea.y, risEdg1.u)
     annotation (Line(points={{37.2,58},{33.6,58}}, color={255,0,255}));
-  connect(rising1.y, OrResetHeat.u1) annotation (Line(points={{23.2,58},{22,58},
+  connect(risEdg1.y, orResHea.u1) annotation (Line(points={{23.2,58},{22,58},
           {22,52},{50,52},{50,42},{47,42},{47,43}}, color={255,0,255}));
-  connect(HysteresisCooling.y, rising3.u) annotation (Line(points={{59,-50},{
+  connect(hysCoo.y, risEdg3.u) annotation (Line(points={{59,-50},{
           55.6,-50},{55.6,-54}}, color={255,0,255}));
-  connect(rising3.y, OrResetCool.u1) annotation (Line(points={{45.2,-54},{44,
+  connect(risEdg3.y, orResCoo.u1) annotation (Line(points={{45.2,-54},{44,
           -54},{44,-53},{37,-53}}, color={255,0,255}));
-  connect(rising2.y, OrResetHeat.u2) annotation (Line(points={{57.2,10},{54,10},
+  connect(risEdg2.y, orResHea.u2) annotation (Line(points={{57.2,10},{54,10},
           {54,39},{47,39}}, color={255,0,255}));
-  connect(rising2.y, OrResetCool.u2) annotation (Line(points={{57.2,10},{54,10},
+  connect(risEdg2.y, orResCoo.u2) annotation (Line(points={{57.2,10},{54,10},
           {54,-46},{42,-46},{42,-49},{37,-49}}, color={255,0,255}));
-  connect(gainHeat1.y, switchHeatingCooling.u3) annotation (Line(points={{-40.6,
+  connect(gaiHea1.y, swiHeaCoo.u3) annotation (Line(points={{-40.6,
           -50},{-44,-50},{-44,-20},{28,-20},{28,-6.4},{23.6,-6.4}}, color={0,0,
           127}));
-  connect(PI_AHU_Cool.y, gainHeat1.u)
+  connect(PICoo.y, gaiHea1.u)
     annotation (Line(points={{-21,-50},{-26.8,-50}}, color={0,0,127}));
 
   annotation (Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
         coordinateSystem(preserveAspectRatio=false)),
     Documentation(info="<html>
-    <p>Model that may dynamically control the air supply temperature of the air handling unit 
-    to support cooling in thermal zones in the <a href=\"AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped\">AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped</a>.</p>
-<p>Control paramaters need to be adjusted accordingly.</p>
+    <p>Model that may dynamically control the air supply temperature of the air handling unit
+    to support heating or cooling in thermal zones in the <a href=\"AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped\">AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped</a>.</p>
+<p>Control parameters need to be adjusted accordingly.</p>
 </html>", revisions="<html>
 <ul>
 <li>January, 2026 by Jonatan Höpp:<br/>

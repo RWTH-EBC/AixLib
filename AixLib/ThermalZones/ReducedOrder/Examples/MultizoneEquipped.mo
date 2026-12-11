@@ -19,8 +19,8 @@ model MultizoneEquipped "Illustrates the use of MultizoneEquipped"
     use_moisture_balance=true,
     internalGainsMode=1,
     recOrSep=true,
-    dynamicVolumeFlowControlAHU=false,
-    dynamicSetTempControlAHU=false,
+    dynVFloCtrAHU=false,
+    dynTSupCtrAHU=false,
     redeclare model AHUMod =
         AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.NoModularAHU,
     heatAHU=true,
@@ -28,7 +28,7 @@ model MultizoneEquipped "Illustrates the use of MultizoneEquipped"
     dehuAHU=true,
     huAHU=true,
     BPFDehuAHU=0.2,
-    heatRecoveryAHU=true,
+    heaRecAHU=true,
     effFanAHU_sup=0.7,
     effFanAHU_eta=0.7,
     effHRSAHU_enabled=0.8,
@@ -94,7 +94,7 @@ model MultizoneEquipped "Illustrates the use of MultizoneEquipped"
         "modelica://AixLib/Resources/LowOrder_ExampleData/AHU_Input_6Zone_SIA_4Columns.txt"))
     "Boundary conditions for air handling unit"
     annotation (Placement(transformation(extent={{-64,-6},{-48,10}})));
-  Modelica.Blocks.Sources.CombiTimeTable tableTSetHeat(
+  Modelica.Blocks.Sources.CombiTimeTable tabTSetHea(
     tableOnFile=true,
     tableName="Tset",
     extrapolation=Modelica.Blocks.Types.Extrapolation.Periodic,
@@ -103,7 +103,7 @@ model MultizoneEquipped "Illustrates the use of MultizoneEquipped"
     columns=2:6) "Set points for heater"
     annotation (Placement(transformation(extent={{72,-66},{56,-50}})));
 
-  Modelica.Blocks.Sources.CombiTimeTable tableTSetCool(
+  Modelica.Blocks.Sources.CombiTimeTable tabTSetCoo(
     tableOnFile=true,
     tableName="Tset",
     extrapolation=Modelica.Blocks.Types.Extrapolation.Periodic,
@@ -139,9 +139,9 @@ equation
                                                             color={191,0,0}));
   connect(tableAHU.y, multizone.AHU)
     annotation (Line(points={{-47.2,2},{14,2},{33,2}}, color={0,0,127}));
-  connect(tableTSetHeat.y, multizone.TSetHeat) annotation (Line(points={{55.2,
+  connect(tabTSetHea.y, multizone.TSetHeat) annotation (Line(points={{55.2,
           -58},{36.8,-58},{36.8,-9}}, color={0,0,127}));
-  connect(tableTSetCool.y, multizone.TSetCool) annotation (Line(points={{57.2,
+  connect(tabTSetCoo.y, multizone.TSetCool) annotation (Line(points={{57.2,
           -82},{34.6,-82},{34.6,-9}}, color={0,0,127}));
   annotation (Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
         coordinateSystem(preserveAspectRatio=false)),

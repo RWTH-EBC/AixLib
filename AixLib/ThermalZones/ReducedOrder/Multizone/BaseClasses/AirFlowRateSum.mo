@@ -8,7 +8,7 @@ block AirFlowRateSum
     "Profile or occupancy as control value for AHU" annotation(choices(
     choice =  false "Relative Occupation",choice = true "Profile",
     radioButtons = true));
-  parameter Boolean dynamicControl = false
+  parameter Boolean dynCtr = false
     "Wether to use dynamic ventilation control depending on room temperature";
   parameter AixLib.DataBase.ThermalZones.ZoneBaseRecord zoneParam[dimension]
     "Records of zones";
@@ -37,7 +37,7 @@ protected
   Real airFlowVector[dimension]
     "Sum of air flow in the zones";
 equation
-  if dynamicControl then
+  if dynCtr then
     airFlowVector * 3600 = zoneParam.maxAHU .* setAHU .* zoneParam.AZone;
   elseif withProfile then
     airFlowVector * 3600 =((zoneParam.minAHU + (zoneParam.maxAHU - zoneParam.minAHU)

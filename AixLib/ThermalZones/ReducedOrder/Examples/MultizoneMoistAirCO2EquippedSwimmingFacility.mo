@@ -28,7 +28,7 @@ model MultizoneMoistAirCO2EquippedSwimmingFacility
     dehuAHU=true,
     huAHU=true,
     BPFDehuAHU=0.2,
-    heatRecoveryAHU=false,
+    heaRecAHU=false,
     effFanAHU_sup=0.7,
     effFanAHU_eta=0.7,
     effHRSAHU_enabled=0.8,

@@ -28,7 +28,7 @@ model MultizoneEquipped
   parameter Real BPFDehuAHU(max=1, min=0)
     "By-pass factor of cooling coil during dehumidification"
     annotation (Dialog(tab="AirHandlingUnit", group="Settings AHU Value"));
-  parameter Boolean heatRecoveryAHU=true
+  parameter Boolean heaRecAHU=true
     "Status of Heat Recovery System of AHU"
     annotation (
     Dialog(tab="AirHandlingUnit", group="AHU Modes"), choices(checkBox=true));
@@ -36,37 +36,35 @@ model MultizoneEquipped
     "Wether to control relative (true) or absolute humidity (false) in AHU"
     annotation (
     Dialog(tab="AirHandlingUnit", group="AHU Modes"), choices(checkBox=true));
-  parameter Boolean dynamicVolumeFlowControlAHU=false
+  parameter Boolean dynVFloCtrAHU=false
     "Status of dynamic AHU control depending on room temperature" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control"));
-  parameter Boolean dynamicSetTempControlAHU=false
+  parameter Boolean dynTSupCtrAHU=false
     "Status of dynamic set Temperature control in AHU control depending on temperature in AHU after HRS" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control"));
 
-  parameter Real gain_V_flow_Heat_Max=2
-    "Maximum volume flow gain for further heating power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
-  parameter Real gain_V_flow_Cool_Max = 2
-    "Maximum volume flow gain for further cooling power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
-  parameter Modelica.Units.SI.Time Ti_PI_Heat_V_flow = 300 "Time constant of heating PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
-  parameter Modelica.Units.SI.Time Ti_PI_Cool_V_flow = 300 "Time constant of cooling PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynamicVolumeFlowControlAHU));
+  parameter Real gainVFloHeaMax=2
+    "Maximum volume flow gain for further heating power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynVFloCtrAHU));
+  parameter Real gainVFloCooMax = 2
+    "Maximum volume flow gain for further cooling power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynVFloCtrAHU));
+  parameter Modelica.Units.SI.Time timIntHeaVFlo = 300 "Time constant of heating PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynVFloCtrAHU));
+  parameter Modelica.Units.SI.Time timIntCooVFlo = 300 "Time constant of cooling PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Volume Flow Control", enable=dynVFloCtrAHU));
 
-  parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Offset_Heat = 1
-    "Base air supply temperature increase when in heating mode" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Offset_Cool = 1
-    "Base air supply temperature decrease when in cooling mode" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Heat_Max = 5
-    "Maximum temperature difference of T_SUP for further heating power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.TemperatureDifference dT_SUP_Cool_Max = 5
-    "Maximum temperature difference of T_SUP for further cooling power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.Time Ti_PI_Heat_T_SUP = 3600 "Time constant of heating PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
-  parameter Modelica.Units.SI.Time Ti_PI_Cool_T_SUP = 3600 "Time constant of cooling PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynamicSetTempControlAHU));
+  parameter Modelica.Units.SI.TemperatureDifference dTSupBasHea = 1
+    "Base air supply temperature increase when in heating mode" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.TemperatureDifference dTSupBasCoo = 1
+    "Base air supply temperature decrease when in cooling mode" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.TemperatureDifference dTSupHeaMax = 5
+    "Maximum temperature difference of T_SUP for further heating power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.TemperatureDifference dTSupCooMax = 5
+    "Maximum temperature difference of T_SUP for further cooling power" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.Time timIntHeaTSup = 3600 "Time constant of heating PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynTSupCtrAHU));
+  parameter Modelica.Units.SI.Time timIntCooTSup = 3600 "Time constant of cooling PI controller" annotation (Dialog(tab="AirHandlingUnit", group="AHU - Dynamic Supply Temperature Control", enable=dynTSupCtrAHU));
 
-  parameter Modelica.Units.SI.Temperature T_Treshold_Heating_AHU=290.15
-    "Temperature after HRS in AHU over which there should be no ahu heating
-        for temperature reasons (humidifciation/dehumidifaction still possible)"
-                                                                                 annotation (Dialog(tab="AirHandlingUnit"));
-  parameter Modelica.Units.SI.Temperature T_Treshold_Cooling_AHU=294.15
-        "Temperature after HRS in AHU under which there should be no ahu cooling
-        for temperature reasons (humidifciation/dehumidifaction still possible)"
-                                                                                 annotation (Dialog(tab="AirHandlingUnit"));
+  parameter Modelica.Units.SI.Temperature TThrHeaAHU=290.15
+    "Temperature after HRS in AHU above which there is no AHU heating for temperature reasons (humidification/dehumidification still possible)"
+    annotation (Dialog(tab="AirHandlingUnit"));
+  parameter Modelica.Units.SI.Temperature TThrCooAHU=294.15
+    "Temperature after HRS in AHU below which there is no AHU cooling for temperature reasons (humidification/dehumidification still possible)"
+    annotation (Dialog(tab="AirHandlingUnit"));
 
   parameter Real effHRSAHU_enabled(max=1, min=0)
     "Efficiency of HRS when enabled"
@@ -143,7 +141,7 @@ model MultizoneEquipped
     cooling=coolAHU,
     dehumidifying=dehuAHU,
     heating=heatAHU,
-    heatRecovery=heatRecoveryAHU,
+    heatRecovery=heaRecAHU,
     usePhiSet=relOrAbsHumAHU,
     limPhiOda=false,
     m_flow_nominal=0.1,
@@ -162,27 +160,29 @@ model MultizoneEquipped
     if ASurTot > 0 or VAir > 0
     annotation (Placement(transformation(extent={{-50,0},{10,40}})));
 
-  BaseClasses.DynamicAHUControl dynamic_AHU_Control(
+  AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.DynamicAHUControl dynAHUCtr(
     numZones=numZones,
     zoneParam=zoneParam,
-    dynamicSetTempControlAHU=dynamicSetTempControlAHU,
-    dynamicVolumeFlowControlAHU=dynamicVolumeFlowControlAHU,
-    gain_V_flow_Heat_Max=gain_V_flow_Heat_Max,
-    gain_V_flow_Cool_Max=gain_V_flow_Cool_Max,
-    dT_SUP_Offset_Heat=dT_SUP_Offset_Heat,
-    dT_SUP_Offset_Cool=dT_SUP_Offset_Cool,
-    Ti_PI_Heat_T_SUP=Ti_PI_Heat_T_SUP,
-    Ti_PI_Cool_T_SUP=Ti_PI_Cool_T_SUP,
-    Ti_PI_Heat_V_flow=Ti_PI_Heat_V_flow,
-    Ti_PI_Cool_V_flow=Ti_PI_Cool_V_flow,
-    dT_SUP_Heat_Max=dT_SUP_Heat_Max,
-    dT_SUP_Cool_Max=dT_SUP_Cool_Max,
-    T_Treshold_Heating_AHU=T_Treshold_Heating_AHU,
-    T_Treshold_Cooling_AHU=T_Treshold_Cooling_AHU)
+    dynTSupCtrAHU=dynTSupCtrAHU,
+    dynVFloCtrAHU=dynVFloCtrAHU,
+    gainVFloHeaMax=gainVFloHeaMax,
+    gainVFloCooMax=gainVFloCooMax,
+    dTSupBasHea=dTSupBasHea,
+    dTSupBasCoo=dTSupBasCoo,
+    timIntHeaTSup=timIntHeaTSup,
+    timIntCooTSup=timIntCooTSup,
+    timIntHeaVFlo=timIntHeaVFlo,
+    timIntCooVFlo=timIntCooVFlo,
+    dTSupHeaMax=dTSupHeaMax,
+    dTSupCooMax=dTSupCooMax,
+    TThrHeaAHU=TThrHeaAHU,
+    TThrCooAHU=TThrCooAHU)
       if ASurTot > 0 or VAir > 0
+    "Dynamic control of AHU supply temperature and volume flow"
     annotation (Placement(transformation(extent={{-34,-56},{-54,-36}})));
-  Modelica.Thermal.HeatTransfer.Sensors.TemperatureSensor Tmeasure[numZones]
+  Modelica.Thermal.HeatTransfer.Sensors.TemperatureSensor TMea[numZones]
     if ASurTot > 0 or VAir > 0
+    "Measured air temperatures of zones for dynamic AHU control"
     annotation (Placement(transformation(extent={{-76,-56},{-66,-46}})));
 
 protected
@@ -205,7 +205,7 @@ protected
   AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.AirFlowRateSplit airFlowRateSplit(
     final dimension=numZones,
     withProfile=true,
-    dynamicControl=dynamicVolumeFlowControlAHU,
+    dynCtr=dynVFloCtrAHU,
     final zoneParam=zoneParam) if ASurTot > 0 or VAir > 0
     "Post-processor for AHU outputs"
     annotation (Placement(transformation(
@@ -228,7 +228,7 @@ protected
   AixLib.ThermalZones.ReducedOrder.Multizone.BaseClasses.AirFlowRateSum airFlowRate(
     final dimension=numZones,
     withProfile=true,
-    dynamicControl=dynamicVolumeFlowControlAHU,
+    dynCtr=dynVFloCtrAHU,
     final zoneParam=zoneParam) if ASurTot > 0 or VAir > 0
     "Pre-processor for AHU inputs"
     annotation (Placement(transformation(extent={{-72,22},{-60,34}})));
@@ -372,12 +372,12 @@ equation
         {-40,82},{-40,81.12},{-39.2,81.12}},      color={0,0,127}));
 
   if ASurTot > 0 or VAir > 0 then
-    connect(TSetCool, dynamic_AHU_Control.TSetCool) annotation (Line(points={{-80,
+    connect(TSetCool, dynAHUCtr.TSetCool) annotation (Line(points={{-80,
               -100},{-80,-74},{-42,-74},{-42,-66},{-40,-66},{-40,-58}}, color={0,0,
               127}));
-    connect(TSetHeat, dynamic_AHU_Control.TSetHeat) annotation (Line(points={{-40,
+    connect(TSetHeat, dynAHUCtr.TSetHeat) annotation (Line(points={{-40,
             -100},{-40,-68},{-48,-68},{-48,-58}}, color={0,0,127}));
-    connect(AHU, dynamic_AHU_Control.AHU_In) annotation (Line(points={{-100,10},{-98,
+    connect(AHU, dynAHUCtr.uAHU) annotation (Line(points={{-100,10},{-98,
           10},{-98,12},{-94,12},{-94,10},{-80,10},{-80,-40},{-56,-40}}, color={0,
           0,127}));
   end if;
@@ -393,15 +393,15 @@ equation
     end for;
   end if;
 
-  connect(dynamic_AHU_Control.Tset_AHU_Set, AirHandlingUnit.TSupSet)
+  connect(dynAHUCtr.TSetAHU, AirHandlingUnit.TSupSet)
     annotation (Line(points={{-32,-40},{-10,-40},{-10,-6},{6.25,-6},{6.25,-0.8}},
         color={0,0,127}));
 
-  connect(dynamic_AHU_Control.V_flow_AHU_Set, airFlowRateSplit.setAHU)
+  connect(dynAHUCtr.VSetAHU_flow, airFlowRateSplit.setAHU)
     annotation (Line(points={{-32,-52},{-20,-52},{-20,-20},{48.8,-20},{48.8,
           20.8}},
         color={0,0,127}));
-  connect(dynamic_AHU_Control.V_flow_AHU_Set, airFlowRate.setAHU) annotation (
+  connect(dynAHUCtr.VSetAHU_flow, airFlowRate.setAHU) annotation (
       Line(points={{-32,-52},{-20,-52},{-20,-20},{-76,-20},{-76,22},{-74,22},{
           -74,23.2},{-73.2,23.2}},
                                color={0,0,127}));
@@ -412,16 +412,12 @@ equation
         points={{10.75,12},{18,12},{18,24},{10.75,24}}, color={0,0,127}));
   end if;
 
-  connect(Tmeasure.port, zone.intGainsConv) annotation (Line(points={{-76,-51},
+  connect(TMea.port, zone.intGainsConv) annotation (Line(points={{-76,-51},
           {-86,-51},{-86,-78},{86,-78},{86,70.32},{80.42,70.32}}, color={191,0,
           0}));
-  connect(Tmeasure.T, dynamic_AHU_Control.Tmeasure) annotation (Line(points={{
+  connect(TMea.T, dynAHUCtr.TMea) annotation (Line(points={{
           -65.5,-51},{-64,-51},{-64,-50.8},{-56,-50.8}}, color={0,0,127}));
-    annotation (Line(points={{33.6,-28},{31,-28}},        color={0,0,127}),
-               Diagram(coordinateSystem(preserveAspectRatio=false, extent={{-100,ERROR,
-                    dynamicVolumeFlowControl.TSetHeat}},
-                                                     color={0,0,127})),
-              Diagram(coordinateSystem(preserveAspectRatio=false, extent={{-100,
+  annotation (Diagram(coordinateSystem(preserveAspectRatio=false, extent={{-100,
             -100},{100,100}}), graphics={
         Text(
           extent={{-62,-12},{-20,-26}},

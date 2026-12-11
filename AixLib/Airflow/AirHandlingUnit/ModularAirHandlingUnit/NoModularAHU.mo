@@ -6,7 +6,7 @@ model NoModularAHU "No Modular AHU (dummy model)"
     annotation (Placement(transformation(extent={{100,-38},{118,-20}})));
   Modelica.Blocks.Sources.Constant dummyPhi_supply(k=0.5)
     annotation (Placement(transformation(extent={{104,-70},{122,-52}})));
-  Modelica.Blocks.Sources.Constant dummyZeroPower(k=0)
+  Modelica.Blocks.Sources.Constant dumZerPow(k=0)
     annotation (Placement(transformation(extent={{-12,-94},{-30,-76}})));
 
 equation
@@ -14,13 +14,13 @@ equation
           -61},{141.45,-60},{160,-60}}, color={0,0,127}));
   connect(dummyT_supplyAirOut.y, TSup) annotation (Line(points={{118.9,-29},{146,
           -29},{146,-27},{159,-27}}, color={0,0,127}));
-  connect(dummyZeroPower.y, Pel) annotation (Line(points={{-30.9,-85},{-60,-85},
+  connect(dumZerPow.y, Pel) annotation (Line(points={{-30.9,-85},{-60,-85},
           {-60,-100}}, color={0,0,127}));
-  connect(dummyZeroPower.y, QHum_flow) annotation (Line(points={{-30.9,-85},{-60,
+  connect(dumZerPow.y, QHum_flow) annotation (Line(points={{-30.9,-85},{-60,
           -85},{-60,-86},{-90,-86},{-90,-100}}, color={0,0,127}));
-  connect(dummyZeroPower.y, QHea_flow) annotation (Line(points={{-30.9,-85},{-60,
+  connect(dumZerPow.y, QHea_flow) annotation (Line(points={{-30.9,-85},{-60,
           -85},{-60,-86},{-120,-86},{-120,-100}}, color={0,0,127}));
-  connect(dummyZeroPower.y, QCoo_flow) annotation (Line(points={{-30.9,-85},{-60,
+  connect(dumZerPow.y, QCoo_flow) annotation (Line(points={{-30.9,-85},{-60,
           -85},{-60,-86},{-150,-86},{-150,-100}}, color={0,0,127}));
   annotation (Icon(coordinateSystem(preserveAspectRatio=false, extent={{-160,-100},
             {160,100}})),                                        Diagram(

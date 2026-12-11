@@ -15,15 +15,15 @@ model PITemp "PI controller that can switch the output range of the controller"
   parameter Modelica.Units.SI.Time TN=1 "Time Constant (T>0 required)"
     annotation (Dialog(group="Control"));
 
-  parameter Modelica.Units.SI.Time rampUpTime = 0 "Time heater needs to reach full output after switching on";
-  parameter Modelica.Units.SI.Time rampDownTime = 60 "Time heater needs to reach zero output after switching off";
+  parameter Modelica.Units.SI.Time timRamOn = 0 "Time heater needs to reach full output after switching on";
+  parameter Modelica.Units.SI.Time timRamOff = 60 "Time heater needs to reach zero output after switching off";
 
   Modelica.Blocks.Interfaces.RealOutput y annotation(Placement(transformation(extent = {{80, -10}, {100, 10}}), iconTransformation(extent = {{80, -10}, {100, 10}})));
   parameter Boolean rangeSwitch = false "Switch controller output range";
   Modelica.Blocks.Interfaces.BooleanInput onOff "Switches Controler on and off" annotation(Placement(transformation(extent = {{-120, -80}, {-80, -40}}), iconTransformation(extent = {{-100, -60}, {-80, -40}})));
   Modelica.Blocks.Logical.Switch switch2 annotation(Placement(transformation(extent = {{56, -18}, {76, 2}})));
   Modelica.Blocks.Logical.TriggeredTrapezoid triggeredTrapezoid(rising=
-        rampUpTime, falling=rampDownTime)                                                 annotation(Placement(transformation(extent = {{-40, -60}, {-20, -40}})));
+        timRamOn, falling=timRamOff)                                                 annotation(Placement(transformation(extent = {{-40, -60}, {-20, -40}})));
   Modelica.Blocks.Math.Product product annotation(Placement(transformation(extent = {{26, -34}, {46, -54}})));
   AixLib.Controls.Continuous.LimPID PI(k = KR, yMax = if rangeSwitch then -l else h, yMin = if rangeSwitch then -h else l, controllerType = Modelica.Blocks.Types.SimpleController.PI, Ti = TN, Td = 0.1,
     reset=AixLib.Types.Reset.Parameter,
@@ -59,7 +59,7 @@ equation
 </p>
 <ul>
   <li>
-    <i>July, 2026&#1607;</i> by Hendrik van der Stok:<br/>
+    <i>July, 2026&#160;</i> by Hendrik van der Stok:<br/>
     Fix wrong output when switching on #1641 and 
     propagate TriggeredTrapezoid ramp parameters. 
   </li>

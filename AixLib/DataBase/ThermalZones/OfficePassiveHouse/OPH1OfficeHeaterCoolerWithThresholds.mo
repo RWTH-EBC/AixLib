@@ -1,10 +1,10 @@
 within AixLib.DataBase.ThermalZones.OfficePassiveHouse;
 record OPH1OfficeHeaterCoolerWithThresholds "Office zone of office building with ideal heater and cooler"
   extends AixLib.DataBase.ThermalZones.ZoneBaseRecord(
-    TauDampedTransferHea=300,
+    tauTraHea=300,
     FraRadHea=0.35,
-    withDampedHeatTransfer=true,
-    withFraRadConvHeatTransfer=true,
+    use_damTra=true,
+    use_fraRad=true,
     withIdealThresholds=true,
     T_start=293.15,
     VAir=6700.0,
