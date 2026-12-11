@@ -23,6 +23,7 @@ ARTIFACT_STAGES = {
     "html-check-result": "html_check",
     "style-check-result": "style_check",
     "naming-guideline-result": "naming_guideline",
+    "conversion-check-result": "conversion_check",
     "check-": "model_check",
     "simulate-": "simulate",
     "regression-": "regression",

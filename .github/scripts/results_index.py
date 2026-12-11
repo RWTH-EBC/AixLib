@@ -32,6 +32,11 @@ STAGES = {
                    "Compares the simulation results of the examples with their reference results.", False),
     "style_check": ("Style check (Dymola)", "Checks the style of the changed models.", True),
     "naming_guideline": ("Naming guideline", "Checks the names in the changed files.", True),
+    "conversion_check": ("Conversion script",
+                         "Compares the public interface with the main branch (removed or moved classes, "
+                         "removed parameters and connectors, new parameters without default value) and "
+                         "writes a draft of the conversion script for the changes the script does not "
+                         "cover yet.", True),
     "om_check": ("Check models (OpenModelica)", "Checks (translates) the models with OpenModelica.", True),
     "om_simulate": ("Simulate models (OpenModelica)", "Simulates the examples with OpenModelica.", True),
     "whitelists": ("Create whitelists",
@@ -42,9 +47,13 @@ STAGES = {
 _STYLE_HINT = "Style check and naming guideline look at the models you changed: please fix their findings."
 _OM_HINT = ("OpenModelica: the library is developed for Dymola. These stages show which models do not yet "
             "work in OpenModelica; please do not add new errors with your changes.")
+_CONVERSION_HINT = ("Conversion script: models of users may break with your changes. Check the draft, decide "
+                    "its TODO lines and add it to the conversion script of the next version, or explain "
+                    "in the pull request why no conversion is needed.")
 INFORMATIVE_HINTS = {"style_check": _STYLE_HINT, "naming_guideline": _STYLE_HINT,
-                     "om_check": _OM_HINT, "om_simulate": _OM_HINT}
-HIDDEN = re.compile(r"^OM_check/status/|^ci_stages\.(json|txt)$|^index\.html$|/funnel_comp/")
+                     "om_check": _OM_HINT, "om_simulate": _OM_HINT, "conversion_check": _CONVERSION_HINT}
+HIDDEN = re.compile(r"^OM_check/status/|^ci_stages\.(json|txt)$|^index\.html$|/funnel_comp/"
+                    r"|^conversion/conversion_(summary\.md|check\.json)$")
 ERROR_MARK = "Error in model"
 REFERENCE_CHANGES = "reference_changes"   # plots main vs. branch (ModelicaPyCI compare_reference_results)
 NAMING_VIOLATION = re.compile(r"^\d+: Name ", re.MULTILINE)
@@ -153,7 +162,8 @@ def stage_details(stage: str, files: list, result_dir: Path):
     if other:
         if not findings:
             # e.g. style check log, naming violations, regression logs without plots
-            findings += [(Path(f).name, f) for f in other]
+            findings += [("Draft of the conversion script" if f.endswith("_draft.mos") else Path(f).name, f)
+                         for f in other]
         items = " · ".join(link(f) for f in other)
         parts.append(f'<p class="files"><span class="label">Files</span> {items}</p>')
     return parts, findings
