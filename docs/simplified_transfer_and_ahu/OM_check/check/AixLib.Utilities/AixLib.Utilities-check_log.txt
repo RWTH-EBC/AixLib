@@ -1,5 +1,22 @@
 
 
+Error in model:  AixLib.Utilities.Sensors.ExergyMeter.FlowExergyMeter 
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Utilities.Sensors.ExergyMeter.FlowExergyMeter.Medium.specificEnthalpy' is partial.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
+Your model is using an outer "system" component but
+an inner "system" component is not defined.
+For simulation drag Modelica.Fluid.System into your model
+to specify system properties.
+[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Utilities.Sensors.ExergyMeter.FlowExergyMeter.Medium.specificEnthalpy' is partial.
+
+
 Error in model:  AixLib.Utilities.Examples.HeatConv_outside 
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: The model can't be instantiated due to top-level outer element 'system', it may only be used as part of a simulation model.
 [/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
@@ -19,23 +36,6 @@ For simulation drag Modelica.Fluid.System into your model
 to specify system properties.
 [/home/runner/work/AixLib/AixLib/AixLib/Utilities/Examples/HeatConv_outside.mo:5:5-5:17:writable] Notification: From here:
 [/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvOutside.mo:4:3-9:30:writable] Error: Type mismatch in binding calcMethod = 3, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransfer(DIN_6946, ASHRAE_Fundamentals, Custom_hCon), got type Integer.
-
-
-Error in model:  AixLib.Utilities.Sensors.ExergyMeter.FlowExergyMeter 
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Utilities.Sensors.ExergyMeter.FlowExergyMeter.Medium.specificEnthalpy' is partial.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Warning: An inner declaration for outer component system could not be found and was automatically generated.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Fluid/Interfaces.mo:202:5-202:64:writable] Notification: The diagnostics message for the missing inner is: 
-Your model is using an outer "system" component but
-an inner "system" component is not defined.
-For simulation drag Modelica.Fluid.System into your model
-to specify system properties.
-[/home/runner/.openmodelica/libraries/Modelica 4.1.0+maint.om/Media/package.mo:4453:7-4456:18:writable] Error: Called function 'AixLib.Utilities.Sensors.ExergyMeter.FlowExergyMeter.Medium.specificEnthalpy' is partial.
 
 
 Error in model:  AixLib.Utilities.Examples.HeatTransfer_test 
