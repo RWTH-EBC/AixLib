@@ -1,4 +1,5 @@
 within AixLib.Electrical.PVSystem.BaseClasses;
+// Test of the CI (affected models), no functional change. Do not merge.
 model CellTemperatureMountingCloseToGround
   "Empirical model for determining the cell temperature of a PV module mounted with the 
   module backsite close to the ground"
