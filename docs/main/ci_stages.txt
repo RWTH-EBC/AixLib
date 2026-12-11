@@ -1,16 +1,17 @@
-Results of the CI stages, newest run: 28345eb8 (2026-12-10 14:59 UTC)
-https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
+Results of the CI stages, newest run: 95609dee (2026-12-11 14:22 UTC)
+https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
 
 Stage             Result    Commit    Date                  Run
-reference_check   success   28345eb8  2026-12-10 14:59 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
-html_check        success   28345eb8  2026-12-10 14:59 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
-style_check       failure   28345eb8  2026-12-10 14:59 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
-naming_guideline  success   28345eb8  2026-12-10 14:59 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
-model_check       success   28345eb8  2026-12-10 14:59 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
-simulate          success   28345eb8  2026-12-10 14:59 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
-regression        success   28345eb8  2026-12-10 14:59 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
+reference_check   success   95609dee  2026-12-11 14:22 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
+html_check        success   95609dee  2026-12-11 14:22 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
+style_check       failure   95609dee  2026-12-11 14:22 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
+naming_guideline  success   95609dee  2026-12-11 14:22 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
+conversion_check  not run yet
+model_check       success   95609dee  2026-12-11 14:22 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
+simulate          success   95609dee  2026-12-11 14:22 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
+regression        success   95609dee  2026-12-11 14:22 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
 whitelists        not run yet
-om_check          failure   28345eb8  2026-12-10 14:59 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
-om_simulate       failure   28345eb8  2026-12-10 14:59 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48546118087
+om_check          failure   95609dee  2026-12-11 14:22 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
+om_simulate       failure   95609dee  2026-12-11 14:22 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48777566663
 
 Stages that did not run in the newest run show the results of the run given in the table.

@@ -17,15 +17,6 @@ LOG_ASSERT        | debug   | MDDTCPIPSocket.h: close() failed (Bad file descrip
 Warning: The initial conditions are not fully specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
 
 
-Error in model:  AixLib.Utilities.Examples.HeatTransfer_test 
-Failed to build model: AixLib.Utilities.Examples.HeatTransfer_test
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/Examples/HeatTransfer_test.mo:11:5-11:17:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = 1, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
-Failed to build model: AixLib.Utilities.Examples.HeatTransfer_test
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/Examples/HeatTransfer_test.mo:11:5-11:17:writable] Notification: From here:
-[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = 1, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
-
-
 Error in model:  AixLib.Utilities.Examples.HeatConv_outside 
 Failed to build model: AixLib.Utilities.Examples.HeatConv_outside
 [/home/runner/work/AixLib/AixLib/AixLib/Utilities/Examples/HeatConv_outside.mo:5:5-5:17:writable] Notification: From here:
@@ -33,3 +24,12 @@ Failed to build model: AixLib.Utilities.Examples.HeatConv_outside
 Failed to build model: AixLib.Utilities.Examples.HeatConv_outside
 [/home/runner/work/AixLib/AixLib/AixLib/Utilities/Examples/HeatConv_outside.mo:5:5-5:17:writable] Notification: From here:
 [/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvOutside.mo:4:3-9:30:writable] Error: Type mismatch in binding calcMethod = 3, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransfer(DIN_6946, ASHRAE_Fundamentals, Custom_hCon), got type Integer.
+
+
+Error in model:  AixLib.Utilities.Examples.HeatTransfer_test 
+Failed to build model: AixLib.Utilities.Examples.HeatTransfer_test
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/Examples/HeatTransfer_test.mo:11:5-11:17:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = 1, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.
+Failed to build model: AixLib.Utilities.Examples.HeatTransfer_test
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/Examples/HeatTransfer_test.mo:11:5-11:17:writable] Notification: From here:
+[/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/HeatConvInside.mo:8:3-10:19:writable] Error: Type mismatch in binding calcMethod = 1, expected subtype of enumeration AixLib.ThermalZones.HighOrder.Components.Types.CalcMethodConvectiveHeatTransferInsideSurface(EN_ISO_6946_Appendix_A, Bernd_Glueck, Custom_hCon, ASHRAE140_2017), got type Integer.

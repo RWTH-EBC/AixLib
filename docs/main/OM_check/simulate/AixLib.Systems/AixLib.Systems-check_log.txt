@@ -1,12 +1,5 @@
 
 
-Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve 
-Failed to build model: AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve
-[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
-Failed to build model: AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve
-[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
-
-
 Error in model:  AixLib.Systems.ModularAHU.Examples.Cooler 
 Simulation execution failed for model: AixLib.Systems.ModularAHU.Examples.Cooler
 LOG_ASSERT        | error   | [/home/runner/work/AixLib/AixLib/AixLib/Media/Water.mo:66:5-67:119:writable]
@@ -28,3 +21,10 @@ LOG_ASSERT        | warning | [/home/runner/.openmodelica/libraries/Modelica 4.1
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 Warning: The initial conditions are over specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
+
+
+Error in model:  AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve 
+Failed to build model: AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
+Failed to build model: AixLib.Systems.ScalableGenerationModules.ScalableBoiler.Examples.ScalableBoilerHeatingCurve
+[/home/runner/work/AixLib/AixLib/AixLib/Controls/SetPoints/Functions/HeatingCurveFunction.mo:7:3-8:78:writable] Error: Invalid public variable TDesign, function variables that are not input/output must be protected.
