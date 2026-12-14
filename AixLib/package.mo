@@ -7,7 +7,7 @@ package AixLib
  Modelica_DeviceDrivers(version="2.1.1"),
     Modelica(version="4.0.0")),
   version="3.1.0",
-  conversion(conversion(
+  conversion(
   from(
     version="0.3.2",
     to="0.4",
@@ -203,7 +203,11 @@ package AixLib
   from(
     version="2.2.0",
     to="3.0.0",
-    script="modelica://AixLib/Resources/Scripts/ConvertAixLib_from_2.2.0_to_3.0.0.mos"))),
+    script="modelica://AixLib/Resources/Scripts/ConvertAixLib_from_2.2.0_to_3.0.0.mos"),
+  from(
+    version={"3.0.0", "3.0.1"},
+    to="3.1.0",
+    script="modelica://AixLib/Resources/Scripts/ConvertAixLib_from_3.0.1_to_3.1.0.mos")),
   Documentation(info = "<html><p>
   The free open-source <code>AixLib</code> library is being developed
   for research and teaching purposes. It aims at dynamic simulations of

@@ -1,0 +1,34 @@
+// Conversion script for AixLib library
+//  from: Version 3.0.1
+//  to:   Version 3.1.0
+
+convertClear();
+
+// Modular AHU in AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped:
+// renamed and removed parameters
+convertElement("AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped",
+                "HRS", "heaRecAHU");
+convertModifiers("AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped",
+                {"sampleRateAHU"}, fill("",0), true);
+
+// Removed parameter of AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU.
+// The steam temperature is now only a parameter of the steam humidifier itself.
+convertModifiers("AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU",
+                {"TSteam"}, fill("",0), true);
+
+// Not converted automatically, adapt manually:
+// - AixLib.Utilities.Sources.HeaterCooler.PartialHeaterCooler and
+//   AixLib.Utilities.Sources.HeaterCooler.PartialHeaterCoolerPI were removed.
+//   Their content is merged into AixLib.Utilities.Sources.HeaterCooler.HeaterCoolerPI.
+//   The heat flow sources Heating and Cooling of HeaterCoolerPI are now called
+//   heaCon and cooCon (convective part) and heaRad and cooRad (radiative part).
+// - The replaceable model AHUMod of
+//   AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped is now constrained by
+//   AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.BaseClasses.PartialModularAHU
+//   with the default AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU.
+//   Redeclarations with AixLib.Airflow.AirHandlingUnit.AHU or
+//   AixLib.Airflow.AirHandlingUnit.NoAHU must be replaced, e.g. by
+//   AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.NoModularAHU.
+// - The default humidifier of
+//   AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU changed from
+//   SteamHumidifier to SprayHumidifier.
