@@ -2,7 +2,7 @@
   "old_version": "3.0.1",
   "new_version": "3.1.0",
   "script": "ConvertAixLib_from_3.0.1_to_3.1.0.mos",
-  "script_exists": false,
+  "script_exists": true,
   "package_entry_missing": true,
   "changes": [
     {

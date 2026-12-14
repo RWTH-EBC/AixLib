@@ -2,7 +2,7 @@
 
 The public interface of AixLib changed compared to `main`: models of users may need to be converted.
 
-**Draft of the conversion script**: https://rwth-ebc.github.io/AixLib/simplified_transfer_and_ahu/conversion/ConvertAixLib_from_3.0.1_to_3.1.0_draft.mos. Check it, decide the `TODO` lines and save it as `AixLib/Resources/Scripts/ConvertAixLib_from_3.0.1_to_3.1.0.mos`.
+**Draft of the conversion script**: https://rwth-ebc.github.io/AixLib/simplified_transfer_and_ahu/conversion/ConvertAixLib_from_3.0.1_to_3.1.0_draft.mos. Check it, decide the `TODO` lines and add the lines to `AixLib/Resources/Scripts/ConvertAixLib_from_3.0.1_to_3.1.0.mos`.
 
 Add to the conversion annotation of `AixLib/package.mo`:
 

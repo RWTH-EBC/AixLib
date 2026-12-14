@@ -1,17 +1,17 @@
-Results of the CI stages, newest run: 346acd9f (2026-12-11 19:49 UTC)
-https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
+Results of the CI stages, newest run: 74d7a439 (2026-12-14 16:12 UTC)
+https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
 
 Stage             Result    Commit    Date                  Run
-reference_check   success   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
-html_check        success   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
-style_check       failure   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
-naming_guideline  success   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
-conversion_check  failure   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
-model_check       success   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
-simulate          success   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
-regression        success   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
+reference_check   success   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
+html_check        success   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
+style_check       failure   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
+naming_guideline  success   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
+conversion_check  failure   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
+model_check       success   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
+simulate          success   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
+regression        success   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
 whitelists        not run yet
-om_check          failure   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
-om_simulate       failure   346acd9f  2026-12-11 19:49 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/48836489390
+om_check          failure   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
+om_simulate       failure   74d7a439  2026-12-14 16:12 UTC  https://github.com/RWTH-EBC/AixLib/actions/runs/49303089394
 
 Stages that did not run in the newest run show the results of the run given in the table.
