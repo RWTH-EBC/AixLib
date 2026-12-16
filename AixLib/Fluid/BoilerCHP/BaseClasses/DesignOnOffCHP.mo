@@ -45,8 +45,9 @@ model DesignOnOffCHP
     annotation (Placement(transformation(extent={{100,64},{120,84}})));
   Modelica.Blocks.Interfaces.RealInput PLR
     annotation (Placement(transformation(extent={{-140,64},{-100,104}})));
-  Modelica.Blocks.Interfaces.RealOutput powerDemand "Power Demand"
-    annotation (Placement(transformation(extent={{100,-56},{120,-36}})));
+  Modelica.Blocks.Interfaces.RealOutput powerDemand
+    "Power Demand higher heating value"
+    annotation (Placement(transformation(extent={{100,-54},{120,-34}})));
   Modelica.Blocks.Interfaces.RealOutput Q_flow "Thermal Power"
     annotation (Placement(transformation(extent={{100,-16},{120,4}})));
   Modelica.Blocks.Interfaces.RealInput Power
@@ -72,6 +73,12 @@ model DesignOnOffCHP
       ModelicaServices.ExternalReferences.loadResource(
       "modelica://AixLib/Resources/Data/Fluid/BoilerCHP/NotManufacturer/CHP/Stromkennzahl.sdf")
     "File name";
+  Modelica.Blocks.Interfaces.RealOutput powerDemand_hi
+    "Power Demand lower heating value"
+    annotation (Placement(transformation(extent={{100,-88},{120,-68}})));
+  Modelica.Blocks.Math.Gain heatValConv(k=1.11)
+    "ratio higher/lower heating value: 1.11"
+    annotation (Placement(transformation(extent={{64,-50},{76,-38}})));
 equation
   connect(pTHR.y,division. u2) annotation (Line(points={{1,84},{14,84},{14,30.8},
           {46.6,30.8}},color={0,0,127}));
@@ -120,8 +127,12 @@ equation
           110,86},{110,74}}, color={0,0,127}));
   connect(division.y, Q_flow) annotation (Line(points={{62.7,35},{92,35},{92,-6},
           {110,-6}}, color={0,0,127}));
-  connect(division1.y, powerDemand) annotation (Line(points={{42.8,-44},{110,
-          -44},{110,-46}}, color={0,0,127}));
+  connect(division1.y, powerDemand_hi) annotation (Line(points={{42.8,-44},{54,
+          -44},{54,-78},{110,-78}}, color={0,0,127}));
+  connect(division1.y, heatValConv.u)
+    annotation (Line(points={{42.8,-44},{62.8,-44}}, color={0,0,127}));
+  connect(heatValConv.y, powerDemand)
+    annotation (Line(points={{76.6,-44},{110,-44}}, color={0,0,127}));
   annotation (Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
         coordinateSystem(preserveAspectRatio=false)));
 end DesignOnOffCHP;
