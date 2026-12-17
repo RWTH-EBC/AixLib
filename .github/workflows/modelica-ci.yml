@@ -127,7 +127,7 @@ env:
   PAGE_URL: https://rwth-ebc.github.io/AixLib
   TEMPLATES_URL: https://github.com/RWTH-EBC/MoCITempGen.git@03_openModelica   # chart templates (branch, cloned by ModelicaPyCI)
   # Python CI tooling, pinned to commits: update deliberately and test on a branch (.github/CI.md)
-  MODELICAPYCI: git+https://github.com/RWTH-EBC/ModelicaPyCI.git@329f3fcb7912c99cd40c3ce906269806e4a57c3a
+  MODELICAPYCI: git+https://github.com/RWTH-EBC/ModelicaPyCI.git@56db5e8f78cbb9345f565c8b3a9e91c4fc9731e2
   BUILDINGSPY: git+https://github.com/FWuellhorst/BuildingsPy.git@98132e4b7af89bb592c0347a7376cd5d054b86b8   # branch issue253_coverage
   BUILDINGSPY_REFERENCES: git+https://github.com/FWuellhorst/BuildingsPy.git@be9b2bcbce741f169f6ce290b3228ecdc3a2f474   # branch issue558
 
