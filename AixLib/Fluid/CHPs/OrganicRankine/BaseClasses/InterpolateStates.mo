@@ -307,7 +307,7 @@ protected
 <p>
 This model performs the property interpolations of a given working fluid.
 See the documentation of
-<a href=\"Modelica://AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation\">
+<a href=\"modelica://AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation\">
 AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation</a>
 for more details.
 </html>", revisions="<html>

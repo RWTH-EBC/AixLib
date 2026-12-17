@@ -50,7 +50,7 @@ record R134a "Data record for R134a"
 Record containing properties of R134a.
 Its name in CoolProp is \"R134a\".
 A figure in the documentation of
-<a href=\"Modelica://AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation\">
+<a href=\"modelica://AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation\">
 AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation</a>
 shows which lines these arrays represent.
 </p>

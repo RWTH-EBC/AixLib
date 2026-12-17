@@ -11,6 +11,7 @@ WetCoilEffectivenessNTU
 ActiveBeams
 ActiveWalls
 Radiators
+ThermalWheels
 Examples
 Validation
 BaseClasses

@@ -22,7 +22,7 @@ defaultComponentName="mov",
 Documentation(info="<html>
 <p>
 This model is the preconfigured version for
-<a href=\"Modelica://AixLib.Fluid.Movers.FlowControlled_dp\">
+<a href=\"modelica://AixLib.Fluid.Movers.FlowControlled_dp\">
 AixLib.Fluid.Movers.FlowControlled_dp</a>.
 </html>", revisions="<html>
 <ul>

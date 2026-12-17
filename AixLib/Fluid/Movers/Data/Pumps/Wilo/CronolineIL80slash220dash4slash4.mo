@@ -38,7 +38,7 @@ This is for
 October 14, 2021, by Hongxiang Fu:<br/>
 Rewrote the statements using <code>use_powerCharacteristic</code>
 to support the implementation of
-<a href=\"Modelica://AixLib.Fluid.Movers.BaseClasses.Euler\">
+<a href=\"modelica://AixLib.Fluid.Movers.BaseClasses.Euler\">
 <code>AixLib.Fluid.Movers.BaseClasses.Euler</code></a>.
 This is for
 <a href=\"https://github.com/lbl-srg/modelica-buildings/issues/2668\">#2668</a>.

@@ -50,7 +50,7 @@ record Acetone "Data record for acetone"
 Record containing properties of acetone.
 Its name in CoolProp is \"Acetone\".
 A figure in the documentation of
-<a href=\"Modelica://AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation\">
+<a href=\"modelica://AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation\">
 AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation</a>
 shows which lines these arrays represent.
 </p>

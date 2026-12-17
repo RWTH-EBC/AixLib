@@ -195,6 +195,18 @@ This implies a constant COP over different design sizes:
   To model an inverter controlled heat pump, the relative
   compressor speed <code>yMea</code> is used to scale
   the ouput of the tables linearly.
+<!-- @include_Buildings
+  For a model that uses the part load performance data, use
+  <a href=\"modelica://AixLib.Fluid.HeatPumps.ModularReversible.TableData2DLoadDep\">
+  AixLib.Fluid.HeatPumps.ModularReversible.TableData2DLoadDep</a> or
+  <a href=\"modelica://AixLib.Fluid.HeatPumps.ModularReversible.TableData2DLoadDepSHC\">
+  AixLib.Fluid.HeatPumps.ModularReversible.TableData2DLoadDepSHC</a>,
+  which uses
+  <a href=\"modelica://AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.TableData2DLoadDep\">
+  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.TableData2DLoadDep</a> or
+  <a href=\"modelica://AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.TableData2DLoadDepSHC\">
+  AixLib.Fluid.HeatPumps.ModularReversible.RefrigerantCycle.TableData2DLoadDepSHC</a>, respectively.
+-->
   For models including the compressor speed, check the SDF-Library
   dependent refrigerant cycle models in the
   <a href=\"https://github.com/RWTH-EBC/AixLib\">AixLib</a> Library.

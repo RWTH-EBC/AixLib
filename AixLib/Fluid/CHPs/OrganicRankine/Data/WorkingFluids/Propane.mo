@@ -50,7 +50,7 @@ record Propane "Data record for propane (R290)"
 Record containing properties of propane (R290).
 Its name in CoolProp is \"Propane\".
 A figure in the documentation of
-<a href=\"Modelica://AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation\">
+<a href=\"modelica://AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation\">
 AixLib.Fluid.CHPs.OrganicRankine.ConstantEvaporation</a>
 shows which lines these arrays represent.
 </p>

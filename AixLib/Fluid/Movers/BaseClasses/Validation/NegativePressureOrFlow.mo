@@ -66,7 +66,7 @@ October 5, 2022, by Hongxiang Fu:<br/>
 <ul>
 <li>
 Remade this model with
-<a href=\"Modelica://AixLib.Fluid.Movers.BaseClasses.FlowMachineInterface\">
+<a href=\"modelica://AixLib.Fluid.Movers.BaseClasses.FlowMachineInterface\">
 AixLib.Fluid.Movers.BaseClasses.FlowMachineInterface</a>
 instead of using a full mover model so that forcing a flow rate and a pressure rise
 is more straightforward.
