@@ -26,8 +26,7 @@ model MultizoneInterzonalsFixedHeater
     dehuAHU=false,
     huAHU=false,
     BPFDehuAHU=0.2,
-    HRS=false,
-    sampleRateAHU=1800,
+    heaRecAHU=false,
     effFanAHU_sup=0.7,
     effFanAHU_eta=0.7,
     effHRSAHU_enabled=0.8,
@@ -42,7 +41,9 @@ model MultizoneInterzonalsFixedHeater
         izeRC(extWalRC(thermCapExt(each der_T(fixed=true)))))),
     redeclare model corG =
         AixLib.ThermalZones.ReducedOrder.SolarGain.CorrectionGDoublePane,
-    redeclare model AHUMod = AixLib.Airflow.AirHandlingUnit.NoAHU) "Multizone"
+    redeclare model AHUMod =
+        AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.NoModularAHU)
+    "Multizone"
     annotation (Placement(transformation(extent={{32,-8},{52,12}})));
 
   AixLib.BoundaryConditions.WeatherData.ReaderTMY3 weaDat(
@@ -160,6 +161,10 @@ equation
                 fillPattern = FillPattern.Solid,
                 points={{-36,60},{64,0},{-36,-60},{-36,60}})}),
     Documentation(revisions="<html><ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Adapted to the modular AHU (<code>NoModularAHU</code>) and the
+    renamed AHU parameters.
+  </li>
   <li>December 8, 2024, by Philip Groesdonk:<br/>
     Implemented.
   </li>

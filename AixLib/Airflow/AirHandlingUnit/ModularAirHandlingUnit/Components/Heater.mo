@@ -33,6 +33,10 @@ equation
   <li>April, 2019, by Martin Kremer:<br/>
     First implementation.
   </li>
+  <li>January, 2026 by Jonatan Höpp:<br/>
+    Added parameter <code>T_start</code> as start value of the temperature
+    connectors.
+  </li>
 </ul>
 </html>"));
 end Heater;

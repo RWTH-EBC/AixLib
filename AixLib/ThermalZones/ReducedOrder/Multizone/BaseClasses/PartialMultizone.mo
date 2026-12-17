@@ -62,6 +62,7 @@ partial model PartialMultizone "Partial model for multizone models"
     rotation=90,
     origin={60,-110})));
   Modelica.Blocks.Interfaces.RealOutput TAir[numZones](
+    each start = T_start,
     each final quantity="ThermodynamicTemperature",
     each final unit="K",
     each displayUnit="degC") if ASurTot > 0 or VAir > 0
@@ -69,6 +70,7 @@ partial model PartialMultizone "Partial model for multizone models"
     annotation (Placement(transformation(extent={{100,71},{120,91}}),
         iconTransformation(extent={{80,19},{100,40}})));
   Modelica.Blocks.Interfaces.RealOutput TRad[numZones](
+    each start = T_start,
     each final quantity="ThermodynamicTemperature",
     each final unit="K",
     each displayUnit="degC") if ASurTot > 0
@@ -156,7 +158,6 @@ partial model PartialMultizone "Partial model for multizone models"
       group="Cooler",
       enable=not recOrSep));
 
-
   //Swimming pool params
   parameter Boolean use_pools_tot = false "use swimming pools within at least one zone of the multizone" annotation(Dialog(tab="Moisture", group="Pools"));
   replaceable package MediumPoolWater = Media.Water annotation (choices(choice(redeclare
@@ -165,6 +166,7 @@ partial model PartialMultizone "Partial model for multizone models"
               "Water")), Dialog(enable=use_pools_tot,tab="Moisture", group="Pools"));
 
   Modelica.Blocks.Interfaces.RealInput TSetHeat[numZones](
+    each start = T_start,
     each final quantity="ThermodynamicTemperature",
     each final unit="K",
     each displayUnit="degC",
@@ -179,6 +181,7 @@ partial model PartialMultizone "Partial model for multizone models"
 
 
   Modelica.Blocks.Interfaces.RealInput TSetCool[numZones](
+    each start = T_start,
     each final quantity="ThermodynamicTemperature",
     each final unit="K",
     each displayUnit="degC",
@@ -348,6 +351,11 @@ equation
           fillColor={95,95,95},
           fillPattern=FillPattern.Solid)}),
     Documentation(revisions="<html><ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Added <code>T_start</code> as start value of the connectors
+    <code>TAir</code>, <code>TRad</code>, <code>TSetHeat</code> and
+    <code>TSetCool</code>.
+  </li>
   <li>November 3, 2024, by Philip Groesdonk:<br/>
     Added interzonal connections. This is for <a href=
     \"https://github.com/RWTH-EBC/AixLib/issues/1080\">issue 1080</a>.

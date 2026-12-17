@@ -168,54 +168,56 @@ record ZoneBaseRecord "Base record definition for zone records"
   // Air Exchange
   parameter Boolean useConstantACHrate=false
     "Choose if a constant infiltration rate is used" annotation(Dialog(tab="Air exchange"));
-  parameter Real baseACH "Base ACH rate for ventilation controller" annotation(Dialog(tab="Air exchange"));
-  parameter Real maxUserACH "Additional ACH value for max. user activity" annotation(Dialog(tab="Air exchange", enable=useConstantACHrate==false));
+  parameter Real baseACH "Base ACH rate for ventilation controller" annotation(Dialog(tab="Air exchange", group="Natural air exchange"));
+  parameter Real maxUserACH "Additional ACH value for max. user activity" annotation(Dialog(tab="Air exchange", group="Natural air exchange", enable=useConstantACHrate==false));
   parameter Real maxOverheatingACH[2]
-    "Additional ACH value when overheating appears, transition range" annotation(Dialog(tab="Air exchange", enable=useConstantACHrate==false));
+    "Additional ACH value when overheating appears, transition range" annotation(Dialog(tab="Air exchange", group="Natural air exchange", enable=useConstantACHrate==false));
   parameter Real maxSummerACH[3]
-    "Additional ACH in summer, Tmin, Tmax" annotation(Dialog(tab="Air exchange", enable=useConstantACHrate==false));
+    "Additional ACH in summer, Tmin, Tmax" annotation(Dialog(tab="Air exchange", group="Natural air exchange", enable=useConstantACHrate==false));
   parameter Real winterReduction[3]
-    "Reduction factor of userACH for cold weather" annotation(Dialog(tab="Air exchange", enable=useConstantACHrate==false));
+    "Reduction factor of userACH for cold weather" annotation(Dialog(tab="Air exchange", group="Natural air exchange", enable=useConstantACHrate==false));
+  parameter Boolean withAHU
+    "Zone is connected to central air handling unit" annotation(Dialog(tab="Air exchange", group="Mechanical air exchange"));
+  parameter Real minAHU(unit="m3/(h.m2)")
+    "Minimum specific air flow supplied by the AHU" annotation(Dialog(tab="Air exchange", group="Mechanical air exchange", enable=withAHU));
+  parameter Real maxAHU(unit="m3/(h.m2)")
+    "Maximum specific air flow supplied by the AHU" annotation(Dialog(tab="Air exchange", group="Mechanical air exchange", enable=withAHU));
 
+  // Heating and Cooling
+  parameter Boolean withIdealThresholds=false
+    "Sets if the threshold temperatures for ideal heater and cooler should be used" annotation(Dialog(tab="Energy Supply"));
+  parameter Boolean use_fraRad=false
+    "Sets if the heat transfer of heater and cooler is separated into radiative and convective heat transfer (using FraRadHea and FraRadCoo)" annotation(Dialog(tab="Energy Supply"));
+  parameter Boolean use_damTra=false
+    "Sets if inert behaviour of heat transfer of heater and cooler is considered (using PT1 with gainTraHea, tauTraHea, gainTraCoo and tauTraCoo)" annotation(Dialog(tab="Energy Supply"));
 
-  // Energy Supply
   // Heating
-  parameter Boolean HeaterOn=true
-                             "Use heater component" annotation(Dialog(tab="Energy Supply", group="Heating"));
-  parameter Real hHeat "Upper limit controller output" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
-  parameter Real lHeat "Lower limit controller output" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
-  parameter Real KRHeat "Gain of the controller" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
-  parameter Modelica.Units.SI.Time TNHeat "Time constant of the controller" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
-  parameter Modelica.Units.SI.Temperature TThresholdHeater
-    "Threshold temperature below ideal heater is used" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and withIdealThresholds==true));
+  parameter Boolean HeaterOn=true "Use heater component" annotation(Dialog(tab="Energy Supply", group="Heating"));
+  parameter Real hHeat "Upper limit of heating controller output" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
+  parameter Real lHeat "Lower limit of heating controller output" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
+  parameter Real KRHeat "Gain of heating controller" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
+  parameter Modelica.Units.SI.Time TNHeat "Time constant of the heating controller" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true));
+  parameter Modelica.Units.SI.Temperature TThresholdHeater "Threshold temperature below ideal heater is used" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and withIdealThresholds==true));
+  parameter Real FraRadHea(min=0,max=1)=0 "Fraction of heating transfer to radiation" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and use_fraRad==true));
+  parameter Real gainTraHea=1 "Gain of PT1 for damped heating transfer" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and use_damTra==true));
+  parameter Modelica.Units.SI.Time tauTraHea=1 "Time constant of PT1 for damped heating transfer" annotation(Dialog(tab="Energy Supply", group="Heating", enable=HeaterOn==true and use_damTra==true));
 
   // Cooling
-  parameter Boolean CoolerOn=true
-                             "Use chiller component" annotation(Dialog(tab="Energy Supply", group="Cooling"));
-  parameter Real hCool "Upper limit controller output" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
-  parameter Real lCool "Lower limit controller output" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
-  parameter Real KRCool "Gain of the controller" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
-  parameter Modelica.Units.SI.Time TNCool "Time constant of the controller" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
-  parameter Modelica.Units.SI.Temperature TThresholdCooler
-    "Threshold temperature above ideal cooler is used" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and withIdealThresholds==true));
-
-  // Heating & Cooling
-  parameter Boolean withIdealThresholds=false
-    "Sets if the threshold temperatures for ideal heater and cooler should
-        be used" annotation(Dialog(tab="Energy Supply", group="Heating and Cooling"));
-
-  // AHU
-  parameter Boolean withAHU=true
-    "Zone is connected to central air handling unit" annotation(Dialog(tab="Energy Supply", group="Air Handling Unit"));
-  parameter Real minAHU(unit="m3/(h.m2)")
-    "Minimum specific air flow supplied by the AHU" annotation(Dialog(tab="Energy Supply", group="Air Handling Unit", enable=withAHU));
-  parameter Real maxAHU(unit="m3/(h.m2)")
-    "Maximum specific air flow supplied by the AHU" annotation(Dialog(tab="Energy Supply", group="Air Handling Unit", enable=withAHU));
-
+  parameter Boolean CoolerOn=true "Use chiller component" annotation(Dialog(tab="Energy Supply", group="Cooling"));
+  parameter Real hCool "Upper limit cooling controller output" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
+  parameter Real lCool "Lower limit cooling controller output" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
+  parameter Real KRCool "Gain of the cooling controller" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
+  parameter Modelica.Units.SI.Time TNCool "Time constant of the cooling controller" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true));
+  parameter Modelica.Units.SI.Temperature TThresholdCooler "Threshold temperature above ideal cooler is used" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and withIdealThresholds==true));
+  parameter Real FraRadCoo(min=0,max=1)=0 "Fraction of cooling transfer to radiation" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and use_fraRad==true));
+  parameter Real gainTraCoo=1 "Gain of PT1 for damped cooling transfer" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and use_damTra==true));
+  parameter Modelica.Units.SI.Time tauTraCoo=1 "Time constant of PT1 for damped cooling transfer" annotation(Dialog(tab="Energy Supply", group="Cooling", enable=CoolerOn==true and use_damTra==true));
 
   // Initialization
   parameter Modelica.Units.SI.Temperature T_start "Initial temperature" annotation(Dialog(tab="Initialization"));
-   annotation(Documentation(info="<html><p>
+
+annotation(Documentation(info="<html>
+<p>
   This is the base definition of zone records used in <a href=
   \"AixLib.ThermalZones.ReducedOrder.ThermalZone\">AixLib.ThermalZones.ReducedOrder.ThermalZone</a>.
   It aggregates all parameters at one record to enhance usability,
@@ -230,7 +232,16 @@ record ZoneBaseRecord "Base record definition for zone records"
   as for datasets, see <a href=
   \"https://github.com/RWTH-EBC/TEASER\">https://github.com/RWTH-EBC/TEASER</a>
 </p>
+</html>", revisions="<html>
 <ul>
+  <li>January, 2026, by Jonatan Höpp:<br/>
+    Added parameters for the radiative fraction (<code>use_fraRad</code>,
+    <code>FraRadHea</code>, <code>FraRadCoo</code>) and the damped heat
+    transfer (<code>use_damTra</code>, <code>gainTraHea</code>,
+    <code>tauTraHea</code>, <code>gainTraCoo</code>, <code>tauTraCoo</code>)
+    of the ideal heater and cooler. Moved the parameters of the mechanical
+    ventilation via AHU to the tab \"Air exchange\".
+  </li>
   <li>May 5, 2023, by Philip Groesdonk:<br/>
     Additional soil temperature and neighboured zone border parameters.
   </li>
@@ -266,4 +277,6 @@ record ZoneBaseRecord "Base record definition for zone records"
   </li>
 </ul>
 </html>"));
+
+
 end ZoneBaseRecord;

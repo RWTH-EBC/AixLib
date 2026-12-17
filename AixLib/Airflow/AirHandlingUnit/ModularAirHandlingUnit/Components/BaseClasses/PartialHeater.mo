@@ -11,7 +11,7 @@ partial model PartialHeater
     annotation (Dialog(enable=not use_T_set));
 
   // Variables
-  Modelica.Blocks.Interfaces.RealInput T_set if use_T_set
+  Modelica.Blocks.Interfaces.RealInput T_set(start=T_start) if use_T_set
     annotation (Placement(
         transformation(
         extent={{-20,-20},{20,20}},
@@ -112,6 +112,9 @@ equation
   <li>December, 2019, by Martin Kremer:<br/>
     Removed internal PID. Output temperature is now directly set to set
     temperature.
+  </li>
+  <li>January, 2026 by Jonatan Höpp:<br/>
+    Added start value <code>T_start</code> to the set temperature input.
   </li>
 </ul>
 </html>"));
