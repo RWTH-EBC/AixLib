@@ -1,155 +1,5 @@
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase640 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase640
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase640
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase940 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase940
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase940
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase920 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase920
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase920
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase940 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase940
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase940
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase650FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase650FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase650FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase620 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase620
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase620
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
 Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase650 
 Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase650
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
@@ -158,96 +8,6 @@ LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase650
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase900 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase900
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase900
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase650FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase650FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase650FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase620 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase620
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase620
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
@@ -270,200 +30,6 @@ LOG_ASSERT        | info    | simulation terminated by an assertion at initializ
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase920 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase920
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase920
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.HighOrder.Validation.EmpiricalValidation.TwinHouseN2 
-Simulation execution failed for model: AixLib.ThermalZones.HighOrder.Validation.EmpiricalValidation.TwinHouseN2
-LOG_STDOUT        | info    | ... loading "weather" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TRY2013_03_TwinHouses.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_ASSERT        | error   | [/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/SolarRadInRoom.mo:162:3-162:212:writable]
-|                 | |       | The following assertion has been violated during initialization at time 0.000000
-|                 | |       | ((abs(roomTwinHouseN2.solarRadInRoom.solar_frac_cei[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_flo[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[4] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[4] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[4] - 1.0) < 2.220446049250313e-16), roomTwinHouseN2.solarRadInRoom.solar_frac_cei[1]=0.0603488662259442, roomTwinHouseN2.solarRadInRoom.solar_frac_flo[1]=0.9029030219293045, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[1]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[2]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[3]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[4]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[1]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[2]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[3]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[4]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[1]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[2]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[3]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[4]=0.0002968383875061607) --> "Sum of solar fractions is not equal to 1"
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.HighOrder.Validation.EmpiricalValidation.TwinHouseN2
-LOG_STDOUT        | info    | ... loading "weather" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TRY2013_03_TwinHouses.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
-LOG_ASSERT        | error   | [/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/SolarRadInRoom.mo:162:3-162:212:writable]
-|                 | |       | The following assertion has been violated during initialization at time 0.000000
-|                 | |       | ((abs(roomTwinHouseN2.solarRadInRoom.solar_frac_cei[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_flo[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[4] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[4] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[4] - 1.0) < 2.220446049250313e-16), roomTwinHouseN2.solarRadInRoom.solar_frac_cei[1]=0.0603488662259442, roomTwinHouseN2.solarRadInRoom.solar_frac_flo[1]=0.9029030219293045, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[1]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[2]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[3]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[4]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[1]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[2]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[3]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[4]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[1]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[2]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[3]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[4]=0.0002968383875061607) --> "Sum of solar fractions is not equal to 1"
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase900FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase900FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase900FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase600 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase600
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase600
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase940 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase940
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase940
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase920 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase920
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase920
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase620 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase620
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase620
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase640 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase640
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase640
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
 Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase900FF 
 Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase900FF
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
@@ -472,111 +38,6 @@ LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase900FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600FF
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase620 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase620
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase620
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase650 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase650
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase650
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase920 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase920
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase920
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-
-
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950
-LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
-|                 | |       | No such file or directory
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
-Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
@@ -599,14 +60,44 @@ LOG_ASSERT        | info    | simulation terminated by an assertion at initializ
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase640 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase640
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase620 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase620
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase640
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase620
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase920 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase920
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase920
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
@@ -644,33 +135,44 @@ LOG_ASSERT        | info    | simulation terminated by an assertion at initializ
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FiveElements.TestCase960 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FiveElements.TestCase960
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase650 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase650
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Warning: The initial conditions are not fully specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FiveElements.TestCase960
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase650
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
-LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Warning: The initial conditions are not fully specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900FF
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600FF
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900FF
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
@@ -693,14 +195,14 @@ LOG_ASSERT        | info    | simulation terminated by an assertion at initializ
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
@@ -708,14 +210,103 @@ LOG_ASSERT        | info    | simulation terminated by an assertion at initializ
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950FF 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950FF
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase600 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase600
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950FF
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase600
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase900 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase900
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase900
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase920 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase920
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase920
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.HighOrder.Validation.EmpiricalValidation.TwinHouseN2 
+Simulation execution failed for model: AixLib.ThermalZones.HighOrder.Validation.EmpiricalValidation.TwinHouseN2
+LOG_STDOUT        | info    | ... loading "weather" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TRY2013_03_TwinHouses.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_ASSERT        | error   | [/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/SolarRadInRoom.mo:162:3-162:212:writable]
+|                 | |       | The following assertion has been violated during initialization at time 0.000000
+|                 | |       | ((abs(roomTwinHouseN2.solarRadInRoom.solar_frac_cei[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_flo[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[4] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[4] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[4] - 1.0) < 2.220446049250313e-16), roomTwinHouseN2.solarRadInRoom.solar_frac_cei[1]=0.0603488662259442, roomTwinHouseN2.solarRadInRoom.solar_frac_flo[1]=0.9029030219293045, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[1]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[2]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[3]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[4]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[1]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[2]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[3]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[4]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[1]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[2]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[3]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[4]=0.0002968383875061607) --> "Sum of solar fractions is not equal to 1"
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.HighOrder.Validation.EmpiricalValidation.TwinHouseN2
+LOG_STDOUT        | info    | ... loading "weather" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TRY2013_03_TwinHouses.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_STDOUT        | info    | ... loading "measurement" from "/home/runner/work/AixLib/AixLib/AixLib/Resources/Data/ThermalZones/HighOrder/Validation/EmpiricalValidation/TwinHouseN2.txt"
+LOG_ASSERT        | error   | [/home/runner/work/AixLib/AixLib/AixLib/Utilities/HeatTransfer/SolarRadInRoom.mo:162:3-162:212:writable]
+|                 | |       | The following assertion has been violated during initialization at time 0.000000
+|                 | |       | ((abs(roomTwinHouseN2.solarRadInRoom.solar_frac_cei[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_flo[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_wall[4] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[4] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[1] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[2] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[3] + roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[4] - 1.0) < 2.220446049250313e-16), roomTwinHouseN2.solarRadInRoom.solar_frac_cei[1]=0.0603488662259442, roomTwinHouseN2.solarRadInRoom.solar_frac_flo[1]=0.9029030219293045, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[1]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[2]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[3]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_wall[4]=0.007737198243174728, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[1]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[2]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[3]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_lost[4]=0.001152991330506942, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[1]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[2]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[3]=0.0002968383875061607, roomTwinHouseN2.solarRadInRoom.solar_frac_win_abs[4]=0.0002968383875061607) --> "Sum of solar fractions is not equal to 1"
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase620 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase620
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase620
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase920 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase920
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase920
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
@@ -738,14 +329,329 @@ LOG_ASSERT        | info    | simulation terminated by an assertion at initializ
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 
 
-Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase640 
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase640
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase640 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase640
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
-Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase640
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase640
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase650FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase650FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase650FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase620 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase620
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase620
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase650FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase650FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase650FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase620 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase620
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase620
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase640 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase640
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase640
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase600FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase950FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase640 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase640
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase640
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase920 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase920
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase920
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase950FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase900FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase950FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase900FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase900FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase900FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase950FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase940 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase940
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase940
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650FF 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650FF
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase650FF
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
@@ -761,6 +667,100 @@ LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 
 LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
 Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
 Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.TwoElements.TestCase940
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase940 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase940
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase940
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FiveElements.TestCase960 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FiveElements.TestCase960
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Warning: The initial conditions are not fully specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FiveElements.TestCase960
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Warning: The initial conditions are not fully specified. For more information set -d=initialization. In OMEdit Tools->Options->Simulation->Show additional information from the initialization process, in OMNotebook call setCommandLineOptions("-d=initialization").
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase640 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase640
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.OneElement.TestCase640
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase600
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.FourElements.TestCase600
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+
+
+Error in model:  AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase940 
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase940
+LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
+|                 | |       | No such file or directory
+LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0
+LOG_ASSERT        | info    | simulation terminated by an assertion at initialization
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Simulation execution failed for model: AixLib.ThermalZones.ReducedOrder.Validation.ASHRAE140.ThreeElements.TestCase940
 LOG_ASSERT        | debug   | Not possible to open file "/home/runner/work/AixLib/AixLib/AixLib/Resources/WeatherData/ASHRAE140.mos" for reading:
 |                 | |       | No such file or directory
 LOG_ASSERT        | error   | Model error: Argument of log(u) was 0 should be > 0

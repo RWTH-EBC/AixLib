@@ -3,37 +3,55 @@
   "new_version": "3.1.0",
   "script": "ConvertAixLib_from_3.0.1_to_3.1.0.mos",
   "script_exists": true,
-  "package_entry_missing": true,
+  "package_entry_missing": false,
   "changes": [
     {
       "class": "AixLib.Utilities.Sources.HeaterCooler.PartialHeaterCooler",
       "kind": "removed_class",
       "detail": "",
-      "covered": false
+      "status": "documented"
     },
     {
       "class": "AixLib.Utilities.Sources.HeaterCooler.PartialHeaterCoolerPI",
       "kind": "removed_class",
       "detail": "",
-      "covered": false
+      "status": "documented"
     },
     {
       "class": "AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU",
       "kind": "removed_parameter",
       "detail": "TSteam",
-      "covered": false
+      "status": "converted"
+    },
+    {
+      "class": "AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU",
+      "kind": "changed_default",
+      "detail": "humidifier: AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.SteamHumidifier -> AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.Components.SprayHumidifier",
+      "status": "documented"
     },
     {
       "class": "AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped",
       "kind": "removed_parameter",
       "detail": "HRS",
-      "covered": false
+      "status": "converted"
     },
     {
       "class": "AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped",
       "kind": "removed_parameter",
       "detail": "sampleRateAHU",
-      "covered": false
+      "status": "converted"
+    },
+    {
+      "class": "AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped",
+      "kind": "changed_constraint",
+      "detail": "AHUMod: AixLib.Airflow.AirHandlingUnit.BaseClasses.PartialAHU -> AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.BaseClasses.PartialModularAHU",
+      "status": "documented"
+    },
+    {
+      "class": "AixLib.ThermalZones.ReducedOrder.Multizone.MultizoneEquipped",
+      "kind": "changed_default",
+      "detail": "AHUMod: AixLib.Airflow.AirHandlingUnit.AHU -> AixLib.Airflow.AirHandlingUnit.ModularAirHandlingUnit.ModularAHU",
+      "status": "documented"
     }
   ]
 }
