@@ -12,7 +12,7 @@ model TestCase650 "Test case 650"
     TDryBulSou=AixLib.BoundaryConditions.Types.DataSource.Input,
     HInfHorSou=AixLib.BoundaryConditions.Types.DataSource.Input,
     HSou=AixLib.BoundaryConditions.Types.RadiationDataSource.Input_HDirNor_HGloHor,
-    filNam=Modelica.Utilities.Files.loadResource("modelica://AixLib/Resources/WeatherData/ASHRAE140.mos"))
+    filNam=Modelica.Utilities.Files.loadResource("modelica://AixLib/Resources/weatherdata/ASHRAE140.mos"))
     "Weather data reader"
     annotation (Placement(transformation(extent={{-98,68},{-78,88}})));
   AixLib.BoundaryConditions.SolarIrradiation.DiffusePerez HDifTil[5](
@@ -151,7 +151,7 @@ model TestCase650 "Test case 650"
     columns={2,3,4},
     tableName="Table",
     fileName=Modelica.Utilities.Files.loadResource(
-    "modelica://AixLib/Resources/WeatherData/WeatherData_Ashrae140_LOM.txt"))
+    "modelica://AixLib/Resources/weatherdata/WeatherData_Ashrae140_LOM.txt"))
     "Weather data"
     annotation (Placement(transformation(extent={{-136,74},{-116,94}})));
   Modelica.Blocks.Math.Add add(k2=-1)
@@ -166,7 +166,7 @@ model TestCase650 "Test case 650"
     tableName="Table",
     columns={2,3},
     fileName=Modelica.Utilities.Files.loadResource(
-    "modelica://AixLib/Resources/WeatherData/Weatherdata_ASHARE140.txt"))
+    "modelica://AixLib/Resources/weatherdata/Weatherdata_ASHARE140.txt"))
     "Solar radiation data"
     annotation (Placement(transformation(extent={{-136,4},{-116,24}})));
   Modelica.Blocks.Continuous.Integrator integrator

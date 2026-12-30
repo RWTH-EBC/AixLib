@@ -37,7 +37,7 @@ model RoomGFOw2_DayNightMode
     Wind_speed=true,
     Air_temp=true,
     fileName=
-        "modelica://AixLib/Resources/WeatherData/TRY2010_12_Jahr_Modelica-Library.txt",
+        "modelica://AixLib/Resources/weatherdata/TRY2010_12_Jahr_Modelica-Library.txt",
     WeatherData(tableOnFile=false, table=weatherDataDay.weatherData))
     annotation (Placement(transformation(extent={{-100,78},{-62,104}})));
 

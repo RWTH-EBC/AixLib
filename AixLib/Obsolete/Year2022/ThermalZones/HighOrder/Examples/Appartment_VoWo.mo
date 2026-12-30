@@ -42,7 +42,7 @@ model Appartment_VoWo "Simulation of 1 apartment"
     Air_temp=true,
     SOD=AixLib.DataBase.Weather.SurfaceOrientation.SurfaceOrientationData_NE_SE_SW_NW_Hor(),
     fileName=
-        "modelica://AixLib/Resources/WeatherData/TRY2010_12_Jahr_Modelica-Library.txt",
+        "modelica://AixLib/Resources/weatherdata/TRY2010_12_Jahr_Modelica-Library.txt",
     WeatherData(tableOnFile=false, table=weatherDataDay.weatherData))
     annotation (Placement(transformation(extent={{-82,74},{-50,96}})));
 

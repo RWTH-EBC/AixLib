@@ -32,7 +32,7 @@ model OFD_1Jan "OFD with TMC, TIR and TRY"
     Wind_speed=true,
     Air_temp=true,
     fileName=
-        "modelica://AixLib/Resources/WeatherData/TRY2010_12_Jahr_Modelica-Library.txt",
+        "modelica://AixLib/Resources/weatherdata/TRY2010_12_Jahr_Modelica-Library.txt",
     WeatherData(tableOnFile=false, table=weatherDataDay.weatherData))
     annotation (Placement(transformation(extent={{125,55},{77,87}})));
 
