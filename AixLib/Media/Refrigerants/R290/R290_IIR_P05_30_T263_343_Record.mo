@@ -7,7 +7,7 @@ package R290_IIR_P05_30_T263_343_Record
     or parameters and may add new constants or parameters if needed. Moreover,
     provide references within the information of the package.
   */
-  constant Modelica.Media.Interfaces.PartialTwoPhaseMedium.FluidConstants[1]
+  constant Modelica.Media.Interfaces.Types.TwoPhase.FluidConstants[1]
     refrigerantConstants(
      each chemicalFormula = "C3H8",
      each structureFormula = "C3H8",
