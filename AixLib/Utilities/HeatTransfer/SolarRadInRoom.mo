@@ -51,6 +51,8 @@ model SolarRadInRoom
   Real solar_frac_wall[nWalls]=if use_dynamicMethod then bounce_1_wall .+ bounce_2_floor_wall .+ bounce_3_rem_wall .+ bounce_R_rem_wall else {staticCoeffTable.coeffOWEast,staticCoeffTable.coeffOWSouth,staticCoeffTable.coeffOWWest,staticCoeffTable.coeffOWNorth} "Solar fractions for walls";
 
 protected
+  constant Real tolBal=1e-10
+    "Tolerance for the checks of the solar fractions, areas and heights";
   function sight_fac_parallel "Calculate sight factor based on B7-2 in ASHRAE Appendix for parallel areas"
     input Real x "Length of floor / ceiling";
     input Real y "Depth of floor / ceiling";
@@ -159,10 +161,10 @@ protected
 
 initial equation
   // Asssert energy balance matches
-  assert(abs(sum(cat(1, solar_frac_cei, solar_frac_flo, solar_frac_wall, solar_frac_win_lost, solar_frac_win_abs)) - 1) < Modelica.Constants.eps, "Sum of solar fractions is not equal to 1", AssertionLevel.error);
-  assert(sum(A_ceil) - A_floor < Modelica.Constants.eps, "Ceiling and floor have mismatching areas", AssertionLevel.error);
+  assert(abs(sum(cat(1, solar_frac_cei, solar_frac_flo, solar_frac_wall, solar_frac_win_lost, solar_frac_win_abs)) - 1) < tolBal, "Sum of solar fractions is not equal to 1", AssertionLevel.error);
+  assert(sum(A_ceil) - A_floor < tolBal, "Ceiling and floor have mismatching areas", AssertionLevel.error);
   // Check correct user input if multiple floors are selected
-  assert(A_floor - floor_height_int*floor_length_int < Modelica.Constants.eps, "Total floor area mismatches area specified by user", AssertionLevel.error);
+  assert(A_floor - floor_height_int*floor_length_int < tolBal, "Total floor area mismatches area specified by user", AssertionLevel.error);
   // Check number of walls for static method
   if not use_dynamicMethod then
     assert(nWalls==4, "For static calcuation, the number of floor needs to be equal to 4.", AssertionLevel.error);
@@ -173,7 +175,7 @@ equation
     connect(walls[n].Q_flow_ShoRadOnSur, QRadWalls_out[n].y);
   end for;
   // Assert all walls have the same height during equation, as connect is required:
-  assert(((sum(walls.height) / size(walls, 1)) - walls[1].height) <  Modelica.Constants.eps, "Not all walls have the same height", AssertionLevel.error);
+  assert(((sum(walls.height) / size(walls, 1)) - walls[1].height) <  tolBal, "Not all walls have the same height", AssertionLevel.error);
 
   for n in 1:nWin loop
     connect(win_out[n].Q_flow_ShoRadOnSur, QRadWin_out[n].y);
@@ -362,6 +364,11 @@ equation
 </ul>
 </html>", revisions="<html>
 <ul>
+  <li>
+    <i>December 30, 2026</i> by Martin Sj&ouml;lund:<br/>
+    <a href=\"https://github.com/RWTH-EBC/AixLib/issues/1618\">#1618</a>:
+    Use a tolerance that is larger than the rounding error.
+  </li>
   <li>
     <i>June, 18, 2020</i> by Fabian Wuellhorst:<br/>
     <a href=\"https://github.com/RWTH-EBC/AixLib/issues/918\">#918</a>:
