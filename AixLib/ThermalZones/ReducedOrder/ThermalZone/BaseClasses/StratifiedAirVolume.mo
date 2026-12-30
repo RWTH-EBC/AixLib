@@ -104,10 +104,10 @@ protected
       nPorts} "Index of each external port in its layer volume";
 
   Medium.ThermodynamicState state[nOwn] "Thermodynamic state of each layer";
-  Medium.ThermodynamicState stateTop
-    "Thermodynamic state of the external top layer";
-  Modelica.Units.SI.Density rho[nOwn] "Density of each layer";
-  Modelica.Units.SI.Density rhoTop "Density of the external top layer";
+  Modelica.Units.SI.Density rho[nOwn]
+    "Density of each layer (ideal gas law), used for the stability of the stratification";
+  Modelica.Units.SI.Density rhoTop
+    "Density of the external top layer (ideal gas law), used for the stability of the stratification";
   Modelica.Units.SI.SpecificEnthalpy h[nOwn]
     "Specific enthalpy of the moist air of each layer";
   Modelica.Units.SI.MassFraction Xw[nOwn] "Water mass fraction of each layer";
@@ -155,11 +155,12 @@ equation
     connect(X_wTopDef.y, X_wTopPas.u);
   end if;
 
-  stateTop = Medium.setState_pTX(
+  // Medium.density is not used for the stability of the stratification because
+  // in AixLib.Media.Air it depends on the pressure only.
+  rhoTop = AixLib.Utilities.Psychrometrics.Functions.density_pTX(
     p=vol[nOwn].p,
     T=TTopPas.y,
-    X={X_wTopPas.y});
-  rhoTop = Medium.density(stateTop);
+    X_w=X_wTopPas.y);
   mExcTop = if useExternalTop then AFloor*(kappaStab + (kappaMix - kappaStab)*0.5
     *(1 + Modelica.Math.tanh((rhoTop - rho[nOwn])/dRhoSmooth))) else 0;
 
@@ -170,7 +171,10 @@ equation
       p=vol[i].p,
       T=vol[i].T,
       X=vol[i].Xi);
-    rho[i] = Medium.density(state[i]);
+    rho[i] = AixLib.Utilities.Psychrometrics.Functions.density_pTX(
+      p=vol[i].p,
+      T=vol[i].T,
+      X_w=Xw[i]);
     h[i] = Medium.specificEnthalpy(state[i]);
     TLay[i] = vol[i].T;
     X_wLay[i] = Xw[i];
@@ -246,7 +250,13 @@ downwards through all layers.
 exchange mass flow rate of <code>AFloor*kappa</code> is applied, with <code>kappa</code>
 switching smoothly (width <code>dRhoSmooth</code>) from <code>kappaStab</code> (lighter
 air above heavier air, stable) to <code>kappaMix</code> (heavier air above lighter
-air, unstable). The density includes the influence of temperature and humidity.
+air, unstable). The density is calculated with
+<a href=\"modelica://AixLib.Utilities.Psychrometrics.Functions.density_pTX\">
+AixLib.Utilities.Psychrometrics.Functions.density_pTX</a> (ideal gas law) and
+includes the influence of temperature and humidity. The density of the medium is not
+used here, because in
+<a href=\"modelica://AixLib.Media.Air\">AixLib.Media.Air</a> it depends on the
+pressure only.
 Heat and moisture are exchanged accordingly.
 </li>
 <li>
@@ -268,11 +278,8 @@ connected inside this model and must be connected to the external volume.
 <ul>
 <li>Hydrostatic pressure differences between the layers are neglected.</li>
 <li><code>kappaStab</code> and <code>kappaMix</code> are uncalibrated placeholders. The
-literature (Kaluza and Fiedler, 2020, 2021) does not give values. Sensitivity runs with
-the swimming hall example show that <code>kappaStab</code> has practically no influence
-there, while <code>kappaMix</code> governs the magnitude of the stratification: the
-differences between the layers scale roughly with <code>1/kappaMix</code> if the
-stratification is close to neutral.</li>
+literature (Kaluza and Fiedler, 2020, 2021) does not give values. Their influence on
+the magnitude of the stratification should be checked with sensitivity runs.</li>
 <li>Radiative exchange between layers and surfaces is not modelled.</li>
 <li>The vertical exchange between the own layers is modelled for moist air with
 <code>Medium.nXi &gt; 0</code> only. Water that is exchanged between layers
@@ -280,6 +287,12 @@ is assumed to carry no additional mass of dry air.</li>
 </ul>
 </html>", revisions="<html>
 <ul>
+<li>December 30, 2026, by Leander Waerder:<br/>
+Calculated the density for the buoyancy-driven exchange with the ideal gas law,
+because the density of <code>AixLib.Media.Air</code> depends on the pressure only.<br/>
+This is for issue
+<a href=\"https://github.com/RWTH-EBC/AixLib/issues/1649\">#1649</a>.
+</li>
 <li>November 10, 2026, by Leander Waerder:<br/>
 First implementation for issue
 <a href=\"https://github.com/RWTH-EBC/AixLib/issues/1649\">#1649</a>.
