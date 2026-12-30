@@ -39,7 +39,7 @@ public
     "Heat transfer coefficient at the inner wall";
   parameter Modelica.Units.SI.CoefficientOfHeatTransfer hConOut=15
     "Heat transder coefficient at the outer wall";
-  parameter AixLib.DataBase.Storage.BufferStorageBaseDataDefinition data=
+  parameter AixLib.DataBase.Storage.StorageDetailedBaseDataDefinition data=
       AixLib.DataBase.Storage.Generic_New_2000l() "Storage data"
     annotation (choicesAllMatching);
   parameter Integer[n_load_cycles, 2] load_cycles= {{n,1},{n,1}}

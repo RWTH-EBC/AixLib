@@ -228,7 +228,7 @@ public
         origin={-130,52},
         extent={{-10,-10},{10,10}},
         rotation=270)));
-  AixLib.Fluid.HeatPumps.BaseClasses.CycleHP cycle(
+  AixLib.Obsolete.Year2019.Fluid.HeatPumps.BaseClasses.CycleHP cycle(
     HPctrlType=HPctrlType,
     capCalcType=capCalcType,
     dataTable=dataTable,
