@@ -270,7 +270,7 @@ package PVSystem
       PVSystem                            PVsystem(
         MaxOutputPower=4000,
         NumberOfPanels=5,
-        data=AixLib.DataBase.SolarElectric.SymphonyEnergySE6M181())
+        data=AixLib.Obsolete.Year2021.DataBase.SolarElectric.SymphonyEnergySE6M181())
         "PV system model including the inverter"
         annotation (Placement(transformation(extent={{-14,30},{6,50}})));
 
@@ -327,7 +327,7 @@ package PVSystem
       PVSystemTMY3                            PVsystem(
         MaxOutputPower=4000,
         NumberOfPanels=5,
-        data=AixLib.DataBase.SolarElectric.SymphonyEnergySE6M181())
+        data=AixLib.Obsolete.Year2021.DataBase.SolarElectric.SymphonyEnergySE6M181())
         "PV system model including the inverter"
         annotation (Placement(transformation(extent={{-10,30},{10,50}})));
 

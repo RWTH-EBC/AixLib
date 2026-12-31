@@ -39,7 +39,7 @@ model HeatStorage "Simple model of a heat storage"
     "Heat transfer coefficient at the inner wall";
   parameter Modelica.Units.SI.CoefficientOfHeatTransfer hConOut=15
     "Heat transfer coefficient at the outer wall";
-  inner parameter AixLib.DataBase.Storage.BufferStorageBaseDataDefinition data=
+  inner parameter AixLib.DataBase.Storage.StorageDetailedBaseDataDefinition data=
       AixLib.DataBase.Storage.Generic_New_2000l() "Storage data"
     annotation (choicesAllMatching);
   Modelica.Units.SI.Energy Heat_loss;
@@ -158,7 +158,7 @@ public
   Modelica.Thermal.HeatTransfer.Interfaces.HeatPort_a heatingRod if use_heatingRod annotation (Placement(transformation(
           extent={{-110,90},{-90,110}}),iconTransformation(extent={{-70,70},{-50,
             90}})));
-  Modelica.Blocks.Interfaces.RealOutput T_layers[n]( unit="K")  annotation (Placement(
+  Modelica.Blocks.Interfaces.RealOutput T_layers[n](each unit="K")  annotation (Placement(
         transformation(
         extent={{-10,-10},{10,10}},
         rotation=180,

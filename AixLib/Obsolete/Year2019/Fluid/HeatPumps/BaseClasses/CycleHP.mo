@@ -10,7 +10,7 @@ model CycleHP
     annotation(Dialog(group = "Heat Pump cycle", compact = true, descriptionLabel = true, enable=HPctrlType), choices(choice=1
         "Polynomial", choice = 2 "Table (only on/off heat pump)",   radioButtons = true));
 
-  parameter DataBase.HeatPump.HeatPumpBaseDataDefinition
+  parameter AixLib.Obsolete.Year2024.DataBase.HeatPump.HeatPumpBaseDataDefinition
     dataTable=AixLib.Obsolete.Year2024.DataBase.HeatPump.EN255.Vitocal350BWH113()
     "Look-up table data for on/off heat pump according to EN255/EN14511"
     annotation (choicesAllMatching=true, Dialog(enable=HPctrlType and (

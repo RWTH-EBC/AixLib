@@ -33,7 +33,7 @@ public
     "Heat transfer coefficient at the inner wall";
   parameter Modelica.Units.SI.CoefficientOfHeatTransfer hConOut=15
     "Heat transfer coefficient at the outer wall";
-  inner parameter AixLib.DataBase.Storage.BufferStorageBaseDataDefinition data=
+  inner parameter AixLib.DataBase.Storage.StorageDetailedBaseDataDefinition data=
       AixLib.DataBase.Storage.Generic_New_2000l() "Storage data"
     annotation (choicesAllMatching);
   parameter Integer[n_load_cycles, 2] load_cycles= {{n,1},{n,1}}
@@ -146,7 +146,7 @@ public
   Modelica.Thermal.HeatTransfer.Interfaces.HeatPort_a heatingRod if use_heatingRod annotation (Placement(transformation(
           extent={{-110,90},{-90,110}}),iconTransformation(extent={{-70,70},{-50,
             90}})));
-  Modelica.Blocks.Interfaces.RealOutput T_layers[n](  unit="K") annotation (Placement(
+  Modelica.Blocks.Interfaces.RealOutput T_layers[n](each unit="K") annotation (Placement(
         transformation(
         extent={{-10,-10},{10,10}},
         rotation=180,
@@ -201,7 +201,7 @@ protected
       *Modelica.Constants.pi*data.hTank "Area mantle";
     //parameter Real k_cov(final unit="W/(m2.K)") =  {data.lambdaIns/data.sIns*Modelica.Constants.pi*(data.dTank /2)^2 ;
 
-  parameter Real k_wall[n](final unit="W/(m2.K)") = cat(
+  parameter Real k_wall[n](each final unit="W/(m2.K)") = cat(
             1,
             {data.lambdaIns/data.sIns*Modelica.Constants.pi*(data.dTank
       /2)^2 + k_zyl},
