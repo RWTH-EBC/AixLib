@@ -6,7 +6,7 @@ package R134a_IIR_P1_395_T233_455_Formula
     or parameters and may add new constants or parameters if needed. Moreover,
     provide references within the information of the package.
   */
-  constant Modelica.Media.Interfaces.PartialTwoPhaseMedium.FluidConstants[1]
+  constant Modelica.Media.Interfaces.Types.TwoPhase.FluidConstants[1]
     refrigerantConstants(
      each chemicalFormula = "CF3CH2F",
      each structureFormula = "1,1,1,2-tetrafluoroethane",

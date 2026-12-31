@@ -5,7 +5,7 @@ package R410a_IIR_P1_48_T233_473_Formula "Refrigerant model for R410a using a hy
     or parameters and may add new constants or parameters if needed. Moreover,
     provide references within the information of the package.
   */
-  constant Modelica.Media.Interfaces.PartialTwoPhaseMedium.FluidConstants[1]
+  constant Modelica.Media.Interfaces.Types.TwoPhase.FluidConstants[1]
     refrigerantConstants(
      each chemicalFormula = "50% CH2F2 + 50% Pentafluorethan",
      each structureFormula = "50% Difluormethan + 50% CHF2CF3",
@@ -53,7 +53,7 @@ package R410a_IIR_P1_48_T233_473_Formula "Refrigerant model for R410a using a hy
       max=473.15),
     smoothModel=true,
     onePhase=false,
-    ThermoStates=Choices.IndependentVariables.phX,
+    ThermoStates=Modelica.Media.Interfaces.Choices.IndependentVariables.phX,
     fluidConstants=refrigerantConstants);
     /*The vector substanceNames is mandatory, as the number of
       substances is determined based on its size. Here we assume

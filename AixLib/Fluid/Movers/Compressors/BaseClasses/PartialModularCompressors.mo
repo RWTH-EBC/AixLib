@@ -72,28 +72,28 @@ partial model PartialModularCompressors
 
   // Definition of parameters describing general options
   //
-  parameter Modelica.Units.SI.Volume VDis[nCom](min=0) = fill(13e-6, nCom)
+  parameter Modelica.Units.SI.Volume VDis[nCom](each min=0) = fill(13e-6, nCom)
     "Displacement volume of the compressor" annotation (Dialog(tab=
           "Compressors", group="Geometry"), HideResult=not show_parCom);
   parameter Modelica.Units.SI.Efficiency epsRef[nCom](
-    min=0,
-    max=1,
-    nominal=0.05) = fill(0.04, nCom)
+    each min=0,
+    each max=1,
+    each nominal=0.05) = fill(0.04, nCom)
     "Ratio of the real and the ideal displacement volume" annotation (Dialog(
         tab="Compressors", group="Geometry"), HideResult=not show_parCom);
-  parameter Modelica.Units.SI.Diameter diameterInl[nCom](min=0) = fill(12e-3,
+  parameter Modelica.Units.SI.Diameter diameterInl[nCom](each min=0) = fill(12e-3,
     nCom) "Diameter of the pipe at compressor's inlet" annotation (Dialog(tab=
           "Compressors", group="Geometry"), HideResult=not show_parCom);
-  parameter Modelica.Units.SI.Diameter diameterOut[nCom](min=0) = fill(8e-3,
+  parameter Modelica.Units.SI.Diameter diameterOut[nCom](each min=0) = fill(8e-3,
     nCom) "Diameter of the pipe at compressor's outlet" annotation (Dialog(tab=
           "Compressors", group="Geometry"), HideResult=not show_parCom);
 
-  parameter Modelica.Units.SI.Frequency rotSpeMax[nCom](min=0) = fill(120, nCom)
+  parameter Modelica.Units.SI.Frequency rotSpeMax[nCom](each min=0) = fill(120, nCom)
     "Maximal rotational speed executable by the compressor" annotation (Dialog(
         tab="Compressors", group="Compressor's characterisitcs"), HideResult=
         true);
   parameter Real
-    piPreMax[nCom](min=1, unit="1") = fill(15, nCom)
+    piPreMax[nCom](each min=1, each unit="1") = fill(15, nCom)
     "Maximal pressure ratio executable by the compressor"
     annotation(Dialog(tab="Compressors",group="Compressor's characterisitcs"),
                HideResult=true);
